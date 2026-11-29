@@ -4,3 +4,6 @@ run_full.log
 .vercel
 .env*
 kommuner_run.log
+andelsboliger_run.log
+data/cvr/
+foreninger_run.log

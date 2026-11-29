@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andelsboliger til salg</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="topnav"><a href="index.html">Tvangsauktioner</a><a href="kommunale.html">Kommunale salg</a><a href="andelsboliger.html" class="on">Andelsboliger</a></nav>
+  <h1>Andelsboliger til salg hos foreningerne selv</h1>
+  <p class="sub">Vi finder andelsboligforeningerne i CVR, opsporer deres egne hjemmesider og tjekker dagligt deres salgssider.
+     <span id="updated"></span> Klik på siden for at læse foreningens egen tekst – kontakt foreningen direkte.</p>
+</header>
+
+<section class="filters">
+  <label>Søg forening/by/postnr. <input id="f-q" type="search" placeholder="fx Valby eller 2500"></label>
+  <label>Vis
+    <select id="f-status">
+      <option value="aktuelle">Til salg + ændrede sider</option>
+      <option value="til salg">Kun bolig til salg</option>
+      <option value="alle">Alle salgssider (også "ingen lige nu")</option>
+    </select></label>
+  <label>Landsdel <select id="f-landsdel"><option value="">Alle</option></select></label>
+  <label>By <select id="f-by"><option value="">Alle</option></select></label>
+  <label>Maks. pris (kr.) <input id="f-pris" type="number" min="0" step="50000" placeholder="fx 1000000"></label>
+  <label class="chk"><input id="f-sidst" type="checkbox"> Kun nyt siden mit sidste besøg</label>
+  <button id="reset" type="button">Nulstil filtre</button>
+</section>
+
+<section class="bar">
+  <strong id="count"></strong>
+  <label>Sortér
+    <select id="sort">
+      <option value="nyest">Senest ændret/fundet</option>
+      <option value="by">Postnr./by</option>
+      <option value="pris">Pris (lavest først)</option>
+    </select></label>
+</section>
+
+<main>
+  <div class="scroll">
+    <table>
+      <thead><tr>
+        <th>Forening</th><th>By</th><th>Status</th><th class="r">Pris</th><th class="r">m²</th><th class="r">Vær.</th><th>Ændret/fundet</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="muted" id="coverage"></p>
+</main>
+
+<footer>
+  Uofficielt overblik over Hovedstaden og Sjælland. Status, pris, m² og værelser vurderes automatisk ud fra foreningens tekst og kan tage fejl –
+  "ÆNDRET" betyder blot, at salgssiden har fået ny tekst siden sidst. Mange andelsboliger sælges via ventelisten og annonceres aldrig.
+</footer>
+<script src="andelsboliger.js"></script>
+</body>
+</html>
