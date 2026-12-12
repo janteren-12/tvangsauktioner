@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andelsboliger til salg</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,8 +19,8 @@
   <label>Søg forening/by/postnr. <input id="f-q" type="search" placeholder="fx Valby eller 2500"></label>
   <label>Vis
     <select id="f-status">
-      <option value="aktuelle">Til salg + ændrede sider</option>
       <option value="til salg">Kun bolig til salg</option>
+      <option value="aktuelle">Til salg + ændrede sider</option>
       <option value="alle">Alle salgssider (også "ingen lige nu")</option>
     </select></label>
   <label>Landsdel <select id="f-landsdel"><option value="">Alle</option></select></label>
@@ -37,10 +38,26 @@
       <option value="by">Postnr./by</option>
       <option value="pris">Pris (lavest først)</option>
     </select></label>
+  <span class="tabs">
+    <button id="tab-tabel" class="on" type="button">Salgssider</button>
+    <button id="tab-kort" type="button">Kort over foreninger</button>
+  </span>
 </section>
 
 <main>
-  <div class="scroll">
+  <div id="view-kort" hidden>
+    <div class="legend">
+      <label class="chk"><input type="checkbox" data-lag="til salg" checked><span class="dot" style="background:#e8590c"></span> Bolig til salg</label>
+      <label class="chk"><input type="checkbox" data-lag="salgsside" checked><span class="dot" style="background:#f2a93b"></span> Har salgsside</label>
+      <label class="chk"><input type="checkbox" data-lag="hjemmeside" checked><span class="dot" style="background:#1f5fbf"></span> Har hjemmeside</label>
+      <label class="chk"><input type="checkbox" data-lag="cvr"><span class="dot" style="background:#98a2b3"></span> Kun kendt fra CVR</label>
+      <span class="muted" id="kort-count"></span>
+    </div>
+    <div id="map"></div>
+    <p class="muted">Placering ud fra foreningens adresse i CVR – eller adressen i navnet, når CVR kun har administratorens adresse.
+      Foreninger uden brugbar adresse er ikke med. Kortdata © OpenStreetMap-bidragydere.</p>
+  </div>
+  <div id="view-tabel" class="scroll">
     <table>
       <thead><tr>
         <th>Forening</th><th>By</th><th>Status</th><th class="r">Pris</th><th class="r">m²</th><th class="r">Vær.</th><th>Ændret/fundet</th>
@@ -55,6 +72,7 @@
   Uofficielt overblik over Hovedstaden og Sjælland. Status, pris, m² og værelser vurderes automatisk ud fra foreningens tekst og kan tage fejl –
   "ÆNDRET" betyder blot, at salgssiden har fået ny tekst siden sidst. Mange andelsboliger sælges via ventelisten og annonceres aldrig.
 </footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="andelsboliger.js"></script>
 </body>
 </html>

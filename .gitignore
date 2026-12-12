@@ -7,3 +7,4 @@ kommuner_run.log
 andelsboliger_run.log
 data/cvr/
 foreninger_run.log
+*.log

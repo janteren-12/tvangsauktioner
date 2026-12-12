@@ -79,6 +79,68 @@ function render() {
     </tr>`).join("") : '<tr><td colspan="7" class="empty">Ingen salgssider matcher filtrene. Prøv "Alle salgssider".</td></tr>';
 }
 
+// ---------- kort over foreningerne (data/foreninger_kort.json, lavet af geo.py) ----------
+let map = null, kortLag = null, punkter = null, kortTilpasset = false;
+const FARVE = { "til salg": "#e8590c", salgsside: "#f2a93b", hjemmeside: "#1f5fbf", cvr: "#98a2b3" };
+const lag = (p) => (p.status === "til salg" ? "til salg" : p.status === "uklar" || p.status === "ingen" ? "salgsside" : p.site ? "hjemmeside" : "cvr");
+const STATUSTEKST = { "til salg": "Bolig til salg", uklar: "Har en salgsside", ingen: "Salgsside: ingen til salg lige nu" };
+
+function popup(p) {
+  let h = `<strong>${esc(p.navn)}</strong><br>${esc(p.adresse)}`;
+  if (p.ca) h += ' <span class="muted">(omtrentlig placering)</span>';
+  if (STATUSTEKST[p.status]) {
+    h += `<br><b>${STATUSTEKST[p.status]}</b>`;
+    if (p.pris) h += ` · ${fmtKr(p.pris)}`;
+    if (p.areal) h += ` · ${p.areal} m²`;
+    if (p.url) h += `<br><a href="${esc(p.url)}" target="_blank" rel="noopener">Se salgssiden ↗</a>`;
+  }
+  if (p.site) h += `<br><a href="${esc(p.site)}" target="_blank" rel="noopener">Foreningens hjemmeside ↗</a>`;
+  if (p.cvr) h += `<br><a href="https://datacvr.virk.dk/enhed/virksomhed/${esc(p.cvr)}" target="_blank" rel="noopener">CVR ${esc(p.cvr)} ↗</a>`;
+  return h;
+}
+
+function renderKort() {
+  if (!map || !punkter) return;
+  const vis = new Set([...document.querySelectorAll(".legend input:checked")].map((i) => i.dataset.lag));
+  const q = $("f-q").value.trim().toLowerCase();
+  kortLag.clearLayers();
+  const valgt = punkter.filter((p) => vis.has(lag(p)) && (!q || `${p.navn} ${p.adresse}`.toLowerCase().includes(q)));
+  // vigtigste øverst: tegn de grå først og 'til salg' sidst
+  const orden = { cvr: 0, hjemmeside: 1, salgsside: 2, "til salg": 3 };
+  valgt.sort((a, b) => orden[lag(a)] - orden[lag(b)]).forEach((p) => {
+    const l = lag(p);
+    L.circleMarker([p.lat, p.lng], {
+      radius: l === "til salg" ? 9 : l === "salgsside" ? 6 : 5, color: "#fff", weight: 1,
+      fillColor: FARVE[l], fillOpacity: 0.9,
+    }).bindPopup(popup(p)).bindTooltip(p.navn).addTo(kortLag);
+  });
+  $("kort-count").textContent = `${valgt.length} foreninger vist`;
+  if (q && valgt.length) map.fitBounds(valgt.map((p) => [p.lat, p.lng]), { padding: [30, 30], maxZoom: 15 });
+  else if (!kortTilpasset && valgt.length) { map.fitBounds(valgt.map((p) => [p.lat, p.lng]), { padding: [20, 20] }); kortTilpasset = true; }
+}
+
+async function showTab(kort) {
+  $("view-tabel").hidden = kort;
+  $("view-kort").hidden = !kort;
+  $("tab-tabel").classList.toggle("on", !kort);
+  $("tab-kort").classList.toggle("on", kort);
+  document.body.classList.toggle("kortvisning", kort);  // på kortet gælder kun søgefeltet
+  history.replaceState(null, "", kort ? "#kort" : location.pathname + location.search);
+  if (!kort) return;
+  if (!map) {
+    map = L.map("map", { preferCanvas: true }).setView([55.6, 12.0], 8);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap-bidragydere" }).addTo(map);
+    kortLag = L.layerGroup().addTo(map);
+    document.querySelectorAll(".legend input").forEach((i) => i.addEventListener("input", renderKort));
+  }
+  if (!punkter) {
+    $("kort-count").textContent = "Henter foreninger ...";
+    try { punkter = await fetch("data/foreninger_kort.json").then((r) => r.json()); }
+    catch (e) { $("kort-count").textContent = "Kunne ikke hente kortdata."; return; }
+  }
+  setTimeout(() => { map.invalidateSize(); renderKort(); }, 50);
+}
+
 async function init() {
   const [data, meta] = await Promise.all([
     fetch("data/andelsboliger.json").then((r) => r.json()),
@@ -97,6 +159,10 @@ async function init() {
   fillBy();
   $("f-landsdel").addEventListener("input", fillBy);
   document.querySelectorAll(".filters input, .filters select, #sort").forEach((el) => el.addEventListener("input", render));
+  $("f-q").addEventListener("input", renderKort);
+  $("tab-tabel").onclick = () => showTab(false);
+  $("tab-kort").onclick = () => showTab(true);
+  if (location.hash === "#kort") showTab(true);
   $("reset").onclick = () => {
     document.querySelectorAll(".filters input").forEach((i) => (i.type === "checkbox" ? (i.checked = false) : (i.value = "")));
     document.querySelectorAll(".filters select").forEach((s) => (s.value = s.options[0].value));

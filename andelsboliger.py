@@ -35,7 +35,7 @@ from bs4 import BeautifulSoup
 UA = "TvangsauktionerOverblik/0.1 (privat hobbyprojekt; kontakt: https://github.com/janteren-12/tvangsauktioner)"
 DELAY = 2.0
 RELINK_DAYS = 7
-MAX_PAGES = 4  # salgssider pr. forening
+MAX_PAGES = 6  # salgssider pr. forening
 DATA = Path(__file__).parent / "data"
 FORENINGER = DATA / "foreninger.json"
 OUT = DATA / "andelsboliger.json"
@@ -49,14 +49,24 @@ EKSTRA = [
 
 SALE_LINK = re.compile(
     r"til[\s_-]*salg|for-sale|ledige?[\s_-]*(bolig|lejlighed|andel)|(andel|bolig|lejlighed)(e|er)?[\s_-]*til[\s_-]*salg|"
-    r"salg[\s_-]*af[\s_-]*(andel|bolig|lejlighed)|k[øo]b[\s_-]*af[\s_-]*andel|ledig[\s_-]*andel|s[æa]lges", re.I)
+    r"salg[\s_-]*af[\s_-]*(andel|bolig|lejlighed)|k[øo]b[\s_-]*af[\s_-]*andel|ledig[\s_-]*andel|s[æa]lges|"
+    r"k[øo]b[\s_-]*(og|&|og-)?[\s_-]*salg|handel|salgsopstilling|ledige[\s_-]*(andele|lejligheder)|venteliste", re.I)
 SKIP_LINK = re.compile(r"\.(pdf|docx?|xlsx?|jpe?g|png|zip)$|login|logout|member|wp-admin|mailto:|tel:|vedt[æa]gt|"
                        r"probo\.dk/for-sale", re.I)  # ProBo's 'til salg' viser kun boligsiden.dk's mæglerannoncer
+_BOLIG = r"(?:ledige\s+|aktuelle\s+)?(?:andelsboliger|andelslejligheder|boliger|andele|lejligheder|andel|lejlighed|bolig)\b"
 NEG = re.compile(
-    r"ingen\s+(?:ledige\s+|aktuelle\s+)?(?:boliger|andele|lejligheder|andelsboliger|andelslejligheder)|"
-    r"(?:pt\.?|p\.t\.|i øjeblikket|lige nu|for tiden|aktuelt|for øjeblikket)\s+ingen|"
-    r"ingen\s+(?:til\s+salg|ledige)|ikke\s+nogen\s+(?:ledige|boliger|andele|lejligheder)|"
-    r"der\s+er\s+(?:ikke|ingen)\s+(?:nogen\s+)?(?:ledige|boliger|andele|lejligheder)", re.I)
+    rf"\bingen\s+{_BOLIG}|"
+    rf"(?:pt\.?|p\.t\.|i øjeblikket|lige nu|for tiden|aktuelt|for øjeblikket)\s+(?:er\s+der\s+)?\bingen\s+(?:{_BOLIG}|til\s+salg)|"
+    r"\bingen\s+til\s+salg|ikke\s+(?:nogen|en|et)\s+(?:ledig\w*\s+)?(?:andel|bolig|lejlighed)\w*\s+til\s+salg|"
+    rf"ikke\s+nogen\s+{_BOLIG}|ikke\s+orienteret\s+om\s+{_BOLIG}|"
+    rf"der\s+er\s+(?:ikke|ingen)\s+(?:nogen\s+)?{_BOLIG}", re.I)
+# tegn på et konkret opslag: adresse med etage, åbent hus med dato, eller salgsfelter fra en annonce/tabel
+ADR = re.compile(r"\b[A-ZÆØÅ][\wæøåé.-]+(?:vej|gade|allé|alle|stræde|vænge|vænget|park|have|plads|boulevard|torv|bakke|parken)"
+                 r"\s+\d+\s?[A-Za-z]?,?\s+(?:\d{1,2}\.?\s*(?:sal|th|tv|mf|t\.?h\.?|t\.?v\.?|\d)?|st\.?(?:\s*(?:th|tv|mf))?|stuen|kld\.?)", re.U)
+DATO = r"(?:(?<!kl\.\s)(?<!kl\s)\b\d{1,2}\s?[./]\s?(?:0?[1-9]|1[0-2])\b(?![.:]?\d)|\d{1,2}\.\s*(?:jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)\w*)"
+AABENT = re.compile(rf"(?:åbent\s+hus|fremvis\w*)\W(?:[^.]|\.(?=\s?\d)){{0,60}}{DATO}", re.I)
+FELT = re.compile(r"udbudspris|samlet\s+pris|salgspris|pris\s+i\s+alt|bolignr|andel\s+nr|andelsnr|overtagelse(?:sdato)?\s*:|"
+                  r"overdragelse(?:sdato(?:en)?)?\s+(?:er\s+)?(?:pr\.|d\.|den)|til\s+salg\s+pr\.\s*\d|salgsopstilling", re.I)
 # sætninger der siger at noget ER til salg (uden 'ingen' foran)
 POS = re.compile(
     r"(?<!ingen )(?<!ikke )\b(?:følgende|ledig|ledige|en|et|1|to|tre|flere)\s+(?:andel|andele|lejlighed|lejligheder|bolig|boliger|"
@@ -66,6 +76,7 @@ POS = re.compile(
     r"(?:har\s+vi|vi\s+har)\s+(?:nu\s+)?(?:en|et|\d)\s+(?:ledig\s+)?(?:andel|lejlighed|bolig)\w*\s+til\s+salg", re.I)
 # tekst lige før et match, der viser at det er en vejledning eller et 'hvis/når' - ikke et konkret salg
 BETINGET = re.compile(r"(?:når|så snart|hvis|såfremt|kommer|bliver|inden|før|eksempel|eksemplet|f\.eks\.?|fx|ifølge årsrapport|"
+                      r"typisk|omegnen|omkring|cirka|ca\.|mellem|fra|op til|ligger på|"
                       r"årsrapport|regnskab|beregn\w*|andelskrone|pr\.?\s*m2|pr\.?\s*m²|x\s*\d+\s*kvm|maksimal\w*|max\.?)\W(?:[^.!?]|\.(?=\d)){0,90}$", re.I)
 PRIS = re.compile(r"(?:(?:pris|andelsværdi|købesum|salgspris|kr\.?)\D{0,25}?(\d{1,3}(?:\.\d{3}){1,2}))|"
                   r"(?:(\d{1,3}(?:\.\d{3}){1,2})\s*(?:kr|,-|dkk))", re.I)
@@ -169,7 +180,11 @@ def analyse(text):
     pris = None
     for m in PRIS.finditer(text):
         v = num(m.group(1) or m.group(2))
-        before, after = text[max(0, m.start() - 120):m.start()], text[m.end():m.end() + 3]
+        before, after = text[max(0, m.start() - 120):m.start()], text[m.end():m.end() + 20]
+        if re.match(r"\s*(?:,-|,00)?\s*(?:kr\.?|dkk)?\s*(?:til|og)\s+(?:kr\.?\s*)?\d", after, re.I):
+            continue  # interval: 'kr. 1.858.000 til kr. 2.052.750' 
+        if re.search(r"\d\s*(?:,-|,00)?\s*(?:kr\.?|dkk)?\s*til\s+(?:kr\.?\s*)?$", before, re.I):
+            continue  # slutningen af et interval
         if BETINGET.search(before) or re.search(r"\d\s*[–-]\s*$", before) or re.match(r"\s*[–-]\s*\d", after) \
                 or re.search(r"\d\s*[x×*+=]\s*[\d.]*\s*$|=\s*$", before[-40:]):
             continue  # regneeksempel, interval eller tal fra årsrapporten
@@ -179,15 +194,38 @@ def analyse(text):
     areal = next((int(m.group(1)) for m in AREAL.finditer(text) if 20 <= int(m.group(1)) <= 300), None)
     vaer = next((int(m.group(1)) for m in VAER.finditer(text) if 1 <= int(m.group(1)) <= 8), None)
     yd = YDELSE.search(text)
-    konkret = pris is not None and (areal or vaer or re.search(r"\b\d\.\s*(sal|th|tv|mf)\b|stuen", text, re.I))
-    pos = any(not BETINGET.search(text[max(0, m.start() - 80):m.start()]) for m in POS.finditer(text))
-    if (konkret or pos) and not neg:
+    typer = {m.group(1) for m in re.finditer(r"(\d)\s*-?\s*værelses", text, re.I)}
+    beloeb = set(re.findall(r"(?<![\d.])\d{1,2}(?:\.\d{3}){1,2}(?![\d.]\d)", text))
+    skaeve = [b for b in beloeb if int(b.replace(".", "")) >= 100_000 and int(b.replace(".", "")) % 100]
+    # flere lejlighedstyper med runde (beregnede) priser = prisliste; skæve beløb (fx 428.213 kr.) = konkrete boliger
+    prisliste = len(typer) >= 2 and len(beloeb) >= 2 and len(skaeve) < 2
+    konkret = pris is not None and not prisliste and (areal or vaer or re.search(r"\b\d\.\s*(sal|th|tv|mf)\b|stuen", text, re.I))
+    pos = any(not BETINGET.search(text[max(0, m.start() - 80):m.start()])
+              and not re.search(r"\b(?:om|uanset|at|hvordan|man|du)\s+(?:\w+\s+)?$", text[max(0, m.start() - 25):m.start()], re.I)
+              for m in POS.finditer(text))
+    if pris is None and FELT.search(text):  # salgstabel: 'Udbudspris' o.l. - tag første rimelige beløb efter feltet
+        rest = text[FELT.search(text).start():]
+        for m in re.finditer(r"(?<![\d.])(\d{1,2}\.\d{3}\.\d{3}|\d{3}\.\d{3})(?![\d.]\d)", rest):
+            before = rest[max(0, m.start() - 200):m.start()]
+            if re.search(r"eksempel|f\.\s?eks|\bfx\b|årsrapport", before, re.I) or re.search(r"[x×*=+]\s*[\d.\s]*$", before[-40:]):
+                continue  # regneeksempel
+            v = num(m.group(1))
+            if v and 100_000 <= v <= 15_000_000:
+                pris = v
+                break
+    adr = any(not re.search(r"formand|kontakt|bestyrelse|administrat|kasserer|næstformand|e-?mail|tlf", text[max(0, m.start() - 80):m.start()], re.I)
+              for m in ADR.finditer(text))
+    opslag = (adr and pris is not None) or bool(AABENT.search(text) and (pris or areal)) \
+        or bool(FELT.search(text) and pris is not None and (areal or vaer))
+    if opslag:  # et konkret opslag vejer tungere end fx 'ingen ledige erhvervslejemål' et andet sted på siden
+        status = "til salg"
+    elif (konkret or pos) and not neg:
         status = "til salg"
     elif neg and not konkret and not pos:
         status = "ingen"
     else:
         status = "uklar"
-    return {"status": status, "pris": pris, "areal": areal, "vaerelser": vaer, "ydelse": num(yd.group(1)) if yd else None}
+    return {"status": status, "opslag": opslag, "pris": pris, "areal": areal, "vaerelser": vaer, "ydelse": num(yd.group(1)) if yd else None}
 
 
 def check_forening(f, cache, today):
@@ -196,6 +234,7 @@ def check_forening(f, cache, today):
     site = f["site"]
     c = cache.get(site) or {}
     out = {}
+    home = None  # forsiden: bruges kun hvis den selv rummer et konkret opslag (nogle små foreninger har det dér)
     if f.get("direkte"):
         pages = [site]
     elif c.get("links") is not None and (date.fromisoformat(today) - date.fromisoformat(c["fundet"])).days < RELINK_DAYS:
@@ -209,16 +248,32 @@ def check_forening(f, cache, today):
             return out, False
         pages = sale_links(soup, base)
         cache[site] = {"links": pages, "fundet": today}
+        home = (base, soup)
+    if not f.get("direkte") and site.rstrip("/") not in [x.rstrip("/") for x in pages]:
+        pages = pages + [None]  # None = forsiden
     for p in pages:
-        if not fx.allowed(p):
+        if p is None:
+            if home is None:
+                if not fx.allowed(site):
+                    continue
+                try:
+                    home = fx.get(site)
+                except requests.RequestException:
+                    continue
+            url, soup = home
+            p = site
+        elif not fx.allowed(p):
             continue
-        try:
-            url, soup = fx.get(p)
-        except requests.RequestException:
-            continue
+        else:
+            try:
+                url, soup = fx.get(p)
+            except requests.RequestException:
+                continue
         titel = (soup.title.get_text(" ", strip=True) if soup.title else "")[:120]
         text = main_text(soup)
         rec = analyse(text)
+        if p == site and not f.get("direkte") and p not in (cache.get(site) or {}).get("links", []) and not rec["opslag"]:
+            continue
         rec.update({
             "id": p, "url": url, "titel": titel, "forening": f["navn"], "cvr": f.get("cvr"), "site": site,
             "postnr": f.get("postnr", ""), "by": f.get("by", ""), "landsdel": landsdel(f.get("postnr")),
@@ -279,9 +334,10 @@ def main():
         old[k] = {**prev, **rec, "tjekket": today, "paa_sitet": True, "sidst_set": today}
         old[k].setdefault("foerst_set", today)
     # sider vi ikke fandt igen: kun 'væk', hvis foreningens hjemmeside faktisk kunne nås
+    aktive = {f["site"] for f in foreninger}
     for k, a in old.items():
-        if k not in found and a.get("site") in reached:
-            a["paa_sitet"] = False
+        if k not in found and (a.get("site") in reached or (args.limit is None and a.get("site") not in aktive)):
+            a["paa_sitet"] = False  # siden er væk, eller hjemmesiden er ikke længere koblet til en forening
 
     result = sorted(old.values(), key=lambda a: (a.get("forening", ""), a["url"]))
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=0), encoding="utf-8")
