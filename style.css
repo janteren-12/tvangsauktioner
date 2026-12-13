@@ -39,3 +39,7 @@ footer { margin:20px auto 30px; color:var(--mute); font-size:.85rem; }
 .topnav a.on { background:var(--accent); color:#fff; border-color:var(--accent); }
 td.wrap { white-space:normal; min-width:240px; max-width:420px; }
 .muted { color:var(--mute); font-size:.85rem; }
+.legend { display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; margin-bottom:8px; }
+.dot { display:inline-block; width:11px; height:11px; border-radius:50%; border:1px solid rgba(0,0,0,.25); }
+.leaflet-popup-content { font-size:.85rem; line-height:1.4; }
+.kortvisning .filters > :not(:first-child), .kortvisning .bar > strong, .kortvisning .bar > label, .kortvisning #coverage { display:none; }

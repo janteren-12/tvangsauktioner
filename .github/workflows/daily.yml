@@ -22,6 +22,18 @@ jobs:
         run: python kommuner.py
         continue-on-error: true
         timeout-minutes: 30
+      - name: Andelsboligforeningers hjemmesider
+        run: python foreninger.py
+        continue-on-error: true
+        timeout-minutes: 30
+      - name: Andelsboliger til salg hos foreningerne
+        run: python andelsboliger.py
+        continue-on-error: true
+        timeout-minutes: 40
+      - name: Kort over andelsboligforeninger
+        run: python geo.py --max 300
+        continue-on-error: true
+        timeout-minutes: 15
       - name: Gem ændringer
         run: |
           git config user.name "daglig-opdatering"

@@ -12,6 +12,16 @@ try { lastVisit = localStorage.getItem("lastVisitKommunale"); } catch (e) {}
 const udloebet = (a) => a.frist && a.frist < today;
 const nySidenSidst = (a) => lastVisit && a.foerst_set > lastVisit;
 
+// Titler der kun består af den slags ord, er oversigtssider ("Ejendomme til salg", "Udbud af arealer") - ikke et konkret salg
+const GENERISK = new Set(("ejendomme ejendom til salg af og udbud aktuelle arealer areal byggegrunde byggegrund grunde grund " +
+  "storparceller storparcel parcelhusgrunde parcelhusgrund erhvervsgrunde erhvervsgrund erhvervsejendomme erhvervsejendom " +
+  "erhvervsarealer erhvervsareal boliggrunde bygninger mindre kommunale kommunens ledige sælges salgs efter nedrivning uden " +
+  "byggeret med kontakt se vores t").split(" "));
+const generiskTitel = (t) => (t || "").toLowerCase().split(/[^a-zæøå0-9]+/).filter(Boolean).every((w) => GENERISK.has(w));
+// Et konkret salg: ikke en samleside, ikke udlejning, og enten en bestemt titel (adresse, sted) eller en pris/frist
+const konkret = (a) => !a.samlet_side && !/^\s*udleje/i.test(a.titel || "") &&
+  (!generiskTitel(a.titel) || a.pris != null || a.pris_m2 != null || !!a.frist);
+
 function fillSelect(id, values) {
   [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, "da")).forEach((v) => {
     const o = document.createElement("option");
@@ -25,6 +35,7 @@ function filtered() {
   const kat = $("f-kat").value, ld = $("f-landsdel").value, km = $("f-kommune").value;
   return all.filter((a) => {
     if (!a.paa_sitet) return false;
+    if (!$("f-oversigt").checked && !konkret(a)) return false;
     if ($("f-aktiv").checked && (a.status === "solgt" || udloebet(a))) return false;
     if (q && !`${a.titel} ${a.beskrivelse} ${a.kommune}`.toLowerCase().includes(q)) return false;
     if (kat && a.kategori !== kat) return false;
