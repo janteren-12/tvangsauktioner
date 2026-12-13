@@ -15890,5 +15890,35 @@
 "lng": 12.51518,
 "kilde": "site",
 "adresse": "Aarestrupsvej 9, 2500"
+},
+"site|https://blommehaven.boligforeningsweb.dk/": null,
+"site|https://ab-bogelunden.boligforeningsweb.dk/": null,
+"site|https://dueholm.boligforeningsweb.dk/": null,
+"site|https://falcken.probo.dk/": {
+"lat": 55.69723,
+"lng": 12.53872,
+"kilde": "site",
+"adresse": "Lundtoftegade 80, 2200"
+},
+"site|https://andelsboligforeningen-granlunden.boligforeningsweb.dk/": null,
+"site|https://ab-henriettegarden.boligforeningsweb.dk/": null,
+"site|https://ab-hojen.boligforeningsweb.dk/": null,
+"site|https://streckers.dk/ved-kajen/": {
+"lat": 55.68004,
+"lng": 12.59096,
+"kilde": "site",
+"adresse": "Nyhavn 43, 1051"
+},
+"site|https://venneminde.probo.dk/": {
+"lat": 55.70994,
+"lng": 12.56902,
+"kilde": "site",
+"adresse": "Ourøgade 40, 2100"
+},
+"site|https://abkornerupsgaard.probo.dk/": {
+"lat": 55.63944,
+"lng": 12.07702,
+"kilde": "site",
+"adresse": "Bredgade 23C, 4000"
 }
 }

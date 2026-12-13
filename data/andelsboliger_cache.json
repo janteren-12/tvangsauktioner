@@ -3024,5 +3024,11 @@
 "https://aprilhusene.probo.dk/": {
 "links": [],
 "fundet": "2026-12-11"
+},
+"https://abgadekaeret.dk/": {
+"links": [
+"https://abgadekaeret.dk/kontakt.html"
+],
+"fundet": "2026-12-13"
 }
 }
