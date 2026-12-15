@@ -3030,5 +3030,51 @@
 "https://abgadekaeret.dk/kontakt.html"
 ],
 "fundet": "2026-12-13"
+},
+"https://blommehaven.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://ab-bogelunden.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://dueholm.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://andelsboligforeningen-granlunden.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://ab-henriettegarden.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://ab-hojen.boligforeningsweb.dk/": {
+"links": [
+"https://ab-hojen.boligforeningsweb.dk/andel-til-salg"
+],
+"fundet": "2026-12-14"
+},
+"https://falcken.probo.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://strand.probo.dk/": {
+"links": [],
+"fundet": "2026-12-14"
+},
+"https://venneminde.probo.dk/": {
+"links": [
+"https://venneminde.probo.dk/820ba132-b514-427b-91c4-fa4a0c5386e4/"
+],
+"fundet": "2026-12-14"
+},
+"https://abkornerupsgaard.probo.dk/": {
+"links": [
+"https://abkornerupsgaard.probo.dk/55c9502c-b727-4864-a7ad-d19894396d95/"
+],
+"fundet": "2026-12-14"
 }
 }
