@@ -3086,5 +3086,31 @@
 "https://ab-margrethehabsparken.boligforeningsweb.dk/": {
 "links": [],
 "fundet": "2026-12-16"
+},
+"https://ab-svanedammen.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-16"
+},
+"https://ab-sobrinken.boligforeningsweb.dk/": {
+"links": [
+"https://ab-sobrinken.boligforeningsweb.dk/venteliste"
+],
+"fundet": "2026-12-16"
+},
+"https://ab-herregardsparken.boligforeningsweb.dk/": {
+"links": [
+"https://ab-herregardsparken.boligforeningsweb.dk/kob-af-andel"
+],
+"fundet": "2026-12-16"
+},
+"https://ydunsparken.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-16"
+},
+"https://andelsboligforeningen-byvaenget.boligforeningsweb.dk/": {
+"links": [
+"https://andelsboligforeningen-byvaenget.boligforeningsweb.dk/aktuel-bolig-til-salg"
+],
+"fundet": "2026-12-16"
 }
 }
