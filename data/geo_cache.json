@@ -15920,5 +15920,11 @@
 "lng": 12.07702,
 "kilde": "site",
 "adresse": "Bredgade 23C, 4000"
+},
+"site|https://ab-herregardsparken.boligforeningsweb.dk/": {
+"lat": 55.65227,
+"lng": 12.11043,
+"kilde": "site",
+"adresse": "Skovlyst 25, 4000"
 }
 }
