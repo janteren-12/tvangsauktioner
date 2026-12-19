@@ -12,10 +12,10 @@
   "url": "https://www.faxekommune.dk/da/erhverv/grunde-til-salg/ejendomme-til-salg",
   "kommune": "Faxe",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Storparceller til salg",
@@ -30,10 +30,10 @@
   "url": "https://www.faxekommune.dk/da/erhverv/grunde-til-salg/storparceller-til-salg",
   "kommune": "Faxe",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Byggegrunde",
@@ -48,12 +48,12 @@
   "url": "https://fredensborg.dk/kommunen/kommunen-i-udvikling/byggegrunde",
   "kommune": "Fredensborg",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "3bf5d9b9503c6b5456b6c892e797a53051c0477b",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme og grunde til salg",
@@ -68,12 +68,13 @@
   "url": "https://www.glostrup.dk/borger/bolig-og-byggeri/find-bolig-og-ejendomssalg/ejendomme-og-grunde-til-salg",
   "kommune": "Glostrup",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
-  "hash": "2916401923ed616a8a9bfd03c6b3297cf4940b55",
+  "tjekket": "2026-12-18",
+  "hash": "466e2ba7c316eb46897d1f427f1351c8ba5b6ddb",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18",
+  "aendret": "2026-12-18"
  },
  {
   "titel": "Grunde og bygninger",
@@ -126,10 +127,10 @@
   "url": "https://greve.dk/erhverv/grunde-og-bygninger/konkurrence-om-udviklingen-af-lunden-og-hoejen-i-tune",
   "kommune": "Greve",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-09",
+  "tjekket": "2026-12-16",
   "foerst_set": "2026-12-09",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Erhvervsarealer i Græsted",
@@ -144,10 +145,10 @@
   "url": "https://gribskov.dk/erhverv/salg-af-grunde-og-ejendomme/erhvervsarealer-i-graested",
   "kommune": "Gribskov",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Erhvervsarealer i Helsinge",
@@ -162,10 +163,10 @@
   "url": "https://gribskov.dk/erhverv/salg-af-grunde-og-ejendomme/erhvervsarealer-i-helsinge",
   "kommune": "Gribskov",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Konkurrenceudsættelse af 2-årig rammeaftale om ejendomsmæglerbistand",
@@ -198,10 +199,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/anemonevaenget-32-4800-nykoebing-f",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Byggegrunde",
@@ -216,10 +217,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ellehammersvej 36, 4840 Nørre Alslev",
@@ -234,10 +235,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/ellehammersvej-36-4840-noerre-alslev",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Fibigergårdsvej 40, 4850 Stubbekøbing",
@@ -252,10 +253,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/fibigergaardsvej-40-4850-stubbekoebing",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Grunde efter nedrivning",
@@ -270,10 +271,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/grunde-efter-nedrivning",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Guldborghave",
@@ -288,10 +289,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/guldborghave",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Hermelinvej 4, Mårvej 4 og 6, Horreby, 4800 Nykøbing F",
@@ -306,10 +307,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/hermelinvej-4-maarvej-4-og-6-horreby-4800-nykoebing-f",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Horbelev - Kirsebærvænget",
@@ -324,10 +325,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/horbelev-kirsebaervaenget",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Hvedevænget 4, 4880 Nysted",
@@ -342,10 +343,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/hvedevaenget-4-4880-nysted",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Idestrup",
@@ -360,10 +361,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/idestrup",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Kettinge - Høgevej",
@@ -378,10 +379,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/kettinge-hoegevej",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Kirsebærvænget 1 og 2, 4871 Horbelev",
@@ -396,10 +397,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/kirsebaervaenget-1-og-2-4871-horbelev",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Møllemarken og Slotsmarken, 4850 Stubbekøbing",
@@ -414,10 +415,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/moellemarken-og-slotsmarken-4850-stubbekoebing",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Nysted",
@@ -432,10 +433,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/nysted",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Nørre Alslev",
@@ -450,10 +451,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/noerre-alslev",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Reinholdt Hansensvej 2, 4863 Eskilstrup",
@@ -468,10 +469,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/reinholdt-hansensvej-2-4863-eskilstrup",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Rosenvænget 11, 4880 Nysted",
@@ -486,10 +487,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/rosenvaenget-11-4880-nysted",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Sakskøbing - Møllehaven",
@@ -504,10 +505,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/sakskoebing-moellehaven",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Sakskøbing - Vibevej",
@@ -522,10 +523,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/sakskoebing-vibevej",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Sydfalster - Gedser",
@@ -540,10 +541,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/sydfalster-gedser",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Sydfalster - Væggerløse",
@@ -558,10 +559,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/sydfalster-vaeggerloese",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ådalen 11, 4850 Stubbekøbing",
@@ -576,10 +577,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/aadalen-11-4850-stubbekoebing",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Øster Ulslev",
@@ -594,10 +595,10 @@
   "url": "https://www.guldborgsund.dk/borger/flytte-bo-og-bygge/byggegrunde-og-andre-grunde/byggegrunde/oester-ulslev",
   "kommune": "Guldborgsund",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Salg af grunde og bygninger",
@@ -612,13 +613,13 @@
   "url": "https://halsnaes.dk/erhverv/grunde-og-erhvervslokaler/salg-af-grunde-og-bygninger",
   "kommune": "Halsnæs",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
-  "hash": "863b8334e258d626fc0d1f3c00993000895fc65d",
+  "tjekket": "2026-12-18",
+  "hash": "2ad45b6b1e8ee28701963784a94d15ea97f484e5",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
-  "aendret": "2026-12-02"
+  "sidst_set": "2026-12-18",
+  "aendret": "2026-12-18"
  },
  {
   "titel": "Salg af ejendomme",
@@ -633,10 +634,10 @@
   "url": "https://www.helsingor.dk/virksomhed/salg-af-grunde-og-ejendomme/salg-af-ejendomme",
   "kommune": "Helsingør",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Salg af erhvervsgrunde",
@@ -651,10 +652,10 @@
   "url": "https://www.helsingor.dk/virksomhed/salg-af-grunde-og-ejendomme/salg-af-grunde",
   "kommune": "Helsingør",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme til salg",
@@ -674,7 +675,7 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme til salg og forpagtninger i udbud",
@@ -689,12 +690,12 @@
   "url": "https://www.hvidovre.dk/om-kommunen/ejendomme-til-salg-og-forpagtninger-i-udbud",
   "kommune": "Hvidovre",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "d4476df08abdefbad489247463e078370aa47ed6",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ledige erhvervsgrunde, bygninger og lokaler",
@@ -709,12 +710,12 @@
   "url": "https://www.hvidovre.dk/erhverv/byggeri-og-erhvervsomraader/ledige-erhvervsgrunde-bygninger-og-lokaler",
   "kommune": "Hvidovre",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "2773302fdda8e75749b67a852543297eb606142a",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Grunde og ejendomme til salg",
@@ -729,12 +730,12 @@
   "url": "https://www.htk.dk/erhvervsliv/vaekst-og-erhverv/grunde-og-ejendomme-til-salg",
   "kommune": "Høje-Taastrup",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "055b41e1396f041c3d25f2ced503ef2110da7181",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme til salg",
@@ -749,10 +750,10 @@
   "url": "https://www.kalundborg.dk/erhverv/salg-af-kommunale-ejendomme-og-arealer/ejendomme-til-salg",
   "kommune": "Kalundborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Parcelhusgrunde og mindre arealer",
@@ -767,10 +768,10 @@
   "url": "https://www.kalundborg.dk/erhverv/salg-af-kommunale-ejendomme-og-arealer/parcelhusgrunde-og-mindre-arealer",
   "kommune": "Kalundborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Projektarealer, landbrugsarealer og erhvervsejendomme",
@@ -785,10 +786,10 @@
   "url": "https://www.kalundborg.dk/erhverv/salg-af-kommunale-ejendomme-og-arealer/projektarealer-landbrugsarealer-og-erhvervsejendomme",
   "kommune": "Kalundborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Byggegrunde i Møllebankerne",
@@ -803,10 +804,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/byggegrunde-i-moellebankerne",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Byggegrunde i Møllebankerne",
@@ -821,10 +822,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/byggegrunde-i-moellebankerne-2",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Campus Køge",
@@ -839,10 +840,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/campus-koege",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme til salg til erhverv i Bjæverskov Vest",
@@ -857,10 +858,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/ejendomme-til-salg-til-erhverv-i-bjaeverskov-vest",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Erhverv nord for Egedesvej/ Odinhesten",
@@ -875,10 +876,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/erhverv-nord-for-egedesvej-odinhesten",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Erhvervsgrunde T",
@@ -893,10 +894,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/erhvervsgrunde-t",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Foldagervej/Halvmånen",
@@ -911,10 +912,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/foldagervejhalvmaanen",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Køge Nord - Ymersvej",
@@ -929,10 +930,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/koege-nord-ymersvej",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Køge Nord - stationsnært kontorbyggeri",
@@ -947,10 +948,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/koege-nord-stationsnaert-kontorbyggeri",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Lykkebækvej (Bellingeparken)",
@@ -965,10 +966,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/lykkebaekvej-bellingeparken",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Parcelhusgrunde i Herfølge Kohave",
@@ -983,10 +984,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/parcelhusgrunde-i-herfoelge-kohave",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Pogebanken 12, Herfølge",
@@ -1001,10 +1002,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/pogebanken-12-herfoelge",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ringstedvej 523",
@@ -1019,10 +1020,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/ringstedvej-523",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Storparceller",
@@ -1037,10 +1038,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/storparceller",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Storparceller ved Køge Idrætspark - Trekanten og gammel Nettogrund",
@@ -1055,10 +1056,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/storparceller-ved-koege-idraetspark-trekanten-og-gammel-nettogrund",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af arealer",
@@ -1109,10 +1110,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/udbud-af-del-af-plantebaelte-ved-sandvadsvej-4600-koege",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af fællesarealer",
@@ -1127,10 +1128,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/udbud-af-faellesarealer",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af parceller til dobbelt- eller fritliggende huse",
@@ -1145,10 +1146,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/udbud-af-parceller-til-dobbelt-eller-fritliggende-huse",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udleje til etablering af kombiterminal",
@@ -1163,10 +1164,10 @@
   "url": "https://www.koege.dk/borger/bolig-og-byggeri/byggegrunde-og-ejendomme-til-salg/udleje-til-etablering-af-kombiterminal",
   "kommune": "Køge",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme til salg",
@@ -1181,12 +1182,12 @@
   "url": "https://lejre.dk/borger/bolig-byggeri-og-affald/ejendomme-til-salg",
   "kommune": "Lejre",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "bf1357848d2bceaedf62a713ac64ee100211be99",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-11-17"
  },
  {
@@ -1202,10 +1203,10 @@
   "url": "https://www.lolland.dk/erhverv/byggegrunde/aktuelle-udbud-af-ejendomme-og-byggegrunde",
   "kommune": "Lolland",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Grunde uden byggeret",
@@ -1220,10 +1221,10 @@
   "url": "https://www.lolland.dk/erhverv/byggegrunde/grunde-uden-byggeret",
   "kommune": "Lolland",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Parcelhusgrunde til salg",
@@ -1238,10 +1239,10 @@
   "url": "https://www.lolland.dk/erhverv/byggegrunde/parcelhusgrunde-til-salg",
   "kommune": "Lolland",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af erhvervsareal, Maribo Erhvervspark",
@@ -1256,10 +1257,10 @@
   "url": "https://www.lolland.dk/erhverv/byggegrunde/udbud-af-erhvervsareal-maribo-erhvervspark",
   "kommune": "Lolland",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-09",
+  "tjekket": "2026-12-16",
   "foerst_set": "2026-11-24",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Ejendomme til salg",
@@ -1274,12 +1275,12 @@
   "url": "https://www.ltk.dk/erhverv/byggeri-og-ejendomme/ejendomme-til-salg",
   "kommune": "Lyngby-Taarbæk",
   "landsdel": "Hovedstaden",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "075b562dcfd0414d3feec2438e81410a9f08e356",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-12-05"
  },
  {
@@ -1295,10 +1296,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/parcelhusgrunde-kvaedevaenget-ved-appenaes-4700-naestved",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Byggegrund på Parkvej 33 i Sandved, 4700 Næstved",
@@ -1313,10 +1314,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/parcelhusgrund-parkvej-33-4262-sandved",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Erhvervsgrunde",
@@ -1331,12 +1332,12 @@
   "url": "https://www.naestved.dk/erhverv/erhvervsgrunde",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "6e654f3651387eafd85ad04fa35c6700a8c04644",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Salg af lejegrunde på Fodbygårdsvej, 4700 Næstved",
@@ -1351,10 +1352,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/salg-af-lejegrunde-paa-fodbygaardsvej-4700-naestved",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af jordbrugsparcel på Ølsevej 8, Sandby, Glumsø - SOLGT",
@@ -1369,10 +1370,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/jordbrugsparcel-paa-oelsevej-8-i-sandby-glumsoe-solgt",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af parcelhusgrund - Tåstrupvej 10 i Hyllinge, 4700 Næstved",
@@ -1387,10 +1388,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/parcelhusgrund-taastrupvej-10-i-hyllinge-4700-naestved",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af parcelhusgrund på Kærsagrene 35 i Næstved Nord",
@@ -1405,10 +1406,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/udbud-af-parcelhusgrund-paa-kaersagrene-35-i-naestved-nord",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Udbud af parcelhusgrunde på Møllesvinget i Glumsø",
@@ -1423,10 +1424,10 @@
   "url": "https://www.naestved.dk/bolig-og-miljoe/byggegrunde-og-ejendomme-til-salg/byggegrunde-og-ejendomme-til-salg/udbud-af-parcelhusgrunde-paa-moellesvinget-i-glumsoe",
   "kommune": "Næstved",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Salg af kommunale ejendomme og arealer - Odsherred Kommune",
@@ -1441,13 +1442,13 @@
   "url": "https://www.odsherred.dk/da/starte-og-drive-virksomhed/teknik-og-miljoe-for-virksomheder/erhvervsbyggeri-og-erhvervsgrunde/erhvervsjord-grunde-og-ejendomme/salg-af-kommunale-ejendomme-og-arealer",
   "kommune": "Odsherred",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
-  "hash": "da65f5250d04558cb8d7a42f11eaea1692b3da9d",
+  "tjekket": "2026-12-18",
+  "hash": "658ade036c6ccb72978563c4f9ddc371e804d300",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
-  "aendret": "2026-11-18"
+  "sidst_set": "2026-12-18",
+  "aendret": "2026-12-17"
  },
  {
   "titel": "Erhvervsgrunde i Ringsted",
@@ -1467,7 +1468,7 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Grunde til salg",
@@ -1487,7 +1488,7 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Byvejen 16, 4130 Viby Sjælland - genudbud - Roskilde Kommune",
@@ -1502,10 +1503,10 @@
   "url": "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/grunde-til-salg-1/byvejen-16-4130-viby-sjaelland-genudbud",
   "kommune": "Roskilde",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Grunde til salg - Roskilde Kommune",
@@ -1520,12 +1521,12 @@
   "url": "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/grunde-til-salg",
   "kommune": "Roskilde",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "199616237a68c3250010fa636077b0c1a8ecf32f",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-12-07"
  },
  {
@@ -1541,10 +1542,10 @@
   "url": "https://www.roskilde.dk/da-dk/service-og-selvbetjening/erhverv/byggeri-grunde-planer-og-horinger/erhvervsgrunde-til-salg/sct-hans-parkhus",
   "kommune": "Roskilde",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Universitetsparken 6, Trekroner - Roskilde Kommune",
@@ -1559,10 +1560,10 @@
   "url": "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/grunde-til-salg-1/universitetsparken-6-trekroner",
   "kommune": "Roskilde",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Universitetsparken 6, Trekroner, 4000 Roskilde - Roskilde Kommune",
@@ -1577,10 +1578,10 @@
   "url": "https://www.roskilde.dk/da-dk/service-og-selvbetjening/erhverv/byggeri-grunde-planer-og-horinger/erhvervsgrunde-til-salg/universitetsparken-6-trekroner-4000-roskilde",
   "kommune": "Roskilde",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Agersø byggegrunde - Slagelse Kommune",
@@ -1595,10 +1596,10 @@
   "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/byggeri-bbr-lokalplaner-og-kommuneplan/byggegrunde-til-salg/agersoe-byggegrunde",
   "kommune": "Slagelse",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-11",
+  "tjekket": "2026-12-18",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Boligarealer til salg - Slagelse Kommune",
@@ -1613,12 +1614,12 @@
   "url": "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/boligarealer-til-salg",
   "kommune": "Slagelse",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "773eb99f93065f69a891ea1db80dbd53d6791c79",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-12-04"
  },
  {
@@ -1634,12 +1635,12 @@
   "url": "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/erhvervsgrunde-til-salg",
   "kommune": "Slagelse",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "379d2cd2eee5b8bbe8bb2331a3c396805411c41c",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-12-04"
  },
  {
@@ -1655,12 +1656,12 @@
   "url": "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/ejendomme-til-salg",
   "kommune": "Slagelse",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "718556f5d69de6c10ec874a8aaeab8367a2d2ef7",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-12-10"
  },
  {
@@ -1676,12 +1677,13 @@
   "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/bolig/byggegrunde-og-ejendomme-til-salg",
   "kommune": "Solrød",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
-  "hash": "670be2446681cec5aea4fb791dade74e4a9e4ec3",
+  "tjekket": "2026-12-18",
+  "hash": "84c0672d0fbe741658740a81cfe4ea0003fcfa75",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18",
+  "aendret": "2026-12-14"
  },
  {
   "titel": "Erhvervsgrunde til salg",
@@ -1696,13 +1698,13 @@
   "url": "https://soroe.dk/service-og-selvbetjening/erhverv-og-virksomheder/erhvervsgrunde-til-salg",
   "kommune": "Sorø",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
-  "hash": "d32c98eedde4ba7012943a89ded56443f079e480",
+  "tjekket": "2026-12-18",
+  "hash": "dfc5836772191361393caa9f03a7aa779bb1ce33",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
-  "aendret": "2026-11-14"
+  "sidst_set": "2026-12-18",
+  "aendret": "2026-12-18"
  },
  {
   "titel": "Attraktive erhvervsgrunde i Hårlev sælges",
@@ -1735,10 +1737,10 @@
   "url": "https://www.stevns.dk/service-and-selvbetjening/erhverv/salg-af-ejendomme-og-erhvervsgrunde/grunde-ved-kysten-i-stroeby-udbydes-til-samlet-salg",
   "kommune": "Stevns",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-07",
+  "tjekket": "2026-12-14",
   "foerst_set": "2026-11-23",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Unik udviklingsmulighed nær kysten – projektareal i Strøby",
@@ -1789,10 +1791,10 @@
   "url": "https://www.vordingborg.dk/erhverv/erhvervsejendomme-og-erhvervsgrunde-til-salg/erhvervsejendomme-til-salg",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Erhvervsgrund i udkanten af Stege by sælges",
@@ -1825,10 +1827,10 @@
   "url": "https://www.vordingborg.dk/erhverv/erhvervsejendomme-og-erhvervsgrunde-til-salg/erhvervsgrunde-til-salg/business-park-vordingborg-ved-afkoersel-41-etape-2",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "KONTAKT",
@@ -1843,10 +1845,10 @@
   "url": "https://www.vordingborg.dk/erhverv/erhvervsejendomme-og-erhvervsgrunde-til-salg/erhvervsgrunde-til-salg/moellegaarden-vordingborg-vest",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "KONTAKT",
@@ -1879,10 +1881,10 @@
   "url": "https://www.vordingborg.dk/erhverv/erhvervsejendomme-og-erhvervsgrunde-til-salg/erhvervsgrunde-til-salg/skydebanevej-4780-stege",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "KONTAKT",
@@ -1897,12 +1899,12 @@
   "url": "https://www.vordingborg.dk/borger/bolig-og-byggeri/boligejendomme-og-byggegrunde-til-salg",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-12",
+  "tjekket": "2026-12-18",
   "hash": "6e6b9639814f9be3a066dbb60ab1e66c8856c693",
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12",
+  "sidst_set": "2026-12-18",
   "aendret": "2026-11-17"
  },
  {
@@ -1918,10 +1920,10 @@
   "url": "https://www.vordingborg.dk/erhverv/erhvervsejendomme-og-erhvervsgrunde-til-salg/erhvervsgrunde-til-salg/industriparken-oerslev-erhvervspark-4760-vordingborg",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  },
  {
   "titel": "Èn af de sidste erhvervsgrunde i Ørslev sælges",
@@ -1936,9 +1938,9 @@
   "url": "https://www.vordingborg.dk/erhverv/erhvervsejendomme-og-erhvervsgrunde-til-salg/erhvervsgrunde-til-salg/industriparken-oerslev-erhvervspark-4760-vordingborg-2",
   "kommune": "Vordingborg",
   "landsdel": "Sjælland",
-  "tjekket": "2026-12-06",
+  "tjekket": "2026-12-13",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2026-12-12"
+  "sidst_set": "2026-12-18"
  }
 ]
