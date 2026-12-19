@@ -147,3 +147,9 @@ button.link { background:none; border:0; color:var(--accent); text-decoration:un
 .op-bm-hjaelp { flex-basis:100%; }
 .op-bm-hjaelp summary { cursor:pointer; color:var(--accent); }
 .op-bm-hjaelp ol { margin:8px 0; padding-left:20px; }
+
+/* om siden */
+.om > * { max-width:760px; }
+.om h2 { font-size:1.1rem; margin:22px 0 6px; }
+.om ul { padding-left:20px; }
+.om li { margin:4px 0; }

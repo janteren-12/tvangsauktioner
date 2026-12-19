@@ -10,7 +10,7 @@ import json
 import re
 import sys
 import time
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import requests
@@ -159,6 +159,20 @@ def fetch_landsdele():
     return out
 
 
+GLEMMES_EFTER = 14  # dage
+
+
+def glemmes(a, idag):
+    """Sand, når auktionen er overstået, aflyst eller væk fra kilden for mere end GLEMMES_EFTER dage siden."""
+    grænse = (idag - timedelta(days=GLEMMES_EFTER)).isoformat()
+    datoer = [(a.get("auktionsdato") or "")[:10]]
+    if not a.get("paa_sitet", True):
+        datoer.append(a.get("sidst_set") or "")
+    if a.get("status") == "canceled":
+        datoer.append(a.get("aflyst_set") or "")
+    return any(d and d < grænse for d in datoer)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=None, help="max antal nye detaljesider")
@@ -226,10 +240,18 @@ def main():
         if not a.get("kommune") and a.get("postnr") in kendt_km:
             a["kommune"] = kendt_km[a["postnr"]]
 
-    # auktioner der ikke længere er på sitet: marker som væk (behold historik)
+    # auktioner der ikke længere er på sitet: marker som væk
     for i, a in merged.items():
         a["paa_sitet"] = i in current_ids
         a["sidst_set"] = today if i in current_ids else a.get("sidst_set", today)
+        if a.get("status") == "canceled":
+            a.setdefault("aflyst_set", today)
+        else:
+            a.pop("aflyst_set", None)
+
+    # Adresse og matrikel peger på en ejer i økonomiske problemer (persondata). Vi viser kun kommende auktioner
+    # og sletter dem helt GLEMMES_EFTER dage efter, at auktionen er holdt, aflyst eller forsvundet fra kilden.
+    merged = {i: a for i, a in merged.items() if not glemmes(a, date.today())}
 
     result = sorted(merged.values(), key=lambda a: a.get("auktionsdato") or "9999")
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
