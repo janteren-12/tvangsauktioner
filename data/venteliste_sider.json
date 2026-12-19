@@ -4065,5 +4065,50 @@
 "aarlig": true,
 "bevis": "Optagelse på venteliste Ønskes optagelse på \"abTomsvænget's\" venteliste?",
 "tjekket": "2026-12-17"
+},
+"https://www.heimstaden.dk/ejendom/hostrups-have/": {
+"status": "aaben",
+"side": "https://www.heimstaden.dk/ejendom/hostrups-have/",
+"m2_min": 100,
+"m2_max": 100,
+"metode": "side",
+"link": "https://www.heimstaden.dk/ejendom/hostrups-have/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Er du nysgerrig og ønsker at høre mere om lejeboligerne i Hostrups have, kan du skrive dig på interesselisten her på siden.",
+"tjekket": "2026-12-19"
+},
+"https://abstrand.probo.dk/": {
+"tjekket": "2026-12-19"
+},
+"https://ab-hojen.boligforeningsweb.dk/": {
+"tjekket": "2026-12-19"
+},
+"https://ab-centrum.dk/": {
+"tjekket": "2026-12-19"
+},
+"https://streckers.dk/ved-kajen/": {
+"tjekket": "2026-12-19"
+},
+"https://abgadekaeret.dk/": {
+"status": "aaben",
+"side": "https://abgadekaeret.dk/kontakt.html",
+"enheder": 27,
+"metode": "formular",
+"link": "https://abgadekaeret.dk/kontakt.html",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Forside Om foreningen Boligtyper Dokumenter Kontakt/Venteliste Forside Om foreningen Boligtyper Dokumenter Kontakt/Venteliste Du kan kontakte A/B Gadekæret med nedstående formular.",
+"tjekket": "2026-12-19"
+},
+"https://abkornerupsgaard.probo.dk/": {
+"status": "aaben",
+"side": "https://abkornerupsgaard.probo.dk/55c9502c-b727-4864-a7ad-d19894396d95/",
+"metode": "side",
+"link": "https://abkornerupsgaard.probo.dk/55c9502c-b727-4864-a7ad-d19894396d95/",
+"gebyr": 250,
+"aarlig": true,
+"bevis": "Brug dette link til opskrivning på venteliste Post til bestyrelsen .",
+"tjekket": "2026-12-19"
 }
 }

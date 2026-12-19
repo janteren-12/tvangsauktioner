@@ -4006,5 +4006,26 @@
 "https://xn--toftebkhus-i6a.dk/": {
 "links": [],
 "fundet": "2026-12-13"
+},
+"https://ab-centrum.dk/": {
+"links": [],
+"fundet": "2026-12-19"
+},
+"https://abgadekaeret.dk/": {
+"links": [
+"https://abgadekaeret.dk/kontakt.html"
+],
+"fundet": "2026-12-19"
+},
+"https://streckers.dk/ved-kajen/": {
+"links": [],
+"fundet": "2026-12-19"
+},
+"https://www.heimstaden.dk/ejendom/hostrups-have/": {
+"links": [
+"https://www.heimstaden.dk/til-salg/",
+"https://www.heimstaden.dk/til-salg/p-plads/"
+],
+"fundet": "2026-12-19"
 }
 }

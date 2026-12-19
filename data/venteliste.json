@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-17T21:00",
+"opdateret": "2026-12-19T11:55",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -778,6 +778,29 @@
 "ventetid_aar": 41.8,
 "ventetid_kilde": "skøn",
 "interne": 43
+},
+{
+"navn": "Andelsboligforeningen Hostrups Have",
+"cvr": "30458788",
+"site": "https://www.heimstaden.dk/ejendom/hostrups-have/",
+"adresse": "Sundkrogsgade 5, 2100 København Ø",
+"postnr": "2100",
+"by": "København Ø",
+"landsdel": "København og omegn",
+"lat": 55.70996,
+"lng": 12.59111,
+"status": "aaben",
+"side": "https://www.heimstaden.dk/ejendom/hostrups-have/",
+"metode": "side",
+"link": "https://www.heimstaden.dk/ejendom/hostrups-have/",
+"mail": null,
+"gebyr": null,
+"aarlig": false,
+"antal": null,
+"pris_min": 150000,
+"pris_max": 500000,
+"m2_min": 100,
+"m2_max": 100
 },
 {
 "navn": "Andelsboligforeningen Middelfartsgården",
@@ -6077,6 +6100,26 @@
 "side": "https://www.ab-valkyrien.dk/venteliste/"
 },
 {
+"navn": "A/B Gadekæret",
+"cvr": "26274346",
+"site": "https://abgadekaeret.dk/",
+"adresse": "",
+"postnr": "",
+"by": "",
+"landsdel": null,
+"lat": null,
+"lng": null,
+"status": "aaben",
+"side": "https://abgadekaeret.dk/kontakt.html",
+"metode": "formular",
+"link": "https://abgadekaeret.dk/kontakt.html",
+"mail": null,
+"gebyr": null,
+"aarlig": false,
+"antal": null,
+"enheder": 27
+},
+{
 "navn": "A/B Gildhøjparken",
 "cvr": "31191246",
 "site": "https://www.gildhojparken.dk/",
@@ -7127,6 +7170,25 @@
 "aarlig": false,
 "antal": null,
 "enheder": 24
+},
+{
+"navn": "ANDELSBOLIGFORENINGEN KORNERUPSGÅRD",
+"cvr": "14518444",
+"site": "https://abkornerupsgaard.probo.dk/",
+"adresse": "",
+"postnr": "",
+"by": "",
+"landsdel": null,
+"lat": null,
+"lng": null,
+"status": "aaben",
+"side": "https://abkornerupsgaard.probo.dk/55c9502c-b727-4864-a7ad-d19894396d95/",
+"metode": "side",
+"link": "https://abkornerupsgaard.probo.dk/55c9502c-b727-4864-a7ad-d19894396d95/",
+"mail": null,
+"gebyr": 250,
+"aarlig": true,
+"antal": null
 },
 {
 "navn": "Andelsboligforeningen Kronen",

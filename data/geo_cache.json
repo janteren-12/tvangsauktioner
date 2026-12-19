@@ -16781,5 +16781,20 @@
 "lng": 12.55661,
 "kilde": "site",
 "adresse": "Tømrergade 11, 2200"
+},
+"site|https://abgadekaeret.dk/": null,
+"site|https://ab-hojen.boligforeningsweb.dk/": null,
+"site|https://abstrand.probo.dk/": null,
+"site|https://streckers.dk/ved-kajen/": {
+"lat": 55.68004,
+"lng": 12.59096,
+"kilde": "site",
+"adresse": "Nyhavn 43, 1051"
+},
+"site|https://abkornerupsgaard.probo.dk/": {
+"lat": 55.63944,
+"lng": 12.07702,
+"kilde": "site",
+"adresse": "Bredgade 23C, 4000"
 }
 }

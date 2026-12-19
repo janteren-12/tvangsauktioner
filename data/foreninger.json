@@ -10,7 +10,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "22051512",
@@ -23,7 +24,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29668094",
@@ -36,7 +38,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29855013",
@@ -49,7 +52,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "62416513",
@@ -76,7 +80,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "18427230",
@@ -427,7 +432,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29654638",
@@ -439,7 +445,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32035264",
@@ -453,7 +460,8 @@
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"platform_afvist": "https://glentevej.probo.dk/"
+"platform_afvist": "https://glentevej.probo.dk/",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33831390",
@@ -466,7 +474,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33831358",
@@ -492,7 +501,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10875587",
@@ -504,7 +514,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29495033",
@@ -545,7 +556,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21000892",
@@ -778,7 +790,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "16378941",
@@ -888,7 +901,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "41797347",
@@ -929,7 +943,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30845897",
@@ -941,7 +956,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "58729817",
@@ -1020,7 +1036,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "67118510",
@@ -1060,7 +1077,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "15691832",
@@ -1112,7 +1130,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32586236",
@@ -1209,7 +1228,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "15448687",
@@ -1235,7 +1255,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "39901110",
@@ -1290,7 +1311,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "40040013",
@@ -1299,9 +1321,12 @@
 "postnr": "1423",
 "by": "København K",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false,
+"probo_tjekket": "2026-12-19",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17564498",
@@ -1369,7 +1394,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "87356418",
@@ -1410,7 +1436,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27494927",
@@ -1423,7 +1450,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12310005",
@@ -1450,7 +1478,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33832761",
@@ -1475,7 +1504,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33831285",
@@ -1487,7 +1517,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32572073",
@@ -1499,7 +1530,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33831161",
@@ -1523,7 +1555,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33831854",
@@ -1535,7 +1568,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32584888",
@@ -1586,7 +1620,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12757093",
@@ -1681,7 +1716,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "18964201",
@@ -1694,7 +1730,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33831412",
@@ -1721,7 +1758,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29361754",
@@ -1826,7 +1864,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26629535",
@@ -1866,7 +1905,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29586403",
@@ -1879,7 +1919,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30384016",
@@ -1906,7 +1947,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "58764515",
@@ -1947,7 +1989,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "77981012",
@@ -1988,7 +2031,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "15448172",
@@ -2081,7 +2125,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33840756",
@@ -2109,7 +2154,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "68816017",
@@ -2136,7 +2182,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "28053630",
@@ -2313,7 +2360,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31951259",
@@ -2416,7 +2464,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29733961",
@@ -2457,7 +2506,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19352218",
@@ -2470,7 +2520,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31650798",
@@ -2563,7 +2614,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20614234",
@@ -2617,7 +2669,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "80284918",
@@ -2641,7 +2694,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25723244",
@@ -2654,7 +2708,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17228285",
@@ -2667,7 +2722,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "18497387",
@@ -2790,7 +2846,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "81584028",
@@ -2845,7 +2902,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19778134",
@@ -2858,7 +2916,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30954742",
@@ -2940,7 +2999,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "36124318",
@@ -2952,7 +3012,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25231996",
@@ -2964,7 +3025,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20575379",
@@ -3029,7 +3091,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33236247",
@@ -3042,7 +3105,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19282392",
@@ -3067,7 +3131,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19747530",
@@ -3080,7 +3145,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25777735",
@@ -3149,7 +3215,8 @@
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"platform_afvist": "https://blegdamsvej.probo.dk/"
+"platform_afvist": "https://blegdamsvej.probo.dk/",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12585276",
@@ -3176,7 +3243,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "46389980",
@@ -3216,7 +3284,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21131148",
@@ -3268,7 +3337,8 @@
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-07",
-"platform_afvist": "https://blommehaven.probo.dk/"
+"platform_afvist": "https://blommehaven.probo.dk/",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30014189",
@@ -3306,7 +3376,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19182940",
@@ -3347,7 +3418,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21470686",
@@ -3360,7 +3432,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29366365",
@@ -3373,7 +3446,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25520572",
@@ -3385,7 +3459,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "88394828",
@@ -3453,7 +3528,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32905374",
@@ -3466,7 +3542,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29703167",
@@ -3478,7 +3555,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29577293",
@@ -3491,7 +3569,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "73575613",
@@ -3531,7 +3610,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31962161",
@@ -3642,7 +3722,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "44481464",
@@ -3668,7 +3749,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "18227517",
@@ -3694,7 +3776,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "77566813",
@@ -3734,7 +3817,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29729379",
@@ -3746,7 +3830,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "83256915",
@@ -3926,7 +4011,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30334507",
@@ -3995,7 +4081,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33184786",
@@ -4155,7 +4242,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "11170293",
@@ -4182,7 +4270,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "36865172",
@@ -4279,7 +4368,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "77255311",
@@ -4319,7 +4409,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12608977",
@@ -4344,7 +4435,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29482888",
@@ -4356,7 +4448,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29484163",
@@ -4368,7 +4461,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10811872",
@@ -4381,7 +4475,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "79389218",
@@ -4477,7 +4572,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10391539",
@@ -4608,10 +4704,11 @@
 "vej": "Gammel Køge Landevej 294",
 "postnr": "2650",
 "by": "Hvidovre",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-centrum.dk/",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false
 },
 {
 "cvr": "34540411",
@@ -4624,7 +4721,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "18992574",
@@ -4707,7 +4805,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21088005",
@@ -4734,7 +4833,8 @@
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"platform_afvist": "https://christianslund.probo.dk/"
+"platform_afvist": "https://christianslund.probo.dk/",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "73571413",
@@ -4747,7 +4847,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10178967",
@@ -4814,7 +4915,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32619738",
@@ -4826,7 +4928,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30044959",
@@ -4839,7 +4942,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25793994",
@@ -4852,7 +4956,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "57096519",
@@ -4904,7 +5009,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "22210718",
@@ -4930,7 +5036,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32976263",
@@ -4970,7 +5077,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "38634127",
@@ -5062,7 +5170,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30292588",
@@ -5075,7 +5184,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31127653",
@@ -5169,7 +5279,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19357848",
@@ -5224,7 +5335,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20309695",
@@ -5251,7 +5363,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32480233",
@@ -5345,7 +5458,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13253188",
@@ -5533,7 +5647,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30768205",
@@ -5602,7 +5717,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19222586",
@@ -5615,7 +5731,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "60671214",
@@ -5628,7 +5745,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13587248",
@@ -5653,7 +5771,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29551715",
@@ -5720,7 +5839,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21447692",
@@ -5755,7 +5875,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "11143970",
@@ -5768,7 +5889,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "71721728",
@@ -5796,7 +5918,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31834031",
@@ -5809,7 +5932,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26741785",
@@ -5914,7 +6038,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "75940513",
@@ -5927,7 +6052,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20546840",
@@ -5954,7 +6080,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31462975",
@@ -5967,7 +6094,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30428242",
@@ -5980,7 +6108,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "37193011",
@@ -6101,7 +6230,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "16858196",
@@ -6128,7 +6258,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "86838214",
@@ -6262,7 +6393,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30670892",
@@ -6303,7 +6435,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "18832097",
@@ -6316,7 +6449,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29366314",
@@ -6384,7 +6518,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31709520",
@@ -6425,7 +6560,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26854806",
@@ -6464,7 +6600,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21917184",
@@ -6477,7 +6614,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20923407",
@@ -6490,7 +6628,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "66756416",
@@ -6624,7 +6763,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "77040315",
@@ -6651,7 +6791,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32495249",
@@ -6692,7 +6833,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "65557118",
@@ -6705,7 +6847,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "76213011",
@@ -6718,7 +6861,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "76841411",
@@ -6731,7 +6875,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21777803",
@@ -6786,7 +6931,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25857313",
@@ -6851,7 +6997,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "72266617",
@@ -6934,7 +7081,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20846607",
@@ -6947,7 +7095,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29473838",
@@ -7000,7 +7149,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29585288",
@@ -7039,7 +7189,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29946620",
@@ -7079,7 +7230,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32586384",
@@ -7091,7 +7243,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32523242",
@@ -7103,7 +7256,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26130867",
@@ -7115,7 +7269,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27099378",
@@ -7142,7 +7297,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19192180",
@@ -7168,7 +7324,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20448377",
@@ -7181,7 +7338,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21182680",
@@ -7194,7 +7352,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "14765409",
@@ -7260,7 +7419,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27246885",
@@ -7273,7 +7433,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32510086",
@@ -7313,7 +7474,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "75528019",
@@ -7353,7 +7515,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "76105928",
@@ -7366,7 +7529,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "79100919",
@@ -7378,7 +7542,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "78447516",
@@ -7405,7 +7570,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32823297",
@@ -7418,7 +7584,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "55574014",
@@ -7459,7 +7626,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "61436715",
@@ -7596,7 +7764,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21906441",
@@ -7609,7 +7778,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "59945718",
@@ -7636,7 +7806,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33925727",
@@ -7648,7 +7819,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "75788118",
@@ -7672,7 +7844,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27775500",
@@ -7754,7 +7927,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33237685",
@@ -7864,7 +8038,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32384870",
@@ -7877,7 +8052,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32573878",
@@ -8000,7 +8176,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "79049816",
@@ -8109,7 +8286,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29640408",
@@ -8122,7 +8300,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29289395",
@@ -8176,7 +8355,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "14035184",
@@ -8203,7 +8383,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30907124",
@@ -8230,7 +8411,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17497774",
@@ -8310,7 +8492,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "83602112",
@@ -8351,7 +8534,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "42125032",
@@ -8403,7 +8587,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26274346",
@@ -8411,11 +8596,12 @@
 "vej": "Hovedgaden 423",
 "postnr": "2640",
 "by": "Hedehusene",
-"site": null,
-"tjekket": "2026-11-29",
+"site": "https://abgadekaeret.dk/",
+"tjekket": "2026-12-19",
 "i_cvr": true,
 "probo_tjekket": "2026-11-29",
-"dublet_af": "https://gadekaeret.probo.dk"
+"adm_adresse": false,
+"metode": 3
 },
 {
 "cvr": "29439389",
@@ -8495,7 +8681,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "52806712",
@@ -8564,7 +8751,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27029965",
@@ -8619,7 +8807,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29729883",
@@ -8632,7 +8821,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30670132",
@@ -8707,7 +8897,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29583226",
@@ -8744,7 +8935,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29668035",
@@ -8757,7 +8949,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25338618",
@@ -8822,7 +9015,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27355439",
@@ -8933,7 +9127,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19329380",
@@ -8988,7 +9183,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "19104737",
@@ -9041,7 +9237,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27166679",
@@ -9054,7 +9251,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25168607",
@@ -9123,7 +9321,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29874530",
@@ -9149,7 +9348,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30052021",
@@ -9162,7 +9362,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32823351",
@@ -9189,7 +9390,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "81979928",
@@ -9243,7 +9445,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "14053182",
@@ -9297,7 +9500,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12267517",
@@ -9310,7 +9514,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27908063",
@@ -9336,7 +9541,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29368023",
@@ -9391,7 +9597,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25589467",
@@ -9404,7 +9611,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26982286",
@@ -9418,7 +9626,8 @@
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"platform_afvist": "https://gormsgade.probo.dk/"
+"platform_afvist": "https://gormsgade.probo.dk/",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "14933077",
@@ -9459,7 +9668,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12669828",
@@ -9527,7 +9737,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17624237",
@@ -9540,7 +9751,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17585304",
@@ -9553,7 +9765,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31739691",
@@ -9566,7 +9779,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21539090",
@@ -9578,7 +9792,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "34644128",
@@ -9591,7 +9806,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10558395",
@@ -9603,7 +9819,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "11455336",
@@ -9616,7 +9833,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20834412",
@@ -9628,7 +9846,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "71727211",
@@ -9669,7 +9888,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29571449",
@@ -9696,7 +9916,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29571481",
@@ -9723,7 +9944,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "83629614",
@@ -9945,7 +10167,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "20888997",
@@ -9958,7 +10181,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27922937",
@@ -10037,7 +10261,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33929765",
@@ -10072,7 +10297,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33838840",
@@ -10181,7 +10407,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32419445",
@@ -10221,7 +10448,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26849047",
@@ -10273,7 +10501,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "11797733",
@@ -10300,7 +10529,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12818742",
@@ -10313,7 +10543,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "37695297",
@@ -10325,7 +10556,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29497877",
@@ -10380,7 +10612,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17841238",
@@ -10460,7 +10693,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30828577",
@@ -10565,7 +10799,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25129598",
@@ -10716,7 +10951,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25723198",
@@ -10728,7 +10964,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10508215",
@@ -10764,7 +11001,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29874565",
@@ -10777,7 +11015,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33824653",
@@ -10789,7 +11028,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32750176",
@@ -10802,7 +11042,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "69707416",
@@ -10841,7 +11082,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29505721",
@@ -10853,7 +11095,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26318408",
@@ -10904,7 +11147,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "34437114",
@@ -10971,7 +11215,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30429893",
@@ -11011,7 +11256,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30000552",
@@ -11024,7 +11270,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29733503",
@@ -11036,7 +11283,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "78415010",
@@ -11104,7 +11352,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29461465",
@@ -11159,7 +11408,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "14060383",
@@ -11214,7 +11464,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33086520",
@@ -11240,7 +11491,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13232431",
@@ -11267,7 +11519,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13414688",
@@ -11305,7 +11558,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "33087802",
@@ -11346,7 +11600,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27784119",
@@ -11523,7 +11778,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "14815546",
@@ -11644,7 +11900,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26846706",
@@ -11657,7 +11914,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32488706",
@@ -11669,7 +11927,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17079174",
@@ -11696,7 +11955,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "48993710",
@@ -11776,7 +12036,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "38056093",
@@ -11817,7 +12078,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26762146",
@@ -11844,7 +12106,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26536243",
@@ -11994,7 +12257,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "45063828",
@@ -12062,7 +12326,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "73028515",
@@ -12159,7 +12424,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10662893",
@@ -12172,7 +12438,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30229819",
@@ -12199,7 +12466,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25224213",
@@ -12226,7 +12494,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "78664215",
@@ -12239,7 +12508,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "87306011",
@@ -12266,7 +12536,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12271212",
@@ -12306,7 +12577,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32758371",
@@ -12373,7 +12645,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "28535996",
@@ -12413,7 +12686,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "60933413",
@@ -12440,7 +12714,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "60973318",
@@ -12545,7 +12820,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29551731",
@@ -12599,7 +12875,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "36682094",
@@ -12626,7 +12903,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29098468",
@@ -12680,7 +12958,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29560102",
@@ -12720,7 +12999,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13123500",
@@ -12733,7 +13013,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "38915193",
@@ -12759,7 +13040,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31911737",
@@ -12824,7 +13106,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12991576",
@@ -12893,7 +13176,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31223504",
@@ -12989,7 +13273,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21246433",
@@ -13002,7 +13287,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26430372",
@@ -13094,7 +13380,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "28055544",
@@ -13246,7 +13533,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "26483662",
@@ -13270,7 +13558,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10169925",
@@ -13297,7 +13586,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27303188",
@@ -13347,12 +13637,13 @@
 "vej": "Rådhustorvet 4C",
 "postnr": "4760",
 "by": "Vordingborg",
-"site": null,
+"site": "https://ab-hojen.boligforeningsweb.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "17823132",
@@ -13378,7 +13669,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "86088010",
@@ -13432,7 +13724,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13610584",
@@ -13445,7 +13738,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "27723322",
@@ -13458,7 +13752,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21128813",
@@ -13481,7 +13776,8 @@
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32613969",
@@ -13536,7 +13832,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "67102614",
@@ -13549,7 +13846,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21045675",
@@ -13575,7 +13873,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10573343",
@@ -13658,7 +13957,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "31555035",
@@ -13713,7 +14013,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "12851081",
@@ -13753,7 +14054,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13769095",
@@ -13820,7 +14122,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "21893099",
@@ -13889,7 +14192,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"velabo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10550092",
@@ -26942,10 +27246,13 @@
 "vej": "Dyregårdsvej 2",
 "postnr": "2740",
 "by": "Skovlunde",
-"site": null,
-"tjekket": "2026-11-29",
+"site": "https://abstrand.probo.dk/",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"platform_afvist": "https://ab-strand.probo.dk/"
+"platform_afvist": "https://ab-strand.probo.dk/",
+"adm_adresse": false,
+"metode": 3,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29729638",
@@ -29802,9 +30109,11 @@
 "postnr": "3730",
 "by": "Nexø",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "10555108",
@@ -30489,7 +30798,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"platform_afvist": "https://abvardegade.probo.dk/"
+"platform_afvist": "https://abvardegade.probo.dk/",
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "71776719",
@@ -30616,11 +30926,11 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://streckers.dk/ved-kajen/",
+"tjekket": "2026-12-19",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 0
+"metode": 3
 },
 {
 "cvr": "13877378",
@@ -36752,10 +37062,11 @@
 "postnr": "2750",
 "by": "Ballerup",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
 "probo_tjekket": "2026-11-29",
-"metode": 0
+"metode": 3,
+"adm_adresse": false
 },
 {
 "cvr": "30450973",
@@ -36954,9 +37265,11 @@
 "postnr": "4171",
 "by": "Glumsø",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "28289324",
@@ -46360,10 +46673,11 @@
 "postnr": "4760",
 "by": "Vordingborg",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 0
+"metode": 3,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "29441103",
@@ -48613,10 +48927,11 @@
 "vej": "Sundkrogsgade 5",
 "postnr": "2100",
 "by": "København Ø",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.heimstaden.dk/ejendom/hostrups-have/",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false
 },
 {
 "cvr": "33652577",
@@ -49272,9 +49587,11 @@
 "postnr": "3480",
 "by": "Fredensborg",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "30759710",
@@ -51718,12 +52035,13 @@
 "vej": "Bredgade 23C",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
+"site": "https://abkornerupsgaard.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"platform_afvist": "https://abkornerupsgaard.probo.dk/"
+"platform_afvist": "https://abkornerupsgaard.probo.dk/",
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32367135",
@@ -52858,7 +53176,8 @@
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"platform_afvist": "https://lincolnab.probo.dk"
+"platform_afvist": "https://lincolnab.probo.dk",
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "32916368",
@@ -69751,9 +70070,11 @@
 "postnr": "4000",
 "by": "Roskilde",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "25689194",
@@ -70479,9 +70800,11 @@
 "postnr": "4241",
 "by": "Vemmelev",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-19",
 "i_cvr": true,
-"metode": 0
+"metode": 3,
+"adm_adresse": false,
+"probo_tjekket": "2026-12-19"
 },
 {
 "cvr": "13253072",
