@@ -34,6 +34,14 @@ jobs:
         run: python geo.py --max 300
         continue-on-error: true
         timeout-minutes: 15
+      - name: Ventelister hos Waitly (oversigt + om tilmeldingen er lukket)
+        run: python waitly.py --max 100
+        continue-on-error: true
+        timeout-minutes: 20
+      - name: Ventelister på foreningernes hjemmesider
+        run: python venteliste.py --max 120
+        continue-on-error: true
+        timeout-minutes: 20
       - name: Gem ændringer
         run: |
           git config user.name "daglig-opdatering"

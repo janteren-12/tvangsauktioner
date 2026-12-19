@@ -14114,7 +14114,6 @@
 "kilde": "site",
 "adresse": "Frimestervej 20, 2400"
 },
-"site|https://ab-frugthaven.boligforeningsweb.dk/": null,
 "site|https://abfuglevang.probo.dk/": null,
 "site|https://faelleseje.probo.dk/": {
 "lat": 55.68237,
@@ -14122,7 +14121,6 @@
 "kilde": "site",
 "adresse": "Ndr. Fasanvej 29, 2000"
 },
-"site|https://ab-faellesvirke.boligforeningsweb.dk/": null,
 "site|https://gadekaeret.probo.dk/": {
 "lat": 55.6968,
 "lng": 12.40732,
@@ -14687,7 +14685,6 @@
 },
 "site|https://abvedengen.dk/": null,
 "site|https://vedfuglebakken.probo.dk/": null,
-"site|https://ved-gadekaeret.boligforeningsweb.dk/": null,
 "site|https://abvegavaenget.probo.dk/": {
 "lat": 55.67337,
 "lng": 12.35109,
@@ -14848,7 +14845,6 @@
 "kilde": "site",
 "adresse": "Nyropsgade 13, 1602"
 },
-"site|https://ab-akacieparken.boligforeningsweb.dk/": null,
 "site|https://alexandrahus.probo.dk/": {
 "lat": 55.7102,
 "lng": 12.53723,
@@ -14930,7 +14926,6 @@
 "adresse": "Gammel Kongevej 1, 1610"
 },
 "site|https://www.bille-brahe.dk/": null,
-"site|https://andelsboligforeningen-billeshus.boligforeningsweb.dk/": null,
 "site|https://www.abbirkehave.dk/": null,
 "site|https://bispehusene.probo.dk/": {
 "lat": 55.6744,
@@ -15144,8 +15139,6 @@
 },
 "site|https://abfiskedammen.dk/": null,
 "site|http://andelsboligforeningenfremtiden.dk/": null,
-"site|https://ab-fuglebakkegaard.boligforeningsweb.dk/": null,
-"site|https://andelsboligforeningen-fyrrevaenget.boligforeningsweb.dk/": null,
 "site|https://abfaegtegaarden.probo.dk/": {
 "lat": 55.66522,
 "lng": 12.39788,
@@ -15164,7 +15157,6 @@
 "kilde": "site",
 "adresse": "Mølle Allé 2, 2500"
 },
-"site|https://ab-gartnervaenget.boligforeningsweb.dk/": null,
 "site|https://www.gl-dalvang.dk/": null,
 "site|https://gladbohus.probo.dk/": {
 "lat": 55.6744,
@@ -15233,12 +15225,6 @@
 "lng": 12.56002,
 "kilde": "site",
 "adresse": "Gammel Kongevej 1, 1610"
-},
-"site|https://andelsboligforeningen-hegnet.boligforeningsweb.dk/": {
-"lat": 55.46577,
-"lng": 12.10996,
-"kilde": "site",
-"adresse": "Strædet 16, 4600"
 },
 "site|https://helenesminde.probo.dk/": {
 "lat": 55.68476,
@@ -15392,12 +15378,6 @@
 "kilde": "site",
 "adresse": "Nyropsgade 13, 1602"
 },
-"site|https://andelsboligforeningen-lindehoj.boligforeningsweb.dk/": {
-"lat": 55.6821,
-"lng": 12.58604,
-"kilde": "site",
-"adresse": "Store Kongensgade 24, 1264"
-},
 "site|https://lindstrand.probo.dk/": {
 "lat": 55.70309,
 "lng": 12.58835,
@@ -15473,12 +15453,6 @@
 "adresse": "Marienborg Park 1, 2860"
 },
 "site|https://abmolbech.dk/": null,
-"site|https://andelsboligforeningen-mosegarden.boligforeningsweb.dk/": {
-"lat": 55.66765,
-"lng": 12.50831,
-"kilde": "site",
-"adresse": "Beatevej 14, 2500"
-},
 "site|https://abmoellebakkehus.probo.dk/": {
 "lat": 55.66548,
 "lng": 12.5171,
@@ -15890,5 +15864,922 @@
 "lng": 12.51518,
 "kilde": "site",
 "adresse": "Aarestrupsvej 9, 2500"
+},
+"site|https://www.abkongshoej.dk/": null,
+"site|https://aggersoe.probo.dk/": {
+"lat": 55.69894,
+"lng": 12.58705,
+"kilde": "site",
+"adresse": "Aggersborggade 5, 2100"
+},
+"site|https://amagervold.dk/": null,
+"site|https://www.annagaarden.dk/": null,
+"site|https://ab-asgaard.dk/": null,
+"navn|RYGS GADE 8": {
+"lat": 55.66519,
+"lng": 12.55143,
+"kilde": "navn",
+"postnr": "1727"
+},
+"site|https://abbymidte.dk/": null,
+"site|https://abbaldersgade.probo.dk/": null,
+"site|https://bergthora.dk/": {
+"lat": 55.66378,
+"lng": 12.58056,
+"kilde": "site",
+"postnr": "2300",
+"adresse": "Bergthorasgade 42, 2300"
+},
+"navn|Blågårdsgade 31": {
+"lat": 55.6858,
+"lng": 12.55763,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://bosaetterne.dk/": null,
+"navn|BRAGESGADE 16": {
+"lat": 55.69995,
+"lng": 12.54456,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://www.bramsgaarden.dk/DK.aspx": null,
+"site|https://www.buddingepark.dk/": {
+"lat": 55.74685,
+"lng": 12.49258,
+"kilde": "site",
+"adresse": "Klausdalsbrovej 8, 2860"
+},
+"navn|Møllers Alle 2": {
+"lat": 55.74129,
+"lng": 12.50004,
+"kilde": "navn",
+"postnr": "2860"
+},
+"site|https://www.abcarla.dk/": {
+"lat": 55.69364,
+"lng": 12.55163,
+"kilde": "site",
+"adresse": "Charlottes Gade 31, 2200"
+},
+"navn|COLLINSGADE 5": {
+"lat": 55.69453,
+"lng": 12.5781,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://www.ab-cumberland915.dk/": null,
+"site|https://www.damhjoernet.dk/": null,
+"navn|DYBBØLSGADE 24": {
+"lat": 55.66604,
+"lng": 12.55497,
+"kilde": "navn",
+"postnr": "1721"
+},
+"site|https://eddagaarden.dk/": {
+"lat": 55.70032,
+"lng": 12.55289,
+"kilde": "site",
+"adresse": "Tagensvej 54, 2200"
+},
+"site|https://estlandsgadekarreen.dk/": null,
+"site|https://falcken.probo.dk": {
+"lat": 55.69723,
+"lng": 12.53872,
+"kilde": "site",
+"adresse": "Lundtoftegade 80, 2200"
+},
+"site|https://farommose.probo.dk/": null,
+"site|https://www.ab-valkyrien.dk/": null,
+"navn|FORHÅBNINGSHOLMS ALLE 43": {
+"lat": 55.67729,
+"lng": 12.55036,
+"kilde": "navn",
+"postnr": "1904"
+},
+"site|https://abfuglen.probo.dk/": {
+"lat": 55.65252,
+"lng": 12.62031,
+"kilde": "site",
+"adresse": "Lemnosvej 2, 2300"
+},
+"navn|FUGLEVANGSVEJ 7": null,
+"navn|Gammel Kongevej 135A": {
+"lat": 55.67653,
+"lng": 12.54062,
+"kilde": "navn",
+"postnr": "1850"
+},
+"navn|Gartnergade 3": {
+"lat": 55.68607,
+"lng": 12.5546,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://geelsskovbryn.dk/": {
+"lat": 55.79646,
+"lng": 12.47531,
+"kilde": "site",
+"adresse": "Skovbakken 4, 2830"
+},
+"site|https://www.gildhojparken.dk/": null,
+"navn|GRENÅGADE 2": {
+"lat": 55.70271,
+"lng": 12.58343,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://ab-hab.probo.dk/": {
+"lat": 55.66372,
+"lng": 12.5807,
+"kilde": "site",
+"adresse": "Bergthorasgade 44, 2300"
+},
+"site|https://abhaabet.dk/": null,
+"site|https://halvtolv.dk/": {
+"lat": 55.67842,
+"lng": 12.60287,
+"kilde": "site",
+"adresse": "Halvtolv Halvtolv 1, 1436"
+},
+"site|https://abhannover.dk/": {
+"lat": 55.66439,
+"lng": 12.62654,
+"kilde": "site",
+"adresse": "Lergravsvej 59, 2300"
+},
+"site|https://henriettegaarden.dk/": null,
+"site|https://holmstruppark.dk/": null,
+"navn|Hostrupsvej 11": null,
+"navn|Hvidovrevej 279A": {
+"lat": 55.63701,
+"lng": 12.48069,
+"kilde": "navn",
+"postnr": "2650"
+},
+"site|https://m.hvissingehaven.dk": null,
+"navn|Hørsholmsgade 24": {
+"lat": 55.69304,
+"lng": 12.5429,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://www.abingerslev.dk/": null,
+"navn|Ohlsens Gade 10": {
+"lat": 55.70149,
+"lng": 12.57931,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://kilholm.dk/": null,
+"navn|Klausdalsbrovej 82": {
+"lat": 55.74601,
+"lng": 12.48424,
+"kilde": "navn",
+"postnr": "2860"
+},
+"navn|Thorsgade 95": {
+"lat": 55.6993,
+"lng": 12.55248,
+"kilde": "navn",
+"postnr": "2200"
+},
+"navn|KORSØRGADE 14": {
+"lat": 55.70717,
+"lng": 12.58194,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://ablangebro.dk/": {
+"lat": 55.78246,
+"lng": 12.16714,
+"kilde": "site",
+"adresse": "Diamantvej 1, 3650"
+},
+"site|https://laerkehegnet.dk/": null,
+"navn|Læssøesgade 1A": {
+"lat": 55.69011,
+"lng": 12.56554,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://mariebakken.dk/": null,
+"navn|MASNEDØGADE 3": {
+"lat": 55.70888,
+"lng": 12.5729,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://morsoeplace.dk/": {
+"lat": 55.69044,
+"lng": 12.50961,
+"kilde": "site",
+"adresse": "Morsøvej 15, 2720"
+},
+"navn|MØLLEGADE 2": null,
+"navn|FASANVEJ 159": null,
+"site|https://njalsaga.probo.dk/": null,
+"navn|Nyelandsvej 22": {
+"lat": 55.68299,
+"lng": 12.53118,
+"kilde": "navn",
+"postnr": "2000"
+},
+"site|https://www.xn--ab-nyrnberggrden-oob.dk/": null,
+"site|https://ab-nyvej.dk/": {
+"lat": 55.66425,
+"lng": 12.39549,
+"kilde": "site",
+"adresse": "Nyvej 8, 2600"
+},
+"navn|ODINSGADE 22": {
+"lat": 55.69754,
+"lng": 12.54956,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://www.oxelberg.dk/": null,
+"site|https://abpolarisvaenget.probo.dk/": {
+"lat": 55.66522,
+"lng": 12.39788,
+"kilde": "site",
+"adresse": "Glostrup Torv 6, 2600"
+},
+"site|https://www.abpostgaarden-dragoer.dk/": null,
+"site|https://xn--ab-prstevangen-4ib.dk/": {
+"lat": 55.83741,
+"lng": 12.43244,
+"kilde": "site",
+"adresse": "Præstevangen 3B, 3460"
+},
+"site|https://abpaerehaven.probo.dk/": {
+"lat": 55.47698,
+"lng": 12.17274,
+"kilde": "site",
+"adresse": "Pærehaven 1, 4600"
+},
+"navn|RANTZAUSGADE 38": {
+"lat": 55.68697,
+"lng": 12.54869,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://xn--abringkbinggrden-oob05a.dk/": null,
+"navn|Ryesgade 61": {
+"lat": 55.69448,
+"lng": 12.57039,
+"kilde": "navn",
+"postnr": "2100"
+},
+"navn|Ryesgade 97": {
+"lat": 55.69658,
+"lng": 12.57384,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://www.roennebaergaarden.dk/DK.aspx": {
+"lat": 55.682,
+"lng": 12.58627,
+"kilde": "site",
+"adresse": "Store Kongensgade 24B, 1264"
+},
+"navn|Rørholmsgade 10": {
+"lat": 55.68957,
+"lng": 12.57303,
+"kilde": "navn",
+"postnr": "1352"
+},
+"site|https://sandkagen.dk/": {
+"lat": 55.67202,
+"lng": 12.58896,
+"kilde": "site",
+"adresse": "Neden Vandet 9A, 1414"
+},
+"site|http://www.xn--sanktjrgensgaard-qxb.dk/": null,
+"site|http://saxohus.dk/DK.aspx": null,
+"site|http://sdronsgaard.dk/DK.aspx": {
+"lat": 55.7319,
+"lng": 12.57504,
+"kilde": "site",
+"adresse": "Hellerupvej 2B, 2900"
+},
+"navn|Sindshvilevej 13": {
+"lat": 55.68509,
+"lng": 12.53587,
+"kilde": "navn",
+"postnr": "2000"
+},
+"site|https://skoleholdergaarden.dk/": {
+"lat": 55.70952,
+"lng": 12.52462,
+"kilde": "site",
+"adresse": "Birkedommervej 56, 2400"
+},
+"site|https://skydebanehus.dk/": null,
+"site|https://abskb.dk/": null,
+"site|https://sommerdyb.dk/": null,
+"site|https://xn--strandgrden1-zcb.dk/": null,
+"site|https://stubnet.probo.dk/": null,
+"navn|SYRIENSVEJ 14": {
+"lat": 55.65002,
+"lng": 12.62211,
+"kilde": "navn",
+"postnr": "2300"
+},
+"site|https://solvgadehus.dk/": null,
+"site|https://sonderport.dk/": null,
+"site|https://www.ab-telemarken.dk/": null,
+"navn|Tinghøjvej 2": null,
+"site|https://troenen.dk/": null,
+"site|https://www.tunnelvej.dk/": null,
+"site|https://udbygaard.dk/": null,
+"site|https://ab-valbyhus.dk/": null,
+"site|https://ab-valbyparken.dk/": {
+"lat": 55.66039,
+"lng": 12.52375,
+"kilde": "site",
+"adresse": "Valbygårdsvej 35, 2500"
+},
+"navn|Valdemarsgade 65": null,
+"site|https://www.vennehoj.dk/": {
+"lat": 55.65323,
+"lng": 12.60221,
+"kilde": "site",
+"adresse": "Englandsvej 60, 2300"
+},
+"site|https://ab-venneminde.probo.dk/": {
+"lat": 55.70964,
+"lng": 12.57092,
+"kilde": "site",
+"adresse": "Hesseløgade 18, 2100"
+},
+"navn|Viborggade 51": null,
+"navn|VIKTORIAGADE 3": {
+"lat": 55.67228,
+"lng": 12.55764,
+"kilde": "navn",
+"postnr": "1655"
+},
+"site|https://www.virumvang.dk/": null,
+"navn|Hovedvejen 158": null,
+"navn|Århusgade 23": {
+"lat": 55.70621,
+"lng": 12.57983,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://xn--brocentret-zcb.dk/": null,
+"site|https://ostbanehus.dk/": null,
+"navn|Falkoner Allé 45": {
+"lat": 55.684,
+"lng": 12.53688,
+"kilde": "navn",
+"postnr": "2000"
+},
+"site|https://gentofteboligforening.dk/": null,
+"site|https://xn--hillerdgrd-85a9t.dk/": null,
+"site|https://kirkelunden.probo.dk/": null,
+"site|https://noeddebohave2.dk/": null,
+"site|https://kroyerparken.dk/": null,
+"navn|Vodroffsvej 13": {
+"lat": 55.67514,
+"lng": 12.55441,
+"kilde": "navn",
+"postnr": "1900"
+},
+"site|http://taarnparken.dk/": null,
+"site|https://aabonet.probo.dk/": {
+"lat": 55.68476,
+"lng": 12.58628,
+"kilde": "site",
+"adresse": "Borgergade 24B, 1300"
+},
+"site|https://ab-allehusene-gentofte.dk/": {
+"lat": 55.76236,
+"lng": 12.52998,
+"kilde": "site",
+"adresse": "Jægersborg Alle 185, 2820"
+},
+"site|https://www.abandelsgaarden.dk/": null,
+"site|https://ab-antares.dk/": {
+"lat": 55.67198,
+"lng": 12.34805,
+"kilde": "site",
+"adresse": "Antaresvænget Antaresvænget 1, 2620"
+},
+"navn|ARKONAGADE 6": {
+"lat": 55.6657,
+"lng": 12.55239,
+"kilde": "navn",
+"postnr": "1726"
+},
+"site|https://assurandorernesgaard.dk/": null,
+"site|https://bendzogskelgaarden.dk/": null,
+"site|https://brillerne.dk/": null,
+"site|https://christiansgaarden.dk/": null,
+"site|https://ab-dannevang.dk/": null,
+"site|https://emdrupholm.dk/": null,
+"navn|GAMMELTOFTSGADE 22": {
+"lat": 55.68956,
+"lng": 12.5705,
+"kilde": "navn",
+"postnr": "1355"
+},
+"site|https://groendalsvaenge.dk/": null,
+"navn|Grønnehøj 31": {
+"lat": 55.68639,
+"lng": 12.4838,
+"kilde": "navn",
+"postnr": "2720"
+},
+"navn|HELGESVEJ 8": null,
+"site|https://hellerupstrandgaard.dk/": {
+"lat": 55.73398,
+"lng": 12.57894,
+"kilde": "site",
+"adresse": "Lille Strandvej 18, 2900"
+},
+"navn|HILLERØDGADE 63": {
+"lat": 55.69667,
+"lng": 12.52957,
+"kilde": "navn",
+"postnr": "2200"
+},
+"navn|Holsteinsgade 32": {
+"lat": 55.69901,
+"lng": 12.58523,
+"kilde": "navn",
+"postnr": "2100"
+},
+"navn|Hovedvejen 102": null,
+"site|https://humlebjerg.probo.dk/": {
+"lat": 55.96327,
+"lng": 12.50341,
+"kilde": "site",
+"adresse": "Langebjergvej 402, 3050"
+},
+"site|https://jagthuset.probo.dk/": {
+"lat": 55.69202,
+"lng": 12.54575,
+"kilde": "site",
+"adresse": "Bjelkes Allé 1, 2200"
+},
+"site|https://klosterparken.dk/": null,
+"site|https://kobberhjoernet.probo.dk/": {
+"lat": 55.23056,
+"lng": 11.76334,
+"kilde": "site",
+"adresse": "Jernbanegade 8, 4700"
+},
+"site|https://kongohus.dk/": null,
+"navn|KONGOVEJ 17": {
+"lat": 55.64827,
+"lng": 12.62461,
+"kilde": "navn",
+"postnr": "2300"
+},
+"site|https://ab-korsdal.dk/": {
+"lat": 55.68705,
+"lng": 12.43604,
+"kilde": "site",
+"adresse": "Ejbyvej 184A, 2610"
+},
+"site|https://abkm.probo.dk/": null,
+"navn|Kronborggade 7": {
+"lat": 55.69161,
+"lng": 12.54434,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://kronjyden.probo.dk/": {
+"lat": 55.706,
+"lng": 12.58292,
+"kilde": "site",
+"adresse": "Århusgade 56, 2100"
+},
+"navn|Kronprinsessegade 66": {
+"lat": 55.68774,
+"lng": 12.58521,
+"kilde": "navn",
+"postnr": "1306"
+},
+"site|https://langoegaard.dk/": {
+"lat": 55.71081,
+"lng": 12.56729,
+"kilde": "site",
+"adresse": "Nygårdsvej 59, 2100"
+},
+"site|https://ablilleclassenshus.probo.dk/": {
+"lat": 55.69732,
+"lng": 12.58488,
+"kilde": "site",
+"adresse": "Classensgade 40, 2100"
+},
+"navn|Magnoliavej 15": null,
+"site|https://merlegaardsparkenii.probo.dk/": {
+"lat": 55.66522,
+"lng": 12.39788,
+"kilde": "site",
+"adresse": "Glostrup Torv 6, 2600"
+},
+"site|https://www.middelfartsgaarden.dk/": {
+"lat": 55.70887,
+"lng": 12.58637,
+"kilde": "site",
+"adresse": "Vardegade 22, 2100"
+},
+"navn|FRIHAVNSGADE 16": {
+"lat": 55.70046,
+"lng": 12.57944,
+"kilde": "navn",
+"postnr": "2100"
+},
+"navn|NYGÅRDSVEJ 13": null,
+"site|https://nymoseparken.dk/": {
+"lat": 55.74304,
+"lng": 12.51408,
+"kilde": "site",
+"adresse": "Ericaparken 35, 2820"
+},
+"navn|Nørrebrogade 202": {
+"lat": 55.69856,
+"lng": 12.54272,
+"kilde": "navn",
+"postnr": "2200"
+},
+"site|https://www.parkalleen.dk/": {
+"lat": 55.70306,
+"lng": 12.55801,
+"kilde": "site",
+"adresse": "Sifs Plads 7, 2100"
+},
+"site|https://peterbang.probo.dk/": null,
+"site|https://abpileparken.probo.dk/": {
+"lat": 55.66522,
+"lng": 12.39788,
+"kilde": "site",
+"adresse": "Glostrup Torv 6, 2600"
+},
+"site|https://www.abrex.dk/": null,
+"navn|Rosenholms Alle 20": {
+"lat": 55.65843,
+"lng": 12.48198,
+"kilde": "navn",
+"postnr": "2500"
+},
+"navn|Ryesgade 125": {
+"lat": 55.69826,
+"lng": 12.57747,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://www.ryparken.dk/": null,
+"site|https://raeveholm.probo.dk/": null,
+"site|https://sallim.dk/": null,
+"site|https://abschwenckestraede.com/": null,
+"site|https://singsing.dk/": null,
+"site|https://abstefanshuus.dk/": null,
+"site|https://stempelhusene.dk/": null,
+"navn|STUBMØLLEVEJ 12": {
+"lat": 55.64864,
+"lng": 12.52588,
+"kilde": "navn",
+"postnr": "2450"
+},
+"site|http://svanemoellebo.dk/DK.aspx": {
+"lat": 55.69761,
+"lng": 12.43689,
+"kilde": "site",
+"adresse": "Bjerringbrovej 122, 2610"
+},
+"site|https://soensgave.dk/": null,
+"site|https://www.sopassagen.dk/": null,
+"site|https://www.trylleskovparken.dk/": null,
+"site|https://tvegaarden.probo.dk": {
+"lat": 55.66155,
+"lng": 12.51086,
+"kilde": "site",
+"adresse": "Vigerslev Alle 84, 2500"
+},
+"navn|VALDEMARSGADE 22": null,
+"navn|VALDEMARSGADE 83": {
+"lat": 55.66608,
+"lng": 12.54951,
+"kilde": "navn",
+"postnr": "1665"
+},
+"site|https://www.vigerslevhave.dk/": null,
+"navn|Værnedamsvej 11": {
+"lat": 55.67375,
+"lng": 12.54975,
+"kilde": "navn",
+"postnr": "1819"
+},
+"navn|Værnedamsvej 5": {
+"lat": 55.67343,
+"lng": 12.54979,
+"kilde": "navn",
+"postnr": "1819"
+},
+"site|https://wittenberggaard.dk/": null,
+"site|https://www.abaaen.dk/": {
+"lat": 55.68741,
+"lng": 12.5435,
+"kilde": "site",
+"postnr": "2200",
+"adresse": "Ahlmannsgade 2, 2200"
+},
+"navn|Øresundsvej 22": null,
+"navn|Søgade 36": null,
+"navn|Østerbrogade 148": {
+"lat": 55.70817,
+"lng": 12.57774,
+"kilde": "navn",
+"postnr": "2100"
+},
+"site|https://ab-moellemarksvej2.dk/": {
+"lat": 55.40977,
+"lng": 12.1508,
+"kilde": "site",
+"adresse": "Møllemarksvej 83, 4681"
+},
+"site|https://www.kristinegaarden.dk/": {
+"lat": 55.71108,
+"lng": 12.56072,
+"kilde": "site",
+"adresse": "Lyngbyvej 60, 2100"
+},
+"site|https://ab-amagerbro.dk/": {
+"lat": 55.65151,
+"lng": 12.61602,
+"kilde": "site",
+"adresse": "Smyrnavej 34, 2300"
+},
+"site|https://ab-bytorvet.dk/": {
+"lat": 55.61232,
+"lng": 11.77064,
+"kilde": "site",
+"adresse": "Bytorvet 2, 4340"
+},
+"site|https://www.ab-fasanen.dk/": {
+"lat": 55.67984,
+"lng": 12.52263,
+"kilde": "site",
+"adresse": "Smallegade 52E, 2000"
+},
+"site|https://ab-hegnet-lellinge.dk/": {
+"lat": 55.46577,
+"lng": 12.10996,
+"kilde": "site",
+"adresse": "Strædet 16, 4600"
+},
+"site|https://ab-hesteskoen.dk/": null,
+"site|https://ab-lindegaarden.dk/": null,
+"site|http://ab-rungstedlund.dk/": null,
+"site|https://ab-rynkebakken.dk/": null,
+"site|https://ab-solholm.dk/": null,
+"site|https://ab-vesterparken.dk/": null,
+"site|https://www.abdommervaenget.dk/": {
+"lat": 55.61259,
+"lng": 12.47409,
+"kilde": "site",
+"adresse": "Nordholmen 11, 2650"
+},
+"site|https://www.abholbaekgaarden.dk/": null,
+"site|https://abildgaarden.dk/": null,
+"site|https://ablejren.dk/": {
+"lat": 55.65229,
+"lng": 12.51351,
+"kilde": "site",
+"adresse": "Følager 27, 2500"
+},
+"site|https://abmaltagade.dk/": null,
+"site|https://www.abnansensgade.dk/": {
+"lat": 55.68381,
+"lng": 12.56569,
+"kilde": "site",
+"adresse": "Nansensgade Nansensgade 68, 1366"
+},
+"site|https://www.abnjal.dk/": null,
+"site|https://abpaabjerget.dk/": null,
+"site|https://abprathor.dk/": {
+"lat": 55.22511,
+"lng": 11.772,
+"kilde": "site",
+"adresse": "Thorsvej 2, 4700"
+},
+"site|https://abrosenhaven.dk/": null,
+"site|https://www.absanktkjelds.dk/": null,
+"site|https://abstenlandsparken.dk/": {
+"lat": 56.02797,
+"lng": 12.21903,
+"kilde": "site",
+"adresse": "Stenlandsparken, Stenlandsparken 22, 3200"
+},
+"site|https://abtrekanten.dk/": null,
+"site|https://www.abwilliv.dk/": null,
+"site|https://andelsboligmh.dk/": {
+"lat": 55.87929,
+"lng": 12.48793,
+"kilde": "site",
+"adresse": "Mariehøj Allé 22, 2970"
+},
+"site|https://m.damgaardenab.dk": {
+"lat": 55.67162,
+"lng": 12.48521,
+"kilde": "site",
+"adresse": "Valby Langgade 254, 2500"
+},
+"navn|Frederikssundsvej 180A": {
+"lat": 55.70521,
+"lng": 12.49467,
+"kilde": "navn",
+"postnr": "2700"
+},
+"site|https://www.sundborg.dk/": null,
+"site|https://www.tjoernen.dk/": null,
+"site|https://abcnp.dk/": {
+"lat": 55.70899,
+"lng": 12.56383,
+"kilde": "site",
+"postnr": "2100",
+"adresse": "Lyngbyvej 28, 2100"
+},
+"site|https://abf1941.dk/": null,
+"site|https://www.abkb.dk/DK.aspx": {
+"lat": 55.66994,
+"lng": 12.53712,
+"kilde": "site",
+"adresse": "Rahbeks Alle 3, 1749"
+},
+"site|https://xn--abhjen1-s1a.dk/": null,
+"navn|Bakkegårds Allé 1": null,
+"site|https://ab-bakkegaard.dk/": null,
+"site|https://ab-damparken.dk/": {
+"lat": 55.72263,
+"lng": 11.46417,
+"kilde": "site",
+"adresse": "Hovedgaden 36, 4520"
+},
+"site|https://abflinnesgade.dk/": null,
+"site|https://abhojen2.dk/": null,
+"site|https://abhyldebo.dk/": {
+"lat": 55.76027,
+"lng": 12.57944,
+"kilde": "site",
+"adresse": "Hyldegårdsvej 32, 2920"
+},
+"site|https://www.abisted.dk/": null,
+"site|https://www.abmerkur.dk/DK.aspx": {
+"lat": 55.69258,
+"lng": 12.54069,
+"kilde": "site",
+"adresse": "Stefansgade 46, 2200"
+},
+"navn|Charlottes Gade 23": {
+"lat": 55.69337,
+"lng": 12.55204,
+"kilde": "navn",
+"postnr": "2200"
+},
+"navn|Absalonsgade 28": null,
+"site|https://absalonsgade28.dk/": null,
+"site|http://abtietgensgade.dk/": null,
+"site|https://2100kbh.dk/": null,
+"site|https://ab-fa.dk/": null,
+"site|https://m.abkeh.dk": null,
+"site|https://www.abl1926.dk/": null,
+"site|https://alleparken.dk/": null,
+"site|https://andel86.dk/": null,
+"site|https://www.abenghaven.dk/": null,
+"site|http://blaesenborg.dk/": null,
+"site|https://ab-soeparken.dk/": null,
+"site|https://skolegade.probo.dk/": {
+"lat": 55.95781,
+"lng": 11.85513,
+"kilde": "site",
+"adresse": "Skolegade 14, 3390"
+},
+"site|https://aboldermandsgaarden.probo.dk/": {
+"lat": 55.68476,
+"lng": 12.58628,
+"kilde": "site",
+"adresse": "Borgergade 24B, 1300"
+},
+"site|https://roarsvej.probo.dk/": {
+"lat": 55.67902,
+"lng": 12.56176,
+"kilde": "site",
+"adresse": "Nyropsgade 13, 1602"
+},
+"site|https://abguldberg.probo.dk/": null,
+"site|https://haraldsted.probo.dk/": {
+"lat": 55.70466,
+"lng": 12.5505,
+"kilde": "site",
+"adresse": "Haraldsgade 19, 2200"
+},
+"site|https://abholsteinhave.probo.dk/": null,
+"site|https://juliusvalen.probo.dk": {
+"lat": 55.68042,
+"lng": 12.50657,
+"kilde": "site",
+"adresse": "Ramms Alle 66, 2000"
+},
+"site|https://ablinoleumshuset.probo.dk/": {
+"lat": 55.68476,
+"lng": 12.58628,
+"kilde": "site",
+"adresse": "Borgergade 24B, 1300"
+},
+"site|https://abmidtbyen.probo.dk/": {
+"lat": 55.67902,
+"lng": 12.56176,
+"kilde": "site",
+"adresse": "Nyropsgade 13, 1602"
+},
+"site|https://positiv.probo.dk/": {
+"lat": 55.68476,
+"lng": 12.58628,
+"kilde": "site",
+"adresse": "Borgergade 24B, 1300"
+},
+"site|https://absydbyen.probo.dk/": {
+"lat": 55.66522,
+"lng": 12.39788,
+"kilde": "site",
+"adresse": "Glostrup Torv 6, 2600"
+},
+"site|https://abmoenten.probo.dk/": {
+"lat": 55.70847,
+"lng": 12.51713,
+"kilde": "site",
+"adresse": "Sokkelundsvej 32, 2400"
+},
+"site|https://abnymoelle.probo.dk": {
+"lat": 55.6744,
+"lng": 12.56002,
+"kilde": "site",
+"adresse": "Gammel Kongevej 1, 1610"
+},
+"site|https://abstenhuggergaarden.probo.dk/": {
+"lat": 55.68476,
+"lng": 12.58628,
+"kilde": "site",
+"adresse": "Borgergade 24B, 1300"
+},
+"site|https://abstjernebo.probo.dk": {
+"lat": 55.6744,
+"lng": 12.56002,
+"kilde": "site",
+"adresse": "Gammel Kongevej 1, 1610"
+},
+"site|https://ab-sundbyvester.probo.dk/": {
+"lat": 55.6744,
+"lng": 12.56002,
+"kilde": "site",
+"adresse": "Gammel Kongevej 1, 1610"
+},
+"site|https://abviben.probo.dk/": {
+"lat": 55.6744,
+"lng": 12.56002,
+"kilde": "site",
+"adresse": "Gammel Kongevej 1, 1610"
+},
+"site|https://ab-hessensgadepolensgade.boligforeningsweb.dk/": null,
+"site|https://ab-frugthaven.boligforeningsweb.dk/": null,
+"site|https://ab-faellesvirke.boligforeningsweb.dk/": null,
+"site|https://ved-gadekaeret.boligforeningsweb.dk/": null,
+"site|https://skovlyst-hp1.andelsboligweb.dk/": {
+"lat": 55.65227,
+"lng": 12.11043,
+"kilde": "site",
+"adresse": "Skovlyst 25, 4000"
+},
+"site|https://andelsboligforeningen-billeshus.boligforeningsweb.dk/": null,
+"site|https://ab-fuglebakkegaard.boligforeningsweb.dk/": null,
+"site|https://andelsboligforeningen-fyrrevaenget.boligforeningsweb.dk/": null,
+"site|https://andelsboligforeningen-hegnet.boligforeningsweb.dk/": null,
+"site|https://andelsboligforeningen-lindehoj.boligforeningsweb.dk/": {
+"lat": 55.94453,
+"lng": 12.50361,
+"kilde": "site",
+"adresse": "Lindehøj 136, 2990"
+},
+"site|https://andelsboligforeningen-mosegarden.boligforeningsweb.dk/": {
+"lat": 55.66765,
+"lng": 12.50831,
+"kilde": "site",
+"adresse": "Beatevej 14, 2500"
+},
+"site|https://andelsboligforeningen-storevang.boligforeningsweb.dk/": null,
+"site|https://aabakken.andelsboligweb.dk/": null,
+"site|https://nivaadal1.andelsboligweb.dk/": null,
+"site|https://emdrupsoepark.andelsboligweb.dk/": null,
+"site|https://xn--tmrerbo-q1a.andelsboligweb.dk/": {
+"lat": 55.68328,
+"lng": 12.55661,
+"kilde": "site",
+"adresse": "Tømrergade 11, 2200"
 }
 }

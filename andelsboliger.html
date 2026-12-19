@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andelsboliger til salg</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="style.css?v=20261217e">
 </head>
 <body>
 <header>
@@ -39,21 +40,99 @@
       <option value="pris">Pris (lavest først)</option>
     </select></label>
   <span class="tabs">
-    <button id="tab-tabel" class="on" type="button">Salgssider</button>
-    <button id="tab-kort" type="button">Kort over foreninger</button>
+    <button id="tab-tabel" class="on" type="button">Til salg</button>
+    <button id="tab-op" type="button">Skriv dig op</button>
+    <button id="tab-kort" type="button">Kort</button>
   </span>
 </section>
 
 <main>
-  <div id="view-kort" hidden>
-    <div class="legend">
-      <label class="chk"><input type="checkbox" data-lag="til salg" checked><span class="dot" style="background:#e8590c"></span> Bolig til salg</label>
-      <label class="chk"><input type="checkbox" data-lag="salgsside" checked><span class="dot" style="background:#f2a93b"></span> Har salgsside</label>
-      <label class="chk"><input type="checkbox" data-lag="hjemmeside" checked><span class="dot" style="background:#1f5fbf"></span> Har hjemmeside</label>
-      <label class="chk"><input type="checkbox" data-lag="cvr"><span class="dot" style="background:#98a2b3"></span> Kun kendt fra CVR</label>
-      <span class="muted" id="kort-count"></span>
+  <div id="view-op" hidden>
+    <h2>Kom på venteliste</h2>
+    <p class="sub">De fleste andelsboliger sælges via foreningens venteliste. Udfyld jeres oplysninger én gang. Så finder siden de lister med kortest ventetid inden for jeres budget, og I klikker jer igennem dem én ad gangen.</p>
+
+    <form id="op-mig" class="boks" autocomplete="on">
+      <div class="op-felter">
+        <label>Navn(e) <input name="navn" autocomplete="name" placeholder="fx Anna Jensen og Bo Holm" required></label>
+        <label>E-mail <input name="email" type="email" autocomplete="email" required></label>
+        <label>Telefon <input name="telefon" type="tel" autocomplete="tel"></label>
+        <label>Nuværende adresse <input name="adresse" autocomplete="street-address" placeholder="fx Vesterbrogade 1, 3. th."></label>
+        <label>Postnr. og by <input name="postby" autocomplete="postal-code" placeholder="fx 1620 København V"></label>
+        <label>Fødselsdato (nogle lister spørger) <input name="fodselsdato" type="date" autocomplete="bday"></label>
+        <label>Antal personer <input name="personer" type="number" min="1" max="12"></label>
+        <label>Mindst antal værelser <input name="vaerelser" type="number" min="1" max="8"></label>
+        <label>Højeste pris (kr.) <input name="pris" type="number" min="0" step="50000"></label>
+      </div>
+      <label>Lidt om jer (valgfrit) <textarea name="om" rows="2"></textarea></label>
+      <div class="op-gem"><button class="primaer" type="submit">Gem</button>
+        <span class="muted">Gemmes kun i denne browser. Intet sendes, før du selv trykker send.</span></div>
+    </form>
+    <div id="op-mig-kort" class="boks" hidden>
+      <span id="op-mig-tekst"></span>
+      <a id="op-bm" class="knap lys" href="#" title="Træk mig op i bogmærkelinjen">Udfyld mine oplysninger</a>
+      <button id="op-kopi" type="button">Kopiér alt</button>
+      <button id="op-ret" type="button">Ret</button>
+      <details id="op-bm-hjaelp" class="op-bm-hjaelp">
+        <summary>Udfyld tilmeldinger med ét klik</summary>
+        <ol>
+          <li>Vis bogmærkelinjen (Ctrl+Shift+B, på Mac ⌘+Shift+B).</li>
+          <li>Træk knappen <b>Udfyld mine oplysninger</b> op i linjen.</li>
+          <li>Når du står på en tilmelding hos Waitly eller en forening, klikker du på bogmærket. Navn, e-mail, telefon og adresse sættes ind, og du tjekker og trykker selv tilmeld.</li>
+        </ol>
+        <p class="muted">Oplysningerne ligger kun i bogmærket i din egen browser. Har du rettet dem, så træk knappen op igen. Virker ikke på mobil – brug kopi-knapperne der.</p>
+      </details>
     </div>
-    <div id="map"></div>
+
+    <div class="kort-top">
+      <input id="op-q" type="search" placeholder="Søg by, postnr., vej eller forening" aria-label="Søg i ventelister" autocomplete="off">
+      <select id="op-landsdel" aria-label="Landsdel"><option value="">Hele området</option></select>
+      <select id="op-sort" aria-label="Sortering">
+        <option value="vent">Kortest ventetid</option>
+        <option value="pris">Laveste pris</option>
+        <option value="faa">Færrest på listen</option>
+        <option value="gebyr">Laveste gebyr</option>
+        <option value="nr">Postnummer</option>
+      </select>
+      <label id="op-budget-boks" class="op-budget" hidden><input id="op-budget" type="checkbox" checked> Kun inden for min pris</label>
+      <button id="op-auto" type="button" class="primaer">Vælg de bedste for mig</button>
+      <div class="valg" role="group" aria-label="Hvad skal vises">
+        <button type="button" data-op="aaben" aria-pressed="true">Åbne lister <span></span></button>
+        <button type="button" data-op="mine" aria-pressed="false">Mine <span></span></button>
+        <button type="button" data-op="lukket" aria-pressed="false">Kan ikke lige nu <span></span></button>
+      </div>
+    </div>
+    <p id="op-status" aria-live="polite"></p>
+    <div id="op-koe" class="boks op-koe" aria-live="polite" hidden></div>
+    <ul id="op-liste"></ul>
+    <button id="op-flere" type="button" hidden>Vis flere</button>
+    <p class="muted">Vurderes automatisk ud fra foreningernes egne sider og Waitly. Waitly-lister tjekkes ugentligt for, om der er lukket for tilmelding. Pris og boligafgift er dem, foreningen selv oplyser.
+      "Skønnet ventetid" = antal aktive på listen delt med det antal boliger, der typisk sælges om året (foreningens eget tal, ellers ca. 7 % af boligerne). Det er et groft skøn – hold musen over for at se, hvad det bygger på.
+      Gebyr og regler kan have ændret sig, så læs altid foreningens vilkår.</p>
+  </div>
+  <div id="view-kort" hidden>
+    <div class="kort-top">
+      <input id="k-q" type="search" placeholder="Søg by, postnr., vej eller forening" aria-label="Søg på kortet" autocomplete="off">
+      <div class="valg" role="group" aria-label="Hvad skal vises">
+        <button type="button" data-vis="salg" aria-pressed="false">Til salg <span></span></button>
+        <button type="button" data-vis="op" aria-pressed="false">Åben venteliste <span></span></button>
+        <button type="button" data-vis="site" aria-pressed="true">Har hjemmeside <span></span></button>
+        <button type="button" data-vis="alle" aria-pressed="false">Alle foreninger <span></span></button>
+      </div>
+      <button id="k-mig" type="button">Nær mig</button>
+      <button id="k-hele" type="button">Vis hele området</button>
+    </div>
+    <div class="kort-krop">
+      <div id="map"></div>
+      <div class="kort-liste">
+        <div id="k-antal" aria-live="polite"></div>
+        <div id="k-liste"></div>
+      </div>
+    </div>
+    <p class="muted noegle"><span class="pin-eks">1,2 mio.</span> bolig til salg
+      <span class="dot" style="background:#b7791f"></span> har en salgsside
+      <span class="dot" style="background:#1f5fbf"></span> har en hjemmeside
+      <span class="dot" style="background:#98a2b3"></span> ingen hjemmeside fundet
+      <span class="klynge-eks">12</span> flere foreninger tæt på hinanden – klik for at zoome ind</p>
     <p class="muted">Placering ud fra foreningens adresse i CVR – eller adressen i navnet, når CVR kun har administratorens adresse.
       Foreninger uden brugbar adresse er ikke med. Kortdata © OpenStreetMap-bidragydere.</p>
   </div>
@@ -68,11 +147,28 @@
   <p class="muted" id="coverage"></p>
 </main>
 
+<dialog id="op-mail" aria-labelledby="op-mail-titel">
+  <h2 id="op-mail-titel"></h2>
+  <p class="muted">Mailen er klar. Ret den, hvis du vil, og send den fra din egen mail.</p>
+  <label>Til <input id="op-til" readonly></label>
+  <label>Emne <input id="op-emne"></label>
+  <label>Besked <textarea id="op-tekst" rows="14"></textarea></label>
+  <p class="muted" id="op-mail-note"></p>
+  <div class="op-knapper">
+    <a id="op-aabn" class="knap" href="#">Åbn i mailprogram</a>
+    <a id="op-gmail" class="knap lys" href="#" target="_blank" rel="noopener">Åbn i Gmail</a>
+    <button id="op-mail-kopi" type="button">Kopiér besked</button>
+    <button id="op-luk" type="button">Luk</button>
+  </div>
+</dialog>
+
 <footer>
   Uofficielt overblik over Hovedstaden og Sjælland. Status, pris, m² og værelser vurderes automatisk ud fra foreningens tekst og kan tage fejl –
   "ÆNDRET" betyder blot, at salgssiden har fået ny tekst siden sidst. Mange andelsboliger sælges via ventelisten og annonceres aldrig.
 </footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="andelsboliger.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="opskrivning.js?v=20261217e"></script>
+<script src="andelsboliger.js?v=20261217e"></script>
 </body>
 </html>

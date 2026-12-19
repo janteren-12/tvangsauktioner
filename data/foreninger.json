@@ -112,13 +112,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-hessensgadepolensgade.boligforeningsweb.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "16836028",
@@ -238,13 +239,14 @@
 "vej": "Dyregårdsvej 2",
 "postnr": "2740",
 "by": "Skovlunde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.abkongshoej.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "20320702",
@@ -1334,12 +1336,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
+"site": "https://amagervold.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29084580",
@@ -1553,12 +1556,12 @@
 "vej": "Hjulsporet 27",
 "postnr": "4930",
 "by": "Maribo",
-"site": null,
+"site": "https://ab-soeparken.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"dublet_af": "https://ab-soeparken.dk"
+"kilde": "arkiv"
 },
 {
 "cvr": "42124753",
@@ -1619,13 +1622,14 @@
 "vej": "Gammel Køge Landevej 57",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.annagaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "29086400",
@@ -2085,13 +2089,14 @@
 "vej": "Vester Voldgade 106",
 "postnr": "1552",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abbymidte.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "74301614",
@@ -2291,11 +2296,12 @@
 "vej": "065, C/O By & Bolig",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": "https://abbaldersgade.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abbaldersgade.probo.dk/"
 },
 {
 "cvr": "33527888",
@@ -2669,13 +2675,14 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://bergthora.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "21835072",
@@ -2752,11 +2759,12 @@
 "vej": "Konsul Beÿers Allé 28",
 "postnr": "4300",
 "by": "Holbæk",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://beyersbakke.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "56948813",
@@ -3268,11 +3276,12 @@
 "vej": "Nørregade 53",
 "postnr": "1165",
 "by": "København K",
-"site": "https://ab-blomsterhaven.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://ab-blomsterhaven.dk/"
 },
 {
 "cvr": "30027655",
@@ -3280,11 +3289,12 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": "http://abblomstermarken.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "http://abblomstermarken.dk/"
 },
 {
 "cvr": "32821332",
@@ -3705,12 +3715,13 @@
 "vej": "Darup Mosevej 3",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
+"site": "https://bosaetterne.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29551693",
@@ -3811,13 +3822,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.bramsgaarden.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "10944295",
@@ -4192,12 +4204,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.buddingepark.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29727791",
@@ -4205,12 +4218,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://buddingevej.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://buddingevej.probo.dk/"
 },
 {
 "cvr": "74597416",
@@ -4485,7 +4499,7 @@
 "vej": "140, C/O By og Bolig",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
+"site": "https://www.carlmollersalle2-4.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
@@ -4526,13 +4540,14 @@
 "vej": "Rolighedsvej 22",
 "postnr": "1958",
 "by": "Frederiksberg C",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.abcarla.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "14997636",
@@ -4897,12 +4912,13 @@
 "vej": "Gammel Køge Landevej 57",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.ab-cumberland915.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "31917875",
@@ -5081,12 +5097,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.damhjoernet.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32638759",
@@ -5759,13 +5776,14 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://eddagaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "19052281",
@@ -6721,12 +6739,13 @@
 "vej": "Amagertorv 11",
 "postnr": "1160",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://estlandsgadekarreen.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "25454359",
@@ -6799,12 +6818,13 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://falcken.probo.dk",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"platform_afvist": "https://falcken.probo.dk"
+"platform_afvist": "https://falcken.probo.dk",
+"kilde": "arkiv"
 },
 {
 "cvr": "64835815",
@@ -7461,13 +7481,14 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
+"site": "https://www.ab-valkyrien.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "12265328",
@@ -8190,13 +8211,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abfuglen.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29715483",
@@ -8704,11 +8726,12 @@
 "vej": "Algade 4",
 "postnr": "4760",
 "by": "Vordingborg",
-"site": "https://gartnerparken.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://gartnerparken.probo.dk/"
 },
 {
 "cvr": "29668175",
@@ -8863,13 +8886,14 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://geelsskovbryn.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "38068539",
@@ -9051,13 +9075,14 @@
 "vej": "Hovedgaden 423",
 "postnr": "2640",
 "by": "Hedehusene",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.gildhojparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "17818910",
@@ -10322,12 +10347,13 @@
 "vej": "Havneholmen 21",
 "postnr": "1561",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-hab.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "27993419",
@@ -10417,12 +10443,12 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abhaabet.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"dublet_af": "https://abhaabet.dk"
+"kilde": "arkiv"
 },
 {
 "cvr": "27029310",
@@ -10561,13 +10587,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://halvtolv.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "22326619",
@@ -10615,12 +10642,13 @@
 "vej": "Lergravsvej 59",
 "postnr": "2300",
 "by": "København S",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abhannover.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "15167912",
@@ -11462,12 +11490,13 @@
 "vej": "Lautrupsgade 11",
 "postnr": "2100",
 "by": "København Ø",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://henriettegaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "87036413",
@@ -12366,12 +12395,13 @@
 "vej": "Ndr.Ringgade 70C",
 "postnr": "4200",
 "by": "Slagelse",
-"site": null,
+"site": "https://holmstruppark.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "30288033",
@@ -13127,13 +13157,14 @@
 "vej": "Købmagergade 60",
 "postnr": "1150",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://m.hvissingehaven.dk",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "76067414",
@@ -15001,13 +15032,14 @@
 "vej": "Rolighedsvej 22",
 "postnr": "1958",
 "by": "Frederiksberg C",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://kilholm.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "25223799",
@@ -16467,12 +16499,12 @@
 "vej": "Kocksvej 7",
 "postnr": "3600",
 "by": "Frederikssund",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ablangebro.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"dublet_af": "https://ablangebro.dk"
+"kilde": "arkiv"
 },
 {
 "cvr": "77006818",
@@ -17730,12 +17762,13 @@
 "vej": "Greve Midtby Center 2A",
 "postnr": "2670",
 "by": "Greve",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://laerkehegnet.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29649111",
@@ -18199,13 +18232,14 @@
 "vej": "Kalvebod Brygge 39",
 "postnr": "1560",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://mariebakken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "52505011",
@@ -18280,12 +18314,13 @@
 "vej": "Gammel Kongevej 1",
 "postnr": "1610",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abmariendalsvej.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "26886147",
@@ -18962,13 +18997,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://morsoeplace.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "15805382",
@@ -19242,11 +19278,12 @@
 "vej": "Møllegården 31",
 "postnr": "3230",
 "by": "Græsted",
-"site": "https://abmoellegaarden.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abmoellegaarden.probo.dk/"
 },
 {
 "cvr": "30430085",
@@ -19414,10 +19451,11 @@
 "vej": "Møllevænget 23",
 "postnr": "4560",
 "by": "Vig",
-"site": "http://www.abmollevaenget.dk",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "http://www.abmollevaenget.dk"
 },
 {
 "cvr": "25603796",
@@ -19993,12 +20031,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://njalsaga.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "65364115",
@@ -20624,12 +20663,13 @@
 "vej": "Frederikssundsvej 26B",
 "postnr": "2400",
 "by": "København NV",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.xn--ab-nyrnberggrden-oob.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29060142",
@@ -21463,11 +21503,12 @@
 "vej": "Kvægtorvsgade 1",
 "postnr": "1710",
 "by": "København V",
-"site": "https://aboldermandsgaarden.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://aboldermandsgaarden.probo.dk/"
 },
 {
 "cvr": "19149897",
@@ -21704,13 +21745,14 @@
 "vej": "Falkoner Alle 1",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.oxelberg.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "56209816",
@@ -22040,12 +22082,13 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": "https://peterfaber.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://peterfaber.probo.dk/"
 },
 {
 "cvr": "28115776",
@@ -22053,13 +22096,14 @@
 "vej": "Solbjergvej 3",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
+"site": "https://peterfaber.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "19544788",
@@ -22342,12 +22386,13 @@
 "vej": "Ro's Torv 1",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.abpostgaarden-dragoer.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "19035808",
@@ -22545,13 +22590,14 @@
 "vej": "Frederiksholms Kanal 20",
 "postnr": "1220",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://xn--ab-prstevangen-4ib.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "32705146",
@@ -22758,12 +22804,13 @@
 "vej": "Rappendam Have 5",
 "postnr": "3550",
 "by": "Slangerup",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abrappendam.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "13419485",
@@ -23023,13 +23070,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://xn--abringkbinggrden-oob05a.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29455244",
@@ -23360,12 +23408,13 @@
 "vej": "Store Torvegade 12",
 "postnr": "3700",
 "by": "Rønne",
-"site": "https://abrosengaarden.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abrosengaarden.probo.dk/"
 },
 {
 "cvr": "32077617",
@@ -24124,12 +24173,13 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.roennebaergaarden.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "20271604",
@@ -24325,13 +24375,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://sandkagen.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "20933437",
@@ -24434,13 +24485,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
+"site": "http://www.xn--sanktjrgensgaard-qxb.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "59271016",
@@ -24555,12 +24607,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "http://saxohus.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "16753076",
@@ -24780,13 +24833,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "http://sdronsgaard.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "27737633",
@@ -25202,12 +25256,13 @@
 "vej": "Nyropsgade 13",
 "postnr": "1602",
 "by": "København V",
-"site": null,
+"site": "https://skolegade.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "31456444",
@@ -25215,11 +25270,12 @@
 "vej": "107-024",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://abskolehaven.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abskolehaven.probo.dk/"
 },
 {
 "cvr": "19824748",
@@ -25227,13 +25283,14 @@
 "vej": "Gammel Vartov Vej 1",
 "postnr": "2900",
 "by": "Hellerup",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://skoleholdergaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "15197307",
@@ -25381,11 +25438,12 @@
 "vej": "Skolegade 24",
 "postnr": "4800",
 "by": "Nykøbing F",
-"site": "https://skovparken2.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://skovparken2.dk/"
 },
 {
 "cvr": "30428161",
@@ -25447,13 +25505,14 @@
 "vej": "Frederiksholms Kanal 20",
 "postnr": "1220",
 "by": "København K",
-"site": null,
+"site": "https://skydebanehus.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "13302243",
@@ -25461,13 +25520,14 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abskb.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33824599",
@@ -26270,13 +26330,14 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://sommerdyb.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32613926",
@@ -26999,12 +27060,13 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://xn--strandgrden1-zcb.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "35278826",
@@ -27132,13 +27194,14 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://stubnet.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "26329760",
@@ -27594,12 +27657,13 @@
 "vej": "Mølledalen 10",
 "postnr": "3140",
 "by": "Ålsgårde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://shg157-161.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "probo_tjekket": "2026-11-29",
 "metode": 3,
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "77568913",
@@ -27633,11 +27697,12 @@
 "vej": "Kogleaksvej 59",
 "postnr": "4600",
 "by": "Køge",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://soebrinken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "26137381",
@@ -27775,13 +27840,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://solvgadehus.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29494533",
@@ -27971,12 +28037,13 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
+"site": "https://sonderport.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "26886058",
@@ -28025,10 +28092,11 @@
 "vej": "Søparken 12",
 "postnr": "4200",
 "by": "Slagelse",
-"site": "https://ab-soeparken.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://ab-soeparken.dk/"
 },
 {
 "cvr": "29043574",
@@ -28130,12 +28198,13 @@
 "vej": "Købmagergade 60",
 "postnr": "1150",
 "by": "København K",
-"site": "https://tagensbo.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://tagensbo.probo.dk/"
 },
 {
 "cvr": "10207983",
@@ -28143,13 +28212,14 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
+"site": "https://tagensbo.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "10718090",
@@ -28404,11 +28474,12 @@
 "vej": "Thomas Laubs Gade 1",
 "postnr": "2100",
 "by": "København Ø",
-"site": "https://thomaslaubsgade.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://thomaslaubsgade.probo.dk/"
 },
 {
 "cvr": "20898348",
@@ -29297,12 +29368,13 @@
 "vej": "Frederiksholms Kanal 18",
 "postnr": "1220",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://troenen.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "79315516",
@@ -29336,13 +29408,14 @@
 "vej": "Toldbodgade 36A",
 "postnr": "1253",
 "by": "København K",
-"site": null,
+"site": "https://www.tunnelvej.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "20077638",
@@ -29510,13 +29583,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
+"site": "https://udbygaard.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "10037131",
@@ -29551,11 +29625,12 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://abudsigtensonderborg.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://abudsigtensonderborg.dk/"
 },
 {
 "cvr": "19690474",
@@ -29926,7 +30001,7 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
+"site": "https://ab-valbyhus.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
@@ -30057,13 +30132,14 @@
 "vej": "Frederiksberg Alle 29",
 "postnr": "1820",
 "by": "Frederiksberg C",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "http://valdemarsgade41-43.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "16466778",
@@ -30526,12 +30602,13 @@
 "vej": "Købmagergade 60",
 "postnr": "1150",
 "by": "København K",
-"site": null,
+"site": "https://abvedhegnet.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "15541083",
@@ -30861,13 +30938,14 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.vennehoj.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "31702488",
@@ -30887,12 +30965,13 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-venneminde.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"platform_afvist": "https://ab-venneminde.probo.dk/"
+"platform_afvist": "https://ab-venneminde.probo.dk/",
+"kilde": "arkiv"
 },
 {
 "cvr": "16816906",
@@ -31282,12 +31361,13 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": "https://vestervang.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://vestervang.probo.dk/"
 },
 {
 "cvr": "30856171",
@@ -31663,12 +31743,13 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.virumvang.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29685762",
@@ -32336,11 +32417,12 @@
 "vej": "Åbakken 231",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://aabakkenv.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "76278628",
@@ -32719,11 +32801,12 @@
 "postnr": "2500",
 "by": "Valby",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"uden_for": true
 },
 {
 "cvr": "32753728",
@@ -32984,13 +33067,14 @@
 "vej": "Lergravsvej 59",
 "postnr": "2300",
 "by": "København S",
-"site": null,
+"site": "https://xn--brocentret-zcb.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "18659719",
@@ -33133,12 +33217,13 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ostbanehus.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "76302715",
@@ -33894,13 +33979,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://gentofteboligforening.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "27568114",
@@ -34071,12 +34157,13 @@
 "vej": "Ro's Torv 1",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://skovlyst-hp1.andelsboligweb.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29728976",
@@ -34084,12 +34171,13 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://xn--hillerdgrd-85a9t.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "73569117",
@@ -34403,13 +34491,14 @@
 "vej": "Flodvej 73C",
 "postnr": "2765",
 "by": "Smørum",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://noeddebohave2.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "53388116",
@@ -34890,11 +34979,12 @@
 "vej": "Tofthøjparken 1",
 "postnr": "4130",
 "by": "Viby Sjælland",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abtofthoejparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29053995",
@@ -35457,13 +35547,14 @@
 "vej": "Strandgade 51A",
 "postnr": "3000",
 "by": "Helsingør",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://kroyerparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "73571111",
@@ -36309,12 +36400,13 @@
 "vej": "Kildebakken 15",
 "postnr": "3600",
 "by": "Frederikssund",
-"site": null,
+"site": "https://www.abkildebakken1.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"platform_afvist": "https://kildebakken.probo.dk/"
+"platform_afvist": "https://kildebakken.probo.dk/",
+"kilde": "arkiv"
 },
 {
 "cvr": "12165684",
@@ -36322,10 +36414,11 @@
 "vej": "Kildeparken 21",
 "postnr": "4293",
 "by": "Dianalund",
-"site": "https://ab-kildeparken.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://ab-kildeparken.dk/"
 },
 {
 "cvr": "32198139",
@@ -36463,11 +36556,12 @@
 "vej": "Solbærvænget 7",
 "postnr": "4660",
 "by": "Store Heddinge",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-solbaervaenget.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "15904372",
@@ -36500,11 +36594,12 @@
 "vej": "Thomas Laubs Gade 33",
 "postnr": "2100",
 "by": "København Ø",
-"site": "https://thomaslaubsgade.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://thomaslaubsgade.probo.dk/"
 },
 {
 "cvr": "10505917",
@@ -36706,12 +36801,13 @@
 "vej": "Dirch Passers Allé 76",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": "https://bohrparken.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://bohrparken.probo.dk/"
 },
 {
 "cvr": "35297642",
@@ -36881,13 +36977,14 @@
 "vej": "Købmagergade 60",
 "postnr": "1150",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "http://taarnparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "30427289",
@@ -37078,13 +37175,14 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://aabonet.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32814158",
@@ -37576,13 +37674,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": "https://ab-akacieparken.boligforeningsweb.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"dublet_af": "https://ab-akacieparken.boligforeningsweb.dk/"
 },
 {
 "cvr": "15472995",
@@ -37722,12 +37821,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-allehusene-gentofte.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32626254",
@@ -38002,12 +38102,13 @@
 "vej": "Ro's Torv 1",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.abandelsgaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "28203381",
@@ -38094,13 +38195,14 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-antares.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "11403034",
@@ -38213,12 +38315,13 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://assurandorernesgaard.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "27022626",
@@ -38691,12 +38794,13 @@
 "vej": "Gammel Vartov Vej 1",
 "postnr": "2900",
 "by": "Hellerup",
-"site": null,
+"site": "https://abbaldersgade.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "27384846",
@@ -39026,12 +39130,13 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
+"site": "https://bendzogskelgaarden.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33844816",
@@ -40239,12 +40344,13 @@
 "vej": "Åhaven 2",
 "postnr": "3300",
 "by": "Frederiksværk",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-bovieranfrv.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "43270095",
@@ -40298,11 +40404,12 @@
 "vej": "Fortunas Have 45",
 "postnr": "2680",
 "by": "Solrød Strand",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-bovieransolroed.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33748019",
@@ -40439,12 +40546,13 @@
 "vej": "Store Kongensgade 67B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://brillerne.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32637213",
@@ -40810,13 +40918,14 @@
 "vej": "Solbjergvej 3",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
+"site": "https://buddingevej.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "84590916",
@@ -41304,12 +41413,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://christiansgaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33654359",
@@ -42953,12 +43063,13 @@
 "vej": "Røgerupvej 4",
 "postnr": "4050",
 "by": "Skibby",
-"site": "https://andelsboligforeningen-elmeparken.boligforeningsweb.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"dublet_af": "https://andelsboligforeningen-elmeparken.boligforeningsweb.dk/"
 },
 {
 "cvr": "25913892",
@@ -42978,11 +43089,12 @@
 "vej": "Elmeparken 20",
 "postnr": "4690",
 "by": "Haslev",
-"site": null,
+"site": "https://andelsboligforeningen-elmeparken.boligforeningsweb.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-07"
+"probo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "32009751",
@@ -43030,13 +43142,14 @@
 "vej": "Falkoner Alle 1",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
+"site": "https://emdrupholm.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "54548613",
@@ -43178,12 +43291,13 @@
 "vej": "Gammel Vartov Vej 1",
 "postnr": "2900",
 "by": "Hellerup",
-"site": null,
+"site": "https://enghavepladsflensborggade.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "27621910",
@@ -43191,12 +43305,13 @@
 "vej": "Nyropsgade 13",
 "postnr": "1602",
 "by": "København V",
-"site": "https://enghavepladsflensborggade.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://enghavepladsflensborggade.probo.dk/"
 },
 {
 "cvr": "32635709",
@@ -44371,11 +44486,12 @@
 "vej": "Frederiksberg Have 5",
 "postnr": "4180",
 "by": "Sorø",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://frederiksberghave.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "20049243",
@@ -44717,11 +44833,12 @@
 "vej": "Lergravsvej 59",
 "postnr": "2300",
 "by": "København S",
-"site": "http://andelsboligforeningenfremtiden.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "http://andelsboligforeningenfremtiden.dk/"
 },
 {
 "cvr": "42436097",
@@ -44729,12 +44846,13 @@
 "vej": "Bygaden 25",
 "postnr": "3720",
 "by": "Aakirkeby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://friskoven.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "40864121",
@@ -45288,13 +45406,14 @@
 "vej": "Købmagergade 60",
 "postnr": "1150",
 "by": "København K",
-"site": "https://ab-gartnervaenget.boligforeningsweb.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"dublet_af": "https://ab-gartnervaenget.boligforeningsweb.dk/"
 },
 {
 "cvr": "29757127",
@@ -45962,11 +46081,12 @@
 "vej": "Granparken 4B",
 "postnr": "4690",
 "by": "Haslev",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://granparken4690.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "81145210",
@@ -46064,13 +46184,14 @@
 "vej": "Solbjergvej 3",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abfgriffen.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "65776510",
@@ -46224,12 +46345,13 @@
 "vej": "Gammel Kongevej 1",
 "postnr": "1610",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://groendalsvaenge.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "44045508",
@@ -46312,11 +46434,12 @@
 "vej": "Grønnegade 4A",
 "postnr": "3730",
 "by": "Nexø",
-"site": "https://abgroennegade.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abgroennegade.probo.dk/"
 },
 {
 "cvr": "10648831",
@@ -47193,12 +47316,13 @@
 "postnr": "2500",
 "by": "Valby",
 "site": null,
-"tjekket": "2026-12-06",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"uden_for": true
 },
 {
 "cvr": "33318340",
@@ -47735,12 +47859,13 @@
 "vej": "Bøssemagergade 44",
 "postnr": "3150",
 "by": "Hellebæk",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.hellebaekgods.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "34121192",
@@ -47774,13 +47899,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://hellerupstrandgaard.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "34632847",
@@ -47883,10 +48009,11 @@
 "vej": "Herluf Trolles Parken 10",
 "postnr": "4340",
 "by": "Tølløse",
-"site": "https://ab-herluftrolle.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://ab-herluftrolle.dk/"
 },
 {
 "cvr": "17339273",
@@ -48657,13 +48784,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://humlebjerg.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "34666342",
@@ -48838,12 +48966,13 @@
 "vej": "Lergravsvej 59",
 "postnr": "2300",
 "by": "København S",
-"site": "https://hveensborg.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://hveensborg.probo.dk/"
 },
 {
 "cvr": "12348037",
@@ -48905,13 +49034,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abhvvej-stroebyvej.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "52548810",
@@ -49166,11 +49296,12 @@
 "vej": "Højvanggård 17",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
+"site": "https://hoejvanggaard.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29371873",
@@ -51168,13 +51299,14 @@
 "vej": "Frederiksberg Alle 29",
 "postnr": "1820",
 "by": "Frederiksberg C",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://klosterparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32615031",
@@ -51271,13 +51403,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://kobberhjoernet.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32985734",
@@ -51441,11 +51574,12 @@
 "vej": "Haretoften 20",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abkongehojen.andelsboligweb.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "64361228",
@@ -51480,13 +51614,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
+"site": "https://kongohus.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "21129410",
@@ -51621,7 +51756,7 @@
 "vej": "Bredgade 23C",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
+"site": "https://ab-korsdal.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
@@ -51634,13 +51769,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abkm.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33104375",
@@ -51918,12 +52054,13 @@
 "vej": "Gammel Kongevej 1",
 "postnr": "1610",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abkrusaagade.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "53447414",
@@ -52426,12 +52563,13 @@
 "vej": "735, C/O By & Bolig",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://langoegaard.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "21559628",
@@ -54344,13 +54482,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.middelfartsgaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "36360445",
@@ -56259,13 +56398,14 @@
 "vej": "Dyregårdsvej 2",
 "postnr": "2740",
 "by": "Skovlunde",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://nymoseparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "10508428",
@@ -56743,12 +56883,12 @@
 "vej": "Hovedgaden 423",
 "postnr": "2640",
 "by": "Hedehusene",
-"site": null,
+"site": "https://ab-oasen.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"dublet_af": "https://ab-oasen.dk"
+"kilde": "arkiv"
 },
 {
 "cvr": "42547840",
@@ -56756,11 +56896,12 @@
 "vej": "Ro's Torv 1",
 "postnr": "4000",
 "by": "Roskilde",
-"site": "https://ab-oasen.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://ab-oasen.dk/"
 },
 {
 "cvr": "53344119",
@@ -57023,13 +57164,14 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
+"site": "https://aboldermandsgaarden.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "21995118",
@@ -57192,13 +57334,14 @@
 "vej": "Frederiksholms Kanal 18",
 "postnr": "1220",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.parkalleen.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32190197",
@@ -58219,11 +58362,12 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://abf-regnbuen.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://abf-regnbuen.dk/"
 },
 {
 "cvr": "27170161",
@@ -58285,12 +58429,13 @@
 "vej": "Ro's Torv 1",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
+"site": "https://www.abrex.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "36622830",
@@ -58404,11 +58549,12 @@
 "vej": "Roarsvej 7A",
 "postnr": "4700",
 "by": "Næstved",
-"site": "https://roarsvej.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://roarsvej.probo.dk/"
 },
 {
 "cvr": "16648388",
@@ -58444,13 +58590,14 @@
 "vej": "Nyropsgade 13",
 "postnr": "1602",
 "by": "København V",
-"site": null,
+"site": "https://roarsvej.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32929079",
@@ -58661,13 +58808,14 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
+"site": "https://abrosengaarden.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "29728186",
@@ -58981,13 +59129,14 @@
 "vej": "Store Kongensgade 24B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.ryparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32679145",
@@ -59083,12 +59232,13 @@
 "vej": "Rådhustorvet 4C",
 "postnr": "4760",
 "by": "Vordingborg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://raeveholm.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "39897911",
@@ -59239,11 +59389,12 @@
 "vej": "Stengade 37A",
 "postnr": "3000",
 "by": "Helsingør",
-"site": "https://ab-roennebaerhaven.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://ab-roennebaerhaven.dk/"
 },
 {
 "cvr": "35625631",
@@ -59462,13 +59613,14 @@
 "vej": "Vesterbrogade 12",
 "postnr": "1620",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://sallim.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "79528218",
@@ -59594,11 +59746,12 @@
 "vej": "Sankt Hans Torv 3",
 "postnr": "2200",
 "by": "København N",
-"site": "https://sankthans.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://sankthans.probo.dk/"
 },
 {
 "cvr": "71141314",
@@ -59632,13 +59785,14 @@
 "vej": "Gammel Vartov Vej 1",
 "postnr": "2900",
 "by": "Hellerup",
-"site": null,
+"site": "https://sankthans.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "75902417",
@@ -59857,7 +60011,7 @@
 "vej": "Flodvej 73C",
 "postnr": "2765",
 "by": "Smørum",
-"site": null,
+"site": "https://abschwenckestraede.com/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
@@ -60187,13 +60341,14 @@
 "vej": "Strandgade 51",
 "postnr": "3000",
 "by": "Helsingør",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://singsing.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "29965293",
@@ -60320,11 +60475,12 @@
 "vej": "Skolegade 1D",
 "postnr": "4200",
 "by": "Slagelse",
-"site": "https://skolegade.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://skolegade.probo.dk/"
 },
 {
 "cvr": "19669335",
@@ -60982,12 +61138,13 @@
 "vej": "Fr Leyels Vej 74",
 "postnr": "3070",
 "by": "Snekkersten",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://smakkebo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "72372115",
@@ -61846,13 +62003,14 @@
 "vej": "Gammel Vartov Vej 1",
 "postnr": "2900",
 "by": "Hellerup",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://stempelhusene.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "41696915",
@@ -62218,11 +62376,12 @@
 "vej": "Hjulsporet 27",
 "postnr": "4930",
 "by": "Maribo",
-"site": "https://abstrandparken.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://abstrandparken.dk/"
 },
 {
 "cvr": "32627773",
@@ -62478,11 +62637,12 @@
 "vej": "Næstvedvej 2",
 "postnr": "4760",
 "by": "Vordingborg",
-"site": "https://www.ab-sundparken.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://www.ab-sundparken.dk/"
 },
 {
 "cvr": "32686737",
@@ -62616,13 +62776,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "http://svanemoellebo.dk/DK.aspx",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "20035005",
@@ -63037,13 +63198,14 @@
 "vej": "Strandgade 4A",
 "postnr": "1401",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://soensgave.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "30147154",
@@ -63287,11 +63449,12 @@
 "vej": "Valby Langgade 6",
 "postnr": "2500",
 "by": "Valby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://bfsb.probo.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "30433629",
@@ -63448,13 +63611,14 @@
 "vej": "Nitivej 6",
 "postnr": "2000",
 "by": "Frederiksberg",
-"site": null,
+"site": "https://www.sopassagen.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32844065",
@@ -63805,13 +63969,14 @@
 "vej": "Gammel Vartov Vej 1",
 "postnr": "2900",
 "by": "Hellerup",
-"site": null,
+"site": "https://thomaslaubsgade.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "29480427",
@@ -64132,7 +64297,7 @@
 "vej": "Peblingevej 8",
 "postnr": "4000",
 "by": "Roskilde",
-"site": null,
+"site": "https://tg1.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
@@ -64197,10 +64362,11 @@
 "vej": "Kildebakken 1",
 "postnr": "2860",
 "by": "Søborg",
-"site": "https://www.abkildebakken1.dk/",
+"site": "https://xn--toftebkhus-i6a.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
-"metode": 3
+"metode": 3,
+"kilde": "arkiv"
 },
 {
 "cvr": "33219156",
@@ -64234,12 +64400,13 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://toften.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://toften.probo.dk/"
 },
 {
 "cvr": "65253828",
@@ -64753,13 +64920,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.trylleskovparken.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "35901884",
@@ -65128,11 +65296,12 @@
 "vej": "Bellidavej 20",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://abudsigtenstoevring.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
-"metode": 3
+"metode": 3,
+"dublet_af": "https://abudsigtenstoevring.dk/"
 },
 {
 "cvr": "29472939",
@@ -65811,12 +65980,13 @@
 "vej": "Annasvej 21",
 "postnr": "2690",
 "by": "Karlslunde",
-"site": "https://abvedhegnet.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abvedhegnet.probo.dk/"
 },
 {
 "cvr": "32979009",
@@ -66514,13 +66684,14 @@
 "vej": "Lyngby Hovedgade 4",
 "postnr": "2800",
 "by": "Kongens Lyngby",
-"site": null,
+"site": "https://www.vigerslevhave.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "17604619",
@@ -67082,11 +67253,12 @@
 "vej": "Westend 8",
 "postnr": "1661",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://abwestend.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "34558884",
@@ -67360,13 +67532,14 @@
 "vej": "Store Kongensgade 67B",
 "postnr": "1264",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://wittenberggaard.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-06"
+"velabo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33104146",
@@ -67533,12 +67706,13 @@
 "vej": "Bremerholm 31",
 "postnr": "1069",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.abaaen.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "33679947",
@@ -67744,11 +67918,12 @@
 "vej": "Thistedvej 33",
 "postnr": "4200",
 "by": "Slagelse",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://aarhusparken1.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "32813496",
@@ -67821,11 +67996,12 @@
 "vej": "Æblelunden 23",
 "postnr": "4200",
 "by": "Slagelse",
-"site": "https://abaeblelunden.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://abaeblelunden.probo.dk/"
 },
 {
 "cvr": "30044894",
@@ -68419,13 +68595,14 @@
 "vej": "Vester Voldgade 106",
 "postnr": "1552",
 "by": "København V",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://ab-moellemarksvej2.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
 "probo_tjekket": "2026-12-06",
-"velabo_tjekket": "2026-12-07"
+"velabo_tjekket": "2026-12-07",
+"kilde": "arkiv"
 },
 {
 "cvr": "15627018",
@@ -68474,11 +68651,12 @@
 "vej": "Adelgade 15",
 "postnr": "1300",
 "by": "København K",
-"site": null,
+"site": "https://abmoellegaarden.probo.dk/",
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "31979528",
@@ -68550,11 +68728,12 @@
 "vej": "Azaleagangen 28",
 "postnr": "2300",
 "by": "København S",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.bastiansminde.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "25928407",
@@ -68919,12 +69098,13 @@
 "vej": "Borgergade 24B",
 "postnr": "1300",
 "by": "København K",
-"site": null,
-"tjekket": "2026-12-06",
+"site": "https://www.kristinegaarden.dk/",
+"tjekket": "2026-12-13",
 "i_cvr": true,
 "adm_adresse": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"kilde": "arkiv"
 },
 {
 "cvr": "55635412",
@@ -70285,11 +70465,12 @@
 "vej": "Harald Kiddes Vej 2",
 "postnr": "2500",
 "by": "Valby",
-"site": "https://valby.probo.dk/",
+"site": null,
 "tjekket": "2026-12-06",
 "i_cvr": true,
 "metode": 3,
-"probo_tjekket": "2026-12-06"
+"probo_tjekket": "2026-12-06",
+"dublet_af": "https://valby.probo.dk/"
 },
 {
 "cvr": "29457484",

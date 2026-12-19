@@ -27,7 +27,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from pathlib import Path
 from urllib import robotparser
-from urllib.parse import urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -35,13 +35,15 @@ from bs4 import BeautifulSoup
 UA = "TvangsauktionerOverblik/0.1 (privat hobbyprojekt; kontakt: https://github.com/janteren-12/tvangsauktioner)"
 DELAY = 2.0
 RELINK_DAYS = 7
-MAX_PAGES = 6  # salgssider pr. forening
+MAX_PAGES = 8  # salgssider pr. forening
 DATA = Path(__file__).parent / "data"
 FORENINGER = DATA / "foreninger.json"
 OUT = DATA / "andelsboliger.json"
 CACHE = DATA / "andelsboliger_cache.json"
 
 # administratorer der selv lister andelsboliger til salg for de foreninger, de administrerer
+# rigtige andelsforeninger, hvis hjemmeside ikke kan kobles entydigt til ét CVR-nummer
+EKSTRA_FIL = DATA / "ekstra_sider.json"
 EKSTRA = [
     {"cvr": None, "navn": "Advice Administration (administrator)", "postnr": "", "by": "",
      "site": "https://www.advice-adm.dk/ledige-lejemaal/andelsboliger-til-salg.aspx", "direkte": True},
@@ -50,14 +52,17 @@ EKSTRA = [
 SALE_LINK = re.compile(
     r"til[\s_-]*salg|for-sale|ledige?[\s_-]*(bolig|lejlighed|andel)|(andel|bolig|lejlighed)(e|er)?[\s_-]*til[\s_-]*salg|"
     r"salg[\s_-]*af[\s_-]*(andel|bolig|lejlighed)|k[øo]b[\s_-]*af[\s_-]*andel|ledig[\s_-]*andel|s[æa]lges|"
-    r"k[øo]b[\s_-]*(og|&|og-)?[\s_-]*salg|handel|salgsopstilling|ledige[\s_-]*(andele|lejligheder)|venteliste", re.I)
+    r"k[øo]b[\s_-]*(og|&|og-)?[\s_-]*salg|\bhandel\b|salgsopstilling|ledige[\s_-]*(andele|lejligheder)|venteliste", re.I)
+TIL_SALG_LINK = re.compile(r"til[\s_-]*salg|ledige?[\s_-]*(andel|bolig|lejlighed)|s[æa]e?lges|salgsopstilling", re.I)
+GAMMEL_DAGE = 180
+NYT_DAGE = 60
 SKIP_LINK = re.compile(r"\.(pdf|docx?|xlsx?|jpe?g|png|zip)$|login|logout|member|wp-admin|mailto:|tel:|vedt[æa]gt|"
-                       r"probo\.dk/for-sale", re.I)  # ProBo's 'til salg' viser kun boligsiden.dk's mæglerannoncer
+                       r"probo\.dk/for-sale|[?&]id=(?:blog|sitemap)\b", re.I)  # ProBo's 'til salg' viser kun boligsiden.dk's mæglerannoncer
 _BOLIG = r"(?:ledige\s+|aktuelle\s+)?(?:andelsboliger|andelslejligheder|boliger|andele|lejligheder|andel|lejlighed|bolig)\b"
 NEG = re.compile(
     rf"\bingen\s+{_BOLIG}|"
     rf"(?:pt\.?|p\.t\.|i øjeblikket|lige nu|for tiden|aktuelt|for øjeblikket)\s+(?:er\s+der\s+)?\bingen\s+(?:{_BOLIG}|til\s+salg)|"
-    r"\bingen\s+til\s+salg|ikke\s+(?:nogen|en|et)\s+(?:ledig\w*\s+)?(?:andel|bolig|lejlighed)\w*\s+til\s+salg|"
+    r"\bingen\s+til\s+salg|\bintet\s+til\s+salg|\bingen\s+(?:pt\b|p\.t\.|for\s+tiden|i\s+øjeblikket)|ikke\s+(?:nogen|en|et)\s+(?:ledig\w*\s+)?(?:andel|bolig|lejlighed)\w*\s+til\s+salg|"
     rf"ikke\s+nogen\s+{_BOLIG}|ikke\s+orienteret\s+om\s+{_BOLIG}|"
     rf"der\s+er\s+(?:ikke|ingen)\s+(?:nogen\s+)?{_BOLIG}", re.I)
 # tegn på et konkret opslag: adresse med etage, åbent hus med dato, eller salgsfelter fra en annonce/tabel
@@ -75,7 +80,7 @@ POS = re.compile(
     r"er\s+der\s+(?:nu\s+)?(?:andele|lejligheder|boliger)\s+til\s+salg|"
     r"(?:har\s+vi|vi\s+har)\s+(?:nu\s+)?(?:en|et|\d)\s+(?:ledig\s+)?(?:andel|lejlighed|bolig)\w*\s+til\s+salg", re.I)
 # tekst lige før et match, der viser at det er en vejledning eller et 'hvis/når' - ikke et konkret salg
-BETINGET = re.compile(r"(?:når|så snart|hvis|såfremt|kommer|bliver|inden|før|eksempel|eksemplet|f\.eks\.?|fx|ifølge årsrapport|"
+BETINGET = re.compile(r"(?:når|skulle|prisniveau|priser\s+på|information\s+om|hver\s+gang|fx|så snart|hvis|såfremt|kommer|bliver|inden|før|eksempel|eksemplet|f\.eks\.?|fx|ifølge årsrapport|"
                       r"typisk|omegnen|omkring|cirka|ca\.|mellem|fra|op til|ligger på|"
                       r"årsrapport|regnskab|beregn\w*|andelskrone|pr\.?\s*m2|pr\.?\s*m²|x\s*\d+\s*kvm|maksimal\w*|max\.?)\W(?:[^.!?]|\.(?=\d)){0,90}$", re.I)
 PRIS = re.compile(r"(?:(?:pris|andelsværdi|købesum|salgspris|kr\.?)\D{0,25}?(\d{1,3}(?:\.\d{3}){1,2}))|"
@@ -159,7 +164,7 @@ def sale_links(soup, base):
     host = urlparse(base).netloc.lower().removeprefix("www.")
     out = []
     for a in soup.select("a[href]"):
-        href = urljoin(base, a["href"]).split("#")[0]
+        href = re.sub(r"(?<!:)//+", "/", urljoin(base, a["href"]).split("#")[0])
         u = urlparse(href)
         if u.scheme not in ("http", "https") or u.netloc.lower().removeprefix("www.") != host:
             continue
@@ -167,7 +172,36 @@ def sale_links(soup, base):
             continue
         if href.rstrip("/") not in [o.rstrip("/") for o in out]:
             out.append(href)
+    # egentlige salgssider først, vejledninger og ventelister sidst - ellers kan de fortrænge opslagene
+    out.sort(key=lambda h: 0 if TIL_SALG_LINK.search(unquote(h)) else 1 if not re.search(r"venteliste|procedure|vejledning", h, re.I) else 2)
     return out[:MAX_PAGES]
+
+
+MAANED = {m: i for i, m in enumerate("jan feb mar apr maj jun jul aug sep okt nov dec".split(), 1)}
+VEJLEDNING = re.compile(r"venteliste|procedure|vejledning|regler", re.I)
+
+
+def opslagsdato(url, soup, text):
+    """Hvornår er opslaget skrevet/rettet? Fra metadata, url'en (/2021/08/) eller datoen i toppen af et blogopslag."""
+    meta = [m.get("content", "")[:10] for m in soup.select('meta[property="article:modified_time"], meta[property="article:published_time"]')]
+    meta = [d for d in meta if re.fullmatch(r"\d{4}-\d\d-\d\d", d)]
+    if meta:
+        return date.fromisoformat(max(meta))
+    try:
+        m = re.search(r"/(20\d\d)/(\d\d)/", url)
+        if m:
+            return date(int(m.group(1)), int(m.group(2)), 28)
+        if EET_OPSLAG.search(unquote(url)):
+            m = re.search(r"\b(\d{1,2})\. (jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)\w* (20\d\d)\b", text, re.I)
+            if m:
+                return date(int(m.group(3)), MAANED[m.group(2).lower()], int(m.group(1)))
+    except ValueError:
+        pass
+    return None
+
+
+# et blogopslag om én bolig: '/lejlighed-til-salg-37/' (ikke den faste side '/lejligheder-til-salg/')
+EET_OPSLAG = re.compile(r"/(?:andel|bolig|lejlighed|andelsbolig|andelslejlighed)-til-salg[^/]*/?$", re.I)
 
 
 def num(s):
@@ -185,6 +219,8 @@ def analyse(text):
             continue  # interval: 'kr. 1.858.000 til kr. 2.052.750' 
         if re.search(r"\d\s*(?:,-|,00)?\s*(?:kr\.?|dkk)?\s*til\s+(?:kr\.?\s*)?$", before, re.I):
             continue  # slutningen af et interval
+        if re.search(r"niveau|\bca\.|\bfx\b|f\.\s?eks|cirka|omkring", m.group(0), re.I):
+            continue  # 'prisniveau: ca. 450.000 kr', 'prisen fx 610.500 kr.'
         if BETINGET.search(before) or re.search(r"\d\s*[–-]\s*$", before) or re.match(r"\s*[–-]\s*\d", after) \
                 or re.search(r"\d\s*[x×*+=]\s*[\d.]*\s*$|=\s*$", before[-40:]):
             continue  # regneeksempel, interval eller tal fra årsrapporten
@@ -201,7 +237,7 @@ def analyse(text):
     prisliste = len(typer) >= 2 and len(beloeb) >= 2 and len(skaeve) < 2
     konkret = pris is not None and not prisliste and (areal or vaer or re.search(r"\b\d\.\s*(sal|th|tv|mf)\b|stuen", text, re.I))
     pos = any(not BETINGET.search(text[max(0, m.start() - 80):m.start()])
-              and not re.search(r"\b(?:om|uanset|at|hvordan|man|du)\s+(?:\w+\s+)?$", text[max(0, m.start() - 25):m.start()], re.I)
+              and not re.search(r"\b(?:om|uanset|at|hvordan|man|du)\s+(?:\w+\s+){0,2}$", text[max(0, m.start() - 35):m.start()], re.I)
               for m in POS.finditer(text))
     if pris is None and FELT.search(text):  # salgstabel: 'Udbudspris' o.l. - tag første rimelige beløb efter feltet
         rest = text[FELT.search(text).start():]
@@ -251,7 +287,8 @@ def check_forening(f, cache, today):
         home = (base, soup)
     if not f.get("direkte") and site.rstrip("/") not in [x.rstrip("/") for x in pages]:
         pages = pages + [None]  # None = forsiden
-    for p in pages:
+    pages = list(pages)
+    for p in pages:  # listen kan vokse undervejs: opslag der linkes til fra en salgsside
         if p is None:
             if home is None:
                 if not fx.allowed(site):
@@ -270,13 +307,28 @@ def check_forening(f, cache, today):
             except requests.RequestException:
                 continue
         titel = (soup.title.get_text(" ", strip=True) if soup.title else "")[:120]
+        if p != site and TIL_SALG_LINK.search(unquote(p)):
+            kendt = {x.rstrip("/") for x in pages if x} | {url.rstrip("/")}
+            pages += [x for x in sale_links(soup, url) if TIL_SALG_LINK.search(unquote(x)) and x.rstrip("/") not in kendt][:max(0, MAX_PAGES + 1 - len(pages))]
+        salgsopslag = [x for x in sale_links(soup, url) if re.search(r"/20\d\d/\d\d/", x)] if p == site else []
+        helside = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
         text = main_text(soup)
+        dato = opslagsdato(url, soup, helside)
+        if dato is None and salgsopslag:  # forside, der viser de seneste blogopslag: brug det nyeste salgsopslags dato
+            dato = opslagsdato(max(salgsopslag), BeautifulSoup("", "html.parser"), "")
+        alder = (date.today() - dato).days if dato else None
         rec = analyse(text)
+        if rec["status"] == "uklar" and EET_OPSLAG.search(unquote(url)) and alder is not None and alder <= NYT_DAGE:
+            rec["status"] = "til salg"  # nyt opslag om én bolig, hvor detaljerne ligger i en vedhæftet pdf
+        if rec["status"] == "til salg" and not rec["opslag"] and VEJLEDNING.search(unquote(urlparse(url).path) + " " + titel):
+            rec["status"] = "uklar"
+        if rec["status"] == "til salg" and ((alder or 0) > GAMMEL_DAGE or re.search(r"\bSOLGT\b", text) or re.search(r"\bsolgt\b", titel, re.I) or re.search(r"\b(?:er|nu)\s+solgt\b", text[:600], re.I)):
+            rec["status"], rec["opslag"] = "uklar", False
         if p == site and not f.get("direkte") and p not in (cache.get(site) or {}).get("links", []) and not rec["opslag"]:
             continue
         rec.update({
             "id": p, "url": url, "titel": titel, "forening": f["navn"], "cvr": f.get("cvr"), "site": site,
-            "postnr": f.get("postnr", ""), "by": f.get("by", ""), "landsdel": landsdel(f.get("postnr")),
+            "postnr": f.get("postnr", ""), "by": f.get("by", ""), "landsdel": landsdel(f.get("postnr")) or f.get("landsdel"),
             "hash": hashlib.sha1(text.encode()).hexdigest(),
         })
         out[p] = rec
@@ -287,11 +339,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int)
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--sites", help="json-fil med en liste af hjemmesider: tjek kun dem")
     args = ap.parse_args()
     if not FORENINGER.exists():
         sys.exit("Kør først foreninger.py")
     foreninger = [f for f in json.loads(FORENINGER.read_text(encoding="utf-8")) if f.get("site") and f.get("i_cvr", True)]
-    foreninger = (EKSTRA + foreninger)[:args.limit]
+    ekstra = json.loads(EKSTRA_FIL.read_text(encoding="utf-8")) if EKSTRA_FIL.exists() else []
+    har = {f["site"] for f in foreninger}
+    foreninger = (EKSTRA + [e for e in ekstra if e["site"] not in har] + foreninger)[:args.limit]
+    if args.sites:
+        kun = set(json.loads(Path(args.sites).read_text(encoding="utf-8")))
+        foreninger = [f for f in foreninger if f["site"] in kun]
     old = {a["id"]: a for a in json.loads(OUT.read_text(encoding="utf-8"))} if OUT.exists() else {}
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     today = date.today().isoformat()
@@ -336,7 +394,7 @@ def main():
     # sider vi ikke fandt igen: kun 'væk', hvis foreningens hjemmeside faktisk kunne nås
     aktive = {f["site"] for f in foreninger}
     for k, a in old.items():
-        if k not in found and (a.get("site") in reached or (args.limit is None and a.get("site") not in aktive)):
+        if k not in found and (a.get("site") in reached or (args.limit is None and not args.sites and a.get("site") not in aktive)):
             a["paa_sitet"] = False  # siden er væk, eller hjemmesiden er ikke længere koblet til en forening
 
     result = sorted(old.values(), key=lambda a: (a.get("forening", ""), a["url"]))

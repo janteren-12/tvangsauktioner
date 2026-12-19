@@ -1,0 +1,406 @@
+[
+{
+"cvr": null,
+"navn": "AB Amagerbro",
+"postnr": "2300",
+"by": "København S",
+"site": "https://ab-amagerbro.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Bytorvet",
+"postnr": "4340",
+"by": "Tølløse",
+"site": "https://ab-bytorvet.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen Fasanen",
+"postnr": "2000",
+"by": "Frederiksberg",
+"site": "https://www.ab-fasanen.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen Hegnet",
+"postnr": "4600",
+"by": "Køge",
+"site": "https://ab-hegnet-lellinge.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Hesteskoen",
+"postnr": "1264",
+"by": "København K",
+"site": "https://ab-hesteskoen.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforening Lindegården, Vanløse",
+"postnr": "2720",
+"by": "Vanløse",
+"site": "https://ab-lindegaarden.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Rungstedlund",
+"postnr": "1264",
+"by": "København K",
+"site": "http://ab-rungstedlund.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen Rynkebakken af 1993",
+"postnr": "4320",
+"by": "Lejre",
+"site": "https://ab-rynkebakken.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Solholm",
+"postnr": "2000",
+"by": "Frederiksberg",
+"site": "https://ab-solholm.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Vesterparken",
+"postnr": "2000",
+"by": "Frederiksberg",
+"site": "https://ab-vesterparken.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Dommervænget",
+"postnr": "4000",
+"by": "Roskilde",
+"site": "https://www.abdommervaenget.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Holbækgården",
+"postnr": "2100",
+"by": "København Ø",
+"site": "https://www.abholbaekgaarden.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen Abildgården",
+"postnr": "2620",
+"by": "Albertslund",
+"site": "https://abildgaarden.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Lejren",
+"postnr": "2500",
+"by": "Valby",
+"site": "https://ablejren.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Maltagade",
+"postnr": "1264",
+"by": "København K",
+"site": "https://abmaltagade.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Nansensgade",
+"postnr": "1366",
+"by": "København K",
+"site": "https://www.abnansensgade.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Njal",
+"postnr": "2300",
+"by": "København S",
+"site": "https://www.abnjal.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B På Bjerget",
+"postnr": "1316",
+"by": "København K",
+"site": "https://abpaabjerget.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Åsen",
+"postnr": "4700",
+"by": "Næstved",
+"site": "https://abprathor.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Rosenhaven Taastrup",
+"postnr": "2630",
+"by": "Taastrup",
+"site": "https://abrosenhaven.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Sankt Kjelds",
+"postnr": "2100",
+"by": "København Ø",
+"site": "https://www.absanktkjelds.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Stenlandsparken",
+"postnr": "3200",
+"by": "Helsinge",
+"site": "https://abstenlandsparken.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Trekanten",
+"postnr": "1264",
+"by": "København K",
+"site": "https://abtrekanten.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen Williv",
+"postnr": "1561",
+"by": "København V",
+"site": "https://www.abwilliv.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligmariehoej",
+"postnr": "2970",
+"by": "Hørsholm",
+"site": "https://andelsboligmh.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Damgården",
+"postnr": "2500",
+"by": "Valby",
+"site": "https://m.damgaardenab.dk"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforening Frederikssundsvej 180 A-D",
+"postnr": "2700",
+"by": "Brønshøj",
+"site": "https://www.frederikssundsvej180.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen Sundborg",
+"postnr": "4000",
+"by": "Roskilde",
+"site": "https://www.sundborg.dk/"
+},
+{
+"cvr": null,
+"navn": "AB TJØRNEN",
+"postnr": "1264",
+"by": "København K",
+"site": "https://www.tjoernen.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Carl Nielsens Plads",
+"postnr": "2730",
+"by": "Herlev",
+"site": "https://abcnp.dk/"
+},
+{
+"cvr": null,
+"navn": "Andelsboligforeningen af 1941",
+"postnr": "4100",
+"by": "Ringsted",
+"site": "https://abf1941.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Kb",
+"postnr": "1749",
+"by": "",
+"site": "https://www.abkb.dk/DK.aspx"
+},
+{
+"cvr": null,
+"navn": "A/B Højen I",
+"postnr": "4200",
+"by": "Slagelse",
+"site": "https://xn--abhjen1-s1a.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Åbakken",
+"postnr": "4671",
+"by": "Strøby",
+"site": "https://aabakken.andelsboligweb.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Nivådal I",
+"postnr": "2990",
+"by": "Nivå",
+"site": "https://nivaadal1.andelsboligweb.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Bakkegårds Allé 1-3 m.fl.",
+"postnr": "1804",
+"by": "Frederiksberg C",
+"site": "https://ab-bakkegaard.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Damparken",
+"postnr": "2610",
+"by": "Rødovre",
+"site": "https://ab-damparken.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Linnésgade",
+"postnr": "1361",
+"by": "København K",
+"site": "https://abflinnesgade.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Højen II",
+"postnr": "4200",
+"by": "Slagelse",
+"site": "https://abhojen2.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Hyldebo",
+"postnr": "",
+"by": "",
+"site": "https://abhyldebo.dk/",
+"landsdel": "København og omegn"
+},
+{
+"cvr": null,
+"navn": "AB Isted",
+"postnr": "",
+"by": "København V",
+"site": "https://www.abisted.dk/",
+"landsdel": "København og omegn"
+},
+{
+"cvr": null,
+"navn": "A/B Merkur",
+"postnr": "2200",
+"by": "København N",
+"site": "https://www.abmerkur.dk/DK.aspx"
+},
+{
+"cvr": null,
+"navn": "A/B Prinsesse Charlottes Gade 23-29",
+"postnr": "2200",
+"by": "København N",
+"site": "https://abprinsesse.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Absalonsgade 28",
+"postnr": "1658",
+"by": "København V",
+"site": "https://absalonsgade28.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Tietgensgade",
+"postnr": "",
+"by": "København V",
+"site": "http://abtietgensgade.dk/",
+"landsdel": "København og omegn"
+},
+{
+"cvr": null,
+"navn": "A/B Mariendalsvej 58-60",
+"postnr": "2000",
+"by": "Frederiksberg",
+"site": "https://mariendalsvej5860.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Østerbrogade/Willemoesgade",
+"postnr": "2100",
+"by": "København Ø",
+"site": "https://2100kbh.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Frederiksberg Arbejderhjem",
+"postnr": "2000",
+"by": "Frederiksberg",
+"site": "https://ab-fa.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Nørrebrogade 158 og Thorsgade 2-4",
+"postnr": "2200",
+"by": "København N",
+"site": "https://ab-nt.dk/"
+},
+{
+"cvr": null,
+"navn": "AB KEH",
+"postnr": "2750",
+"by": "Ballerup",
+"site": "https://m.abkeh.dk"
+},
+{
+"cvr": null,
+"navn": "A/B Lersøgaard",
+"postnr": "2200",
+"by": "København N",
+"site": "https://www.abl1926.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Alléparken",
+"postnr": "",
+"by": "Frederiksberg",
+"site": "https://alleparken.dk/",
+"landsdel": "København og omegn"
+},
+{
+"cvr": null,
+"navn": "Andelsforeningen anno 1986",
+"postnr": "3520",
+"by": "Farum",
+"site": "https://andel86.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Emdrup Søpark",
+"postnr": "2400",
+"by": "København NV",
+"site": "https://emdrupsoepark.andelsboligweb.dk/"
+},
+{
+"cvr": null,
+"navn": "A/B Tømrerbo",
+"postnr": "2200",
+"by": "København N",
+"site": "https://xn--tmrerbo-q1a.andelsboligweb.dk/"
+},
+{
+"cvr": null,
+"navn": "AB Enghaven",
+"postnr": "",
+"by": "København V",
+"site": "https://www.abenghaven.dk/",
+"landsdel": "København og omegn"
+},
+{
+"cvr": null,
+"navn": "A/B Blæsenborg",
+"postnr": "2000",
+"by": "Frederiksberg",
+"site": "http://blaesenborg.dk/"
+}
+]

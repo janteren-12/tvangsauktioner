@@ -1,0 +1,4069 @@
+{
+"https://ab-asgaard.dk/": {
+"status": "uklar",
+"side": "https://ab-asgaard.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abbymidte.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbangsbohus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ahornsgade6.dk/": {
+"status": "uklar",
+"side": "https://www.ahornsgade6.dk/",
+"tjekket": "2026-12-17"
+},
+"https://ab-hessensgadepolensgade.boligforeningsweb.dk/": {
+"status": "uklar",
+"side": "https://ab-hessensgadepolensgade.boligforeningsweb.dk/",
+"tjekket": "2026-12-17"
+},
+"https://ab-soeparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abahlefeldt.dk/": {
+"status": "ingen",
+"side": "https://abahlefeldt.dk/",
+"enheder": 20,
+"tjekket": "2026-12-17"
+},
+"https://ababsalonsgade15.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abrikoshaven.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.annebergparkenab.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bentzonsvej17-19.dk/": {
+"status": "aaben",
+"side": "https://bentzonsvej17-19.dk/contact",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/0735100e-6d73-487d-975c-5c079f3bb3c7",
+"gebyr": 200,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://beyersbakke.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-arresoeparken.dk/": {
+"status": "aaben",
+"side": "https://ab-arresoeparken.dk/venteliste",
+"enheder": 28,
+"salg_aar": 1.5,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/6cf50b42-1f94-4b86-8bc4-1cd611f332f6",
+"gebyr": 200,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://ab-blikfanget.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-frugthaven.boligforeningsweb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abbisp.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.bramsgaarden.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://amagervold.dk/": {
+"status": "aaben",
+"side": "https://amagervold.dk/om-amagervold-andelsforening/venteliste/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/14317091-2024-4a1a-9f52-ae376eb8569c",
+"gebyr": 350,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://abbrorson.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abkongshoej.dk/": {
+"status": "aaben",
+"side": "https://www.abkongshoej.dk/opskrivning/",
+"enheder": 19,
+"metode": "side",
+"link": "https://www.abkongshoej.dk/opskrivning/",
+"gebyr": 200,
+"aarlig": true,
+"bevis": "Er du interesseret i en af vores lejligheder, kan du skrive dig op på vores venteliste mod et årligt gebyr.",
+"tjekket": "2026-12-17"
+},
+"https://absalonsgade19.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.buddingepark.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bergthora.dk/": {
+"status": "lukket",
+"side": "https://bergthora.dk/pages/ventelister.html",
+"enheder": 229,
+"tjekket": "2026-12-17"
+},
+"https://www.annagaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.andelsboligforeningen-baekkelund.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://classensgade38.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-faellesvirke.boligforeningsweb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abcenterparken.dk/": {
+"status": "uklar",
+"side": "https://abcenterparken.dk/",
+"tjekket": "2026-12-17"
+},
+"http://ab-constantia.dk/DK.aspx": {
+"status": "anbefaling",
+"side": "http://ab-constantia.dk/DK.aspx",
+"enheder": 70,
+"tjekket": "2026-12-17"
+},
+"https://groenttorvet.dk/dahliahus/": {
+"status": "aaben",
+"side": "https://groenttorvet.dk/dahliahus/",
+"m2_min": 70,
+"m2_max": 131,
+"metode": "side",
+"link": "https://groenttorvet.dk/dahliahus/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "t Kontakt Foreningens hjemmeside er: dahliahus.probo.dk Her kan man læse mere om foreningen, samt information om opskrivning til foreningens eksterne venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://absalonsgade26.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bosaetterne.dk/": {
+"status": "aaben",
+"side": "https://bosaetterne.dk/interesseliste/",
+"enheder": 20,
+"metode": "side",
+"link": "https://bosaetterne.dk/interesseliste/",
+"gebyr": 100,
+"aarlig": true,
+"bevis": "Personer, som ønsker at komme i betragtning til en bolig i A/B Bosætterne, kan optages på en interesseliste.",
+"tjekket": "2026-12-17"
+},
+"https://abdana.dk/": {
+"status": "ingen",
+"side": "https://abdana.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abdokhuset.dk/": {
+"status": "lukket",
+"side": "https://abdokhuset.dk/",
+"tjekket": "2026-12-17"
+},
+"https://www.abdyssegaarden.dk/": {
+"status": "ingen",
+"side": "https://www.abdyssegaarden.dk/",
+"tjekket": "2026-12-17"
+},
+"https://ab-hyldevaenget.boligforeningsweb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abegholm.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://www.abegholm.dk/DK.aspx",
+"metode": "side",
+"link": "https://www.abegholm.dk/DK.aspx",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Ønsker du at skrive dig op på vores venteliste, kan dette gøres under fanen \"boligerne\".",
+"tjekket": "2026-12-17"
+},
+"http://ab-dyssen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-cumberland915.dk/": {
+"status": "aaben",
+"side": "https://www.ab-cumberland915.dk/diverse/venteliste-ekstern",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-cumberland",
+"gebyr": 0,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.damhjoernet.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://eddagaarden.dk/": {
+"status": "ingen",
+"side": "https://eddagaarden.dk/",
+"enheder": 65,
+"tjekket": "2026-12-17"
+},
+"https://aggersoe.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-eskildsgade52.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://eskildsgade60.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abeltham.dk/": {
+"status": "uklar",
+"side": "https://abeltham.dk/",
+"enheder": 108,
+"tjekket": "2026-12-17"
+},
+"https://www.abelsabo.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://www.abelsabo.dk/DK/Venteliste.aspx",
+"metode": "online",
+"link": "https://dabea.dk/venteliste/elsabo",
+"gebyr": 400,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://estlandsgadekarreen.dk/": {
+"tjekket": "2026-12-17"
+},
+"http://www.abfirkanten.dk/": {
+"status": "lukket",
+"side": "http://www.abfirkanten.dk/",
+"m2_min": 40,
+"m2_max": 40,
+"enheder": 111,
+"tjekket": "2026-12-17"
+},
+"https://ep5.dk/": {
+"status": "aaben",
+"side": "https://ep5.dk/index.php/venteliste/",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-enighedens-park-5",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://ewaldsgade12.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.carlmollersalle2-4.dk/": {
+"status": "aaben",
+"side": "https://www.carlmollersalle2-4.dk/andelsboliger/",
+"m2_min": 116,
+"m2_max": 116,
+"enheder": 25,
+"metode": "formular",
+"link": "https://www.carlmollersalle2-4.dk/andelsboliger/",
+"gebyr": 200,
+"aarlig": false,
+"bevis": "Hvis du ønsker at være opskrevet på vores venteliste, skal du udfylde tilmeldings formularen her under.",
+"tjekket": "2026-12-17"
+},
+"https://www.abcarla.dk/": {
+"status": "aaben",
+"side": "https://www.abcarla.dk/venteliste/",
+"metode": "online",
+"link": "https://flatr.dk/ventelister/ab-carla",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abahornbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abfrederik.dk/": {
+"status": "ingen",
+"side": "https://www.abfrederik.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abgarnisonenv.dk/": {
+"status": "aaben",
+"side": "https://abgarnisonenv.dk/",
+"m2_min": 62,
+"m2_max": 93,
+"enheder": 34,
+"metode": "side",
+"link": "https://abgarnisonenv.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Det er muligt at blive optaget på interesselisten mod et gebyr.",
+"tjekket": "2026-12-17"
+},
+"https://abgartnerparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://fanogade34-36.dk/": {
+"status": "lukket",
+"side": "https://fanogade34-36.dk/",
+"tjekket": "2026-12-17"
+},
+"https://www.ab-valkyrien.dk/": {
+"status": "lukket",
+"side": "https://www.ab-valkyrien.dk/venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://abakselsind.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abgustavjakob.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfgartnerhaven.dk/": {
+"status": "aaben",
+"side": "https://abfgartnerhaven.dk/w/7a9qZ8dVLF2a5qREcOrcZkJuBk8F5dau",
+"enheder": 27,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/0f8e1597-5672-4e80-8983-8ab1913d7604",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abgulbjergvej.dk/": {
+"status": "aaben",
+"side": "https://abgulbjergvej.dk/kontakt.html",
+"m2_min": 107,
+"m2_max": 107,
+"metode": "formular",
+"link": "https://abgulbjergvej.dk/kontakt.html",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Du er velkommen til at kontakte os, hvis du vil skrives på interesselisten.",
+"tjekket": "2026-12-17"
+},
+"https://geelsskovbryn.dk/": {
+"status": "aaben",
+"side": "https://geelsskovbryn.dk/ventelister/",
+"m2_min": 74,
+"m2_max": 89,
+"enheder": 12,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/bc0efd00-b083-4469-b593-4ea91b3542f4",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.gas-erik.dk/": {
+"status": "anbefaling",
+"side": "https://www.gas-erik.dk/venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://halvtolv.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhaabet.dk/": {
+"status": "anbefaling",
+"side": "https://abhaabet.dk/?Salg%2C_ventelister%2C_fremleje",
+"tjekket": "2026-12-17"
+},
+"https://abhannover.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhalgreen.dk/": {
+"status": "aaben",
+"side": "https://abhalgreen.dk/ventelister.html",
+"metode": "side",
+"link": "https://abhalgreen.dk/ventelister.html",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hvis man ønsker at blive skrevet på den interne venteliste, kan man kontakte Maria Schmidt Klem hos foreningens administrator, Skovgaard Alsig på E-mail: msk@skovgaardalsig.dk ",
+"tjekket": "2026-12-17"
+},
+"https://henriettegaarden.dk/": {
+"status": "lukket",
+"side": "https://henriettegaarden.dk/",
+"m2_min": 98,
+"m2_max": 98,
+"enheder": 26,
+"tjekket": "2026-12-17"
+},
+"https://amagerparkgaard.probo.dk/": {
+"status": "ingen",
+"side": "https://amagerparkgaard.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://www.gildhojparken.dk/": {
+"status": "aaben",
+"side": "https://www.gildhojparken.dk/venteliste",
+"m2_min": 110,
+"m2_max": 110,
+"metode": "formular",
+"link": "https://www.gildhojparken.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "H ORDNEDE FORHOLD SKRIV DIG PÅ VENTELISTEN Udfyld en formular og skriv dig op til en andelsbolig.",
+"tjekket": "2026-12-17"
+},
+"https://www.abingerslev.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-eigi.dk/": {
+"status": "anbefaling",
+"side": "https://ab-eigi.dk/ventelister/",
+"tjekket": "2026-12-17"
+},
+"https://abhvedemarken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abhusumgaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-hyltevang.dk/": {
+"status": "aaben",
+"side": "https://www.ab-hyltevang.dk/",
+"metode": "side",
+"link": "https://www.ab-hyltevang.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "VENTELISTE - Foreningen venteliste håndteres via Waitly.dk fra sommeren 2026.",
+"tjekket": "2026-12-17"
+},
+"https://www.abhammerhus.dk": {
+"status": "lukket",
+"side": "https://www.abhammerhus.dk/contact-us",
+"m2_min": 48,
+"m2_max": 137,
+"enheder": 56,
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-billeshus.boligforeningsweb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abapotekergaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kirkevangen1.dk/": {
+"status": "lukket",
+"side": "https://kirkevangen1.dk/",
+"enheder": 57,
+"tjekket": "2026-12-17"
+},
+"https://holmstruppark.dk/": {
+"status": "uklar",
+"side": "https://holmstruppark.dk/",
+"m2_min": 60,
+"m2_max": 90,
+"enheder": 78,
+"tjekket": "2026-12-17"
+},
+"https://kilholm.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kap-arkona.dk/": {
+"status": "uklar",
+"side": "https://kap-arkona.dk/ventelister.html",
+"enheder": 34,
+"tjekket": "2026-12-17"
+},
+"https://abklinken1.dk/": {
+"status": "uklar",
+"side": "https://abklinken1.dk/",
+"tjekket": "2026-12-17"
+},
+"https://kirsebaerhaven-mogenstrup.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-elmeparken.boligforeningsweb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhumlegaarden.dk/": {
+"status": "lukket",
+"side": "https://abhumlegaarden.dk/venteliste/",
+"enheder": 81,
+"tjekket": "2026-12-17"
+},
+"https://abbaeshoejgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lacorniche.dk/": {
+"status": "uklar",
+"side": "https://lacorniche.dk/",
+"tjekket": "2026-12-17"
+},
+"https://ab-livaweel.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lykkebaekparken1.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://m.hvissingehaven.dk": {
+"tjekket": "2026-12-17"
+},
+"https://ab-jaeger.dk/": {
+"status": "lukket",
+"side": "https://ab-jaeger.dk/salg-og-leje/ventelisten/",
+"enheder": 450,
+"tjekket": "2026-12-17"
+},
+"https://ablangebro.dk/": {
+"status": "ingen",
+"side": "https://ablangebro.dk/",
+"enheder": 38,
+"tjekket": "2026-12-17"
+},
+"https://morsoeplace.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-fuglebakkegaard.boligforeningsweb.dk/": {
+"status": "ingen",
+"side": "https://ab-fuglebakkegaard.boligforeningsweb.dk/",
+"tjekket": "2026-12-17"
+},
+"http://www.abnyelandsvej22-24.dk": {
+"tjekket": "2026-12-17"
+},
+"https://mariebakken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.xn--ab-nyrnberggrden-oob.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://baggershus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://petersborgvej3.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://laerkehegnet.dk/": {
+"status": "aaben",
+"side": "https://laerkehegnet.dk/koeb-salg/til-salg-lige-nu/",
+"metode": "side",
+"link": "https://laerkehegnet.dk/koeb-salg/til-salg-lige-nu/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "43 90 80 17 , og bliv skrevet på vores eksterne venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://ab-orionpark.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-fyrrevaenget.boligforeningsweb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abloevenborg.dk/": {
+"status": "ingen",
+"side": "https://abloevenborg.dk/venteliste/",
+"m2_min": 126,
+"m2_max": 126,
+"enheder": 23,
+"tjekket": "2026-12-17"
+},
+"https://www.abpostgaarden-dragoer.dk/": {
+"tjekket": "2026-12-17"
+},
+"http://prag-nord.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-nyvej.dk/": {
+"status": "aaben",
+"side": "https://ab-nyvej.dk/Venteliste.htm",
+"metode": "side",
+"link": "https://ab-nyvej.dk/Venteliste.htm",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hvis du er interesseret i at komme på vores venteliste, skal du sende en e-mail (Klik på A/B Nyvej - Kurt Andersen for at åbne e-mail) med navn og adresse, eller sende navn og adresse til postadressen :",
+"tjekket": "2026-12-17"
+},
+"https://ab-kurland.dk/": {
+"status": "aaben",
+"side": "https://ab-kurland.dk/?page_id=640",
+"enheder": 145,
+"metode": "online",
+"link": "https://waitly.dk/foreninger/2300-koebenhavn-s/a-b-kurland",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://baggesenshave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://xn--abringkbinggrden-oob05a.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.oxelberg.dk/": {
+"status": "ingen",
+"side": "https://www.oxelberg.dk/",
+"tjekket": "2026-12-17"
+},
+"http://rebslaaeriet1.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://abroligbo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-lindeparken.dk/": {
+"status": "aaben",
+"side": "https://ab-lindeparken.dk/kontakt/opskrivning-til-kaelderrum",
+"m2_min": 41,
+"m2_max": 111,
+"enheder": 63,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2750-ballerup/ab-lindeparken#location",
+"gebyr": 250,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://bagsvaerdtorv.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://rolighedsvej22.dk/": {
+"status": "ingen",
+"side": "https://rolighedsvej22.dk/",
+"tjekket": "2026-12-17"
+},
+"https://www.abpostgaarden.dk/": {
+"status": "ingen",
+"side": "https://www.abpostgaarden.dk/",
+"enheder": 96,
+"tjekket": "2026-12-17"
+},
+"http://abpegasus.dk/": {
+"status": "lukket",
+"side": "http://abpegasus.dk//venteliste/",
+"enheder": 185,
+"tjekket": "2026-12-17"
+},
+"https://abrappendam.dk/": {
+"status": "aaben",
+"side": "https://abrappendam.dk/interesseliste",
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/zddrEgXzC49vbPUmmomsQRhOJNxgxcLG",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-hegnet.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://andelsboligforeningen-hegnet.boligforeningsweb.dk/interesseliste",
+"m2_min": 60,
+"m2_max": 60,
+"enheder": 14,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/ab94b640-7c4f-44d2-829a-38760f668d6f",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"http://sdronsgaard.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://sadolinparken2.dk/": {
+"status": "ingen",
+"side": "https://sadolinparken2.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abopnaesgaard.dk/": {
+"status": "lukket",
+"side": "https://abopnaesgaard.dk/ansoegninger/optagelse-paa-ekstern-venteliste",
+"enheder": 574,
+"tjekket": "2026-12-17"
+},
+"http://saxohus.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://www.roennebaergaarden.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://www.roennebaergaarden.dk/DK/Venteliste.aspx",
+"metode": "formular",
+"link": "https://www.roennebaergaarden.dk/DK/Venteliste.aspx",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Ventelister Nedenfor kan du tilmelde dig diverse ventelister.",
+"tjekket": "2026-12-17"
+},
+"https://skovbogade6.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://baunegaardsvej30.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sandkagen.dk/": {
+"status": "uklar",
+"side": "https://sandkagen.dk/",
+"tjekket": "2026-12-17"
+},
+"http://www.xn--sanktjrgensgaard-qxb.dk/": {
+"status": "anbefaling",
+"side": "http://www.xn--sanktjrgensgaard-qxb.dk/?page_id=102",
+"tjekket": "2026-12-17"
+},
+"https://ab-strandvejskarreen.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://sommerdyb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-skovlundegaard.dk/": {
+"status": "lukket",
+"side": "https://ab-skovlundegaard.dk/ekstern_venteliste",
+"tjekket": "2026-12-17"
+},
+"https://abbaunehus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absonderborghus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abskb.dk/": {
+"status": "ingen",
+"side": "https://abskb.dk/koeb-salg-fremleje/venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://skydebanehus.dk/": {
+"status": "ingen",
+"side": "https://skydebanehus.dk/venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://soebrinken.dk/": {
+"status": "aaben",
+"side": "https://soebrinken.dk/venteliste",
+"enheder": 20,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/qamYGRLNQUCL3M4swXspq2cZwjll9gwo",
+"gebyr": 120,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://www.soelvgade98.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://skoleholdergaarden.dk/": {
+"status": "aaben",
+"side": "https://skoleholdergaarden.dk/ventelister/",
+"m2_min": 54,
+"m2_max": 54,
+"ventetid_aar": 5.0,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/3dc7c3ee-d11f-4b71-a498-6b5e3ead653b",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://ab-thuroehus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-sonderhus.dk/": {
+"status": "anbefaling",
+"side": "https://www.ab-sonderhus.dk/praktik-information/venteliste-og-andele-til-salg/",
+"m2_min": 59,
+"m2_max": 118,
+"enheder": 46,
+"tjekket": "2026-12-17"
+},
+"http://abskovbaeltet.dk/DK.aspx": {
+"status": "aaben",
+"side": "http://abskovbaeltet.dk/DK.aspx",
+"metode": "side",
+"link": "http://abskovbaeltet.dk/DK.aspx",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Tilmeld dig vores interesseliste under punktet andelsforeningen, hvis du er interesseret i at høre mere når vi har boliger til salg.",
+"tjekket": "2026-12-17"
+},
+"https://abtrefalke.dk/": {
+"status": "ingen",
+"side": "https://abtrefalke.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abtroejborggade6.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://troenen.dk/": {
+"status": "ingen",
+"side": "https://troenen.dk/",
+"enheder": 20,
+"tjekket": "2026-12-17"
+},
+"https://www.abtvejegaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-telemarken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abtove.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.tunnelvej.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://solvgadehus.dk/": {
+"status": "aaben",
+"side": "https://solvgadehus.dk/regler-for-ventelister/",
+"metode": "formular",
+"link": "https://solvgadehus.dk/regler-for-ventelister/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Gælder ekstern venteliste og intern bytteliste Du kan downloade både ekstern og intern venteliste her Blanketterne bedes udskrevet og udfyldt Dette indhold er begrænset til vores andelshavere.",
+"tjekket": "2026-12-17"
+},
+"https://abvedengen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bellevue.probo.dk/": {
+"status": "ingen",
+"side": "https://bellevue.probo.dk/Venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-mosegarden.boligforeningsweb.dk/": {
+"status": "lukket",
+"side": "https://andelsboligforeningen-mosegarden.boligforeningsweb.dk/ventelister",
+"tjekket": "2026-12-17"
+},
+"https://sonderport.dk/": {
+"status": "anbefaling",
+"side": "https://sonderport.dk/index.php/Ventelister",
+"tjekket": "2026-12-17"
+},
+"https://ab-valbyhus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvesthavn.dk/": {
+"status": "ingen",
+"side": "https://abvesthavn.dk/",
+"tjekket": "2026-12-17"
+},
+"https://udbygaard.dk/": {
+"status": "lukket",
+"side": "https://udbygaard.dk/?page_id=446",
+"m2_min": 58,
+"m2_max": 59,
+"tjekket": "2026-12-17"
+},
+"https://www.ab-thor.dk/": {
+"status": "aaben",
+"side": "https://www.ab-thor.dk/koeb-og-salg/venteliste/",
+"enheder": 150,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/bbcd8616-c4f3-46d5-bb7d-8b61bf7daeae",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abviktoria28-30.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bentzonshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.vennehoj.dk/": {
+"status": "anbefaling",
+"side": "https://www.vennehoj.dk/?page_id=22",
+"tjekket": "2026-12-17"
+},
+"https://www.abaaland.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abaavaenget.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.virumvang.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-valbyparken.dk/": {
+"status": "aaben",
+"side": "https://ab-valbyparken.dk/ventelister",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/ca11adeb-2ae0-424b-9e8a-b6a01499603f",
+"gebyr": 120,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://aabakkenv.dk/": {
+"status": "lukket",
+"side": "https://aabakkenv.dk/venteliste",
+"m2_min": 77,
+"m2_max": 102,
+"enheder": 20,
+"tjekket": "2026-12-17"
+},
+"https://aertevej8-16.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://www.abviktoria.dk/": {
+"status": "ingen",
+"side": "https://www.abviktoria.dk/",
+"m2_min": 123,
+"m2_max": 123,
+"enheder": 40,
+"tjekket": "2026-12-17"
+},
+"https://abaarhusgade23mfl.dk/": {
+"status": "lukket",
+"side": "https://abaarhusgade23mfl.dk/ventelister",
+"m2_min": 58,
+"m2_max": 58,
+"tjekket": "2026-12-17"
+},
+"https://xn--brocentret-zcb.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-vibekevang.dk/": {
+"status": "anbefaling",
+"side": "https://www.ab-vibekevang.dk/foreningen/ventelister/",
+"afgift_min": 2025,
+"afgift_max": 2025,
+"tjekket": "2026-12-17"
+},
+"https://beringparkeniv.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aboestervang.dk/": {
+"status": "aaben",
+"side": "https://aboestervang.dk/",
+"m2_min": 90,
+"m2_max": 95,
+"enheder": 24,
+"metode": "side",
+"link": "https://aboestervang.dk/",
+"gebyr": 0,
+"aarlig": false,
+"bevis": "Det er gratis at stå på interesselisten.",
+"tjekket": "2026-12-17"
+},
+"https://www.abvennelyst.dk/": {
+"status": "aaben",
+"side": "https://www.abvennelyst.dk/opskrivning-paa-den-eksterne-venteliste/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/eb5056fc-17c8-4843-aa7c-405dfd6d3454",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"http://valdemarsgade41-43.dk/": {
+"status": "anbefaling",
+"side": "http://valdemarsgade41-43.dk/venteliste/",
+"enheder": 17,
+"tjekket": "2026-12-17"
+},
+"https://aborholm.dk/": {
+"status": "ingen",
+"side": "https://aborholm.dk/",
+"tjekket": "2026-12-17"
+},
+"https://xn--hillerdgrd-85a9t.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ostbanehus.dk/": {
+"status": "uklar",
+"side": "https://ostbanehus.dk/",
+"enheder": 180,
+"tjekket": "2026-12-17"
+},
+"https://ab-soendertoften.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.aboeresund.dk/": {
+"status": "ingen",
+"side": "https://www.aboeresund.dk/faq-ny-i-foreningen/ventelise/",
+"enheder": 210,
+"tjekket": "2026-12-17"
+},
+"https://gentofteboligforening.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-solbaervaenget.dk/": {
+"status": "aaben",
+"side": "https://ab-solbaervaenget.dk/",
+"m2_min": 110,
+"m2_max": 110,
+"enheder": 16,
+"metode": "side",
+"link": "https://ab-solbaervaenget.dk/",
+"gebyr": 100,
+"aarlig": true,
+"bevis": "Ønsker du at få mulighed for at bo her, kan du lade dig opskrive på foreningens venteliste ved henvendelse til formanden.",
+"tjekket": "2026-12-17"
+},
+"https://abbirkeparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://noeddebohave2.dk/": {
+"status": "aaben",
+"side": "https://noeddebohave2.dk/420489715/431258366",
+"m2_min": 86,
+"m2_max": 99,
+"metode": "side",
+"link": "https://noeddebohave2.dk/420489715/431258366",
+"gebyr": null,
+"aarlig": false,
+"bevis": "der interesse for Andelsboligforeningen Nøddebohave2 har du mulighed for at komme på vores venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://abf-engdalsvej-65-65a-65b.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-aaparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://nycarlsbergvej8.dk/": {
+"tjekket": "2026-12-17"
+},
+"http://taarnparken.dk/": {
+"status": "aaben",
+"side": "http://taarnparken.dk/?page_id=57",
+"m2_min": 126,
+"m2_max": 126,
+"metode": "side",
+"link": "http://taarnparken.dk/?page_id=57",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Opskrivning til ventelisterne Opskrivning på den interne og eksterne venteliste kan ske ved henvendelse til Administrator",
+"tjekket": "2026-12-17"
+},
+"https://abbispehojen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://akaciepark.dk/": {
+"status": "aaben",
+"side": "https://akaciepark.dk/interesseliste",
+"enheder": 32,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/HxqZb0mMaIYjZuymVmdFOOlagvoZXQyi",
+"gebyr": 0,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://assurandorernesgaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbangsbo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.bille-brahe.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmoellen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://oesterhoej.dk/": {
+"status": "aaben",
+"side": "https://oesterhoej.dk/interesseliste-opskrivning/",
+"pris_min": 1852000,
+"pris_max": 1852000,
+"afgift_min": 6500,
+"afgift_max": 6500,
+"m2_min": 103,
+"m2_max": 105,
+"enheder": 5,
+"metode": "formular",
+"link": "https://oesterhoej.dk/interesseliste-opskrivning/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Er du interesseret i at købe en andel, kan du skrive dig op på vores interesseliste .",
+"tjekket": "2026-12-17"
+},
+"https://www.abkildebakken1.dk/": {
+"status": "aaben",
+"side": "https://www.abkildebakken1.dk/om-os/",
+"enheder": 15,
+"metode": "formular",
+"link": "https://www.abkildebakken1.dk/om-os/",
+"gebyr": 100,
+"aarlig": true,
+"bevis": "Når en bolig bliver ledig, skriver vi ud til alle i foreningen og på ventelisten.",
+"tjekket": "2026-12-17"
+},
+"https://abbolandsvang.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkongehojen.andelsboligweb.dk/": {
+"status": "ingen",
+"side": "https://abkongehojen.andelsboligweb.dk/",
+"enheder": 34,
+"tjekket": "2026-12-17"
+},
+"https://bendzogskelgaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-antares.dk/": {
+"status": "aaben",
+"side": "https://ab-antares.dk/venteliste/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/e1b8dcaa-459a-4df2-88a4-a9daa3047e02",
+"gebyr": 200,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://bispehojensydvest.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abborup.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-bovieranfrederikssund.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://ab-allehusene-gentofte.dk/": {
+"status": "aaben",
+"side": "https://ab-allehusene-gentofte.dk/ejendommen/interesseliste/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/9ed18c3c-ff07-42ee-bc58-286254ddd85d",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://ab-bovieranishoej.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://www.abbirkehave.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-bolvaerket.dk/": {
+"status": "uklar",
+"side": "https://ab-bolvaerket.dk/venteliste-andelsbolig-hillerod/",
+"tjekket": "2026-12-17"
+},
+"https://ab-bovieransolroed.dk/DK.aspx": {
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-vestermoseparken.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://andelsboligforeningen-vestermoseparken.boligforeningsweb.dk/interesselisten",
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/v3deqhXJ0O3jmYG3bdXkKZ5MCKh6d6rN",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abbjerggaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-bryggerparken.dk": {
+"tjekket": "2026-12-17"
+},
+"https://brillerne.dk/": {
+"status": "aaben",
+"side": "https://brillerne.dk/",
+"metode": "side",
+"link": "https://brillerne.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "jligheder placeret i charmerende rækkehuslignende bygninger Bliv skrevet op på interesselisten Foreningen administreres af Administrationsselskabet 4-B.",
+"tjekket": "2026-12-17"
+},
+"https://abbrydesgaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-bredahl.dk/": {
+"status": "uklar",
+"side": "https://ab-bredahl.dk/",
+"tjekket": "2026-12-17"
+},
+"https://ab-dannevang.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://christiansgaarden.dk/": {
+"status": "aaben",
+"side": "https://christiansgaarden.dk/",
+"m2_min": 130,
+"m2_max": 130,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2800-kongens-lyngby/a-b-christiansgaarden",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.elmegade20.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-bymarken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://emdrupholm.dk/": {
+"status": "aaben",
+"side": "https://emdrupholm.dk/",
+"m2_min": 88,
+"m2_max": 88,
+"enheder": 72,
+"salg_aar": 7.5,
+"metode": "side",
+"link": "https://emdrupholm.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Er du interesseret i at bo i vores skønne forening kan du ansøge om at komme på vores venteliste ved at kontakte os.",
+"tjekket": "2026-12-17"
+},
+"https://abfiskedammen.dk/": {
+"status": "ingen",
+"side": "https://abfiskedammen.dk/",
+"tjekket": "2026-12-17"
+},
+"https://bovierannaerheden.dk/": {
+"status": "aaben",
+"side": "https://bovierannaerheden.dk/ventelister/",
+"m2_min": 77,
+"m2_max": 99,
+"enheder": 55,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2640-hedehusene/ab-bovieran",
+"gebyr": 250,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://aabakken.andelsboligweb.dk/": {
+"status": "aaben",
+"side": "https://aabakken.andelsboligweb.dk/om-aabakken/interesseliste/",
+"metode": "formular",
+"link": "https://aabakken.andelsboligweb.dk/om-aabakken/interesseliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": " kontakte webmasteren på bofaellesskabet.aabakken@gmail.com Opskrivning på interesseliste Der er med jævne mellemrum boliger til salg i bofællesskabet.",
+"tjekket": "2026-12-17"
+},
+"https://www.abengtoftevej4.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bjerringhus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://frederiksberghave.dk/": {
+"status": "uklar",
+"side": "https://frederiksberghave.dk/",
+"m2_min": 85,
+"m2_max": 89,
+"enheder": 24,
+"tjekket": "2026-12-17"
+},
+"https://friskoven.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-garvergaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://granparken4690.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.gl-dalvang.dk/": {
+"status": "uklar",
+"side": "https://www.gl-dalvang.dk/",
+"m2_min": 37,
+"m2_max": 60,
+"enheder": 95,
+"tjekket": "2026-12-17"
+},
+"https://www.abgrevensfejde.dk/": {
+"status": "aaben",
+"side": "https://www.abgrevensfejde.dk/",
+"metode": "side",
+"link": "https://www.abgrevensfejde.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Ventelistegebyr Opkrævning af ventelistegebyr bliver udsendt i august/september.",
+"tjekket": "2026-12-17"
+},
+"https://halmtorvet48-56.dk/": {
+"status": "aaben",
+"side": "https://halmtorvet48-56.dk/",
+"enheder": 25,
+"metode": "side",
+"link": "https://halmtorvet48-56.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "ved opskrivning, herefter 300 kr./år Sidste andel solgt til venteliste: august 2025 Kontakt administrator ( cbr@wadm.dk ) for at blive skrevet op Bestyrelse bestyrelsen@halmtorvet48-56.dk",
+"tjekket": "2026-12-17"
+},
+"https://ab-hampeland.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abgullfoss.dk/": {
+"status": "ingen",
+"side": "https://www.abgullfoss.dk/",
+"tjekket": "2026-12-17"
+},
+"https://blinka.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfalkoneralle60-62.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-fyrreparken.dk/": {
+"status": "aaben",
+"side": "https://ab-fyrreparken.dk/venteliste",
+"m2_min": 59,
+"m2_max": 113,
+"enheder": 40,
+"metode": "side",
+"link": "https://ab-fyrreparken.dk/venteliste",
+"gebyr": null,
+"aarlig": false,
+"bevis": "bo i A/B Fyrreparken og ønsker at blive skrevet op på vores venteliste, skal du alene kontakte vores Administrator.",
+"tjekket": "2026-12-17"
+},
+"https://abfgriffen.dk/": {
+"status": "lukket",
+"side": "https://abfgriffen.dk/andelslejligheder-til-salg/ekstern-venteliste",
+"tjekket": "2026-12-17"
+},
+"https://grundtvigsvej27.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abhaderslevhus.dk/": {
+"status": "ingen",
+"side": "https://www.abhaderslevhus.dk/",
+"tjekket": "2026-12-17"
+},
+"http://abf-himmelhoej.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abdannevirke.dk/": {
+"status": "lukket",
+"side": "https://abdannevirke.dk/venteliste/",
+"m2_min": 40,
+"m2_max": 40,
+"enheder": 148,
+"tjekket": "2026-12-17"
+},
+"https://abhvvej-stroebyvej.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://groendalsvaenge.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abblaamejsegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://holsteinborgvej12-16.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hellerupstrandgaard.dk/": {
+"status": "lukket",
+"side": "https://hellerupstrandgaard.dk/strandgaard/lejligheder-til-salg",
+"enheder": 4,
+"tjekket": "2026-12-17"
+},
+"https://nivaadal1.andelsboligweb.dk/": {
+"status": "aaben",
+"side": "https://nivaadal1.andelsboligweb.dk/ejendommen/venteliste/",
+"metode": "side",
+"link": "https://nivaadal1.andelsboligweb.dk/ejendommen/venteliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Interesseliste til A/B Nivådal 1 Ønsker du/I at blive skrevet på interesselisten til vores boliger, så send en mail til formanden på steffen.horn@hotmail.com.",
+"tjekket": "2026-12-17"
+},
+"https://abhornbaekhus.com/": {
+"tjekket": "2026-12-17"
+},
+"https://abkjeldsbogaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abklosterbakken1.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kongohus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.hellebaekgods.dk/": {
+"status": "ingen",
+"side": "https://www.hellebaekgods.dk/Cms/Index/153c32e5-da28-4aae-bdbe-f6b2d7d087c6",
+"tjekket": "2026-12-17"
+},
+"https://idagaardsparken.dk/": {
+"status": "aaben",
+"side": "https://idagaardsparken.dk/venteliste",
+"metode": "formular",
+"link": "https://idagaardsparken.dk/venteliste",
+"gebyr": 100,
+"aarlig": true,
+"bevis": "ligforeningen Idagaardsparken Forside Om foreningen Kontakt Venteliste More More child Kom på venteliste Skal vi kontakte dig?",
+"tjekket": "2026-12-17"
+},
+"https://bogohus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkystensperle.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://langeaas.dk/": {
+"status": "aaben",
+"side": "https://langeaas.dk/",
+"enheder": 11,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/GhlEGKiJczcVj70UyE7GhtFoY301JP6r",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://hoejvanggaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kornparken.dk/": {
+"status": "uklar",
+"side": "https://kornparken.dk/venteliste",
+"enheder": 42,
+"tjekket": "2026-12-17"
+},
+"https://ab-korsdal.dk/": {
+"status": "lukket",
+"side": "https://ab-korsdal.dk/venteliste.html",
+"afgift_min": 4600,
+"afgift_max": 4600,
+"m2_min": 94,
+"m2_max": 94,
+"enheder": 12,
+"tjekket": "2026-12-17"
+},
+"https://langoegaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://landlystvej24.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://emdrupsoepark.andelsboligweb.dk/": {
+"status": "aaben",
+"side": "https://emdrupsoepark.andelsboligweb.dk/",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-emdrup-soepark",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://borupgaard.probo.dk/": {
+"status": "ingen",
+"side": "https://borupgaard.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abkronen.dk/": {
+"status": "ingen",
+"side": "https://abkronen.dk/ventelister.asp",
+"enheder": 35,
+"tjekket": "2026-12-17"
+},
+"https://malthesminde2.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablindehoj1.dk/": {
+"status": "aaben",
+"side": "https://ablindehoj1.dk/venteliste",
+"metode": "side",
+"link": "https://ablindehoj1.dk/venteliste",
+"gebyr": 100,
+"aarlig": true,
+"bevis": "Venteliste Interesserede kan tilmelde sig en venteliste mod et årligt gebyr på 100 kr.",
+"tjekket": "2026-12-17"
+},
+"https://ab-lykkesholm.dk/": {
+"status": "anbefaling",
+"side": "https://ab-lykkesholm.dk/venteliste",
+"tjekket": "2026-12-17"
+},
+"https://abmolbech.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://milebuen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmarinaen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abf-lykkesminde.dk/": {
+"status": "uklar",
+"side": "https://www.abf-lykkesminde.dk/",
+"m2_min": 94,
+"m2_max": 94,
+"enheder": 20,
+"tjekket": "2026-12-17"
+},
+"https://abnygaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abborupsalle148.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abf-pakhuset.dk/": {
+"status": "uklar",
+"side": "https://abf-pakhuset.dk/",
+"pris_min": 498000,
+"pris_max": 498000,
+"afgift_min": 3020,
+"afgift_max": 3020,
+"m2_min": 79,
+"m2_max": 79,
+"tjekket": "2026-12-17"
+},
+"https://ab-nymindegaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abrex.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ryparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://nymoseparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.middelfartsgaarden.dk/": {
+"status": "aaben",
+"side": "https://www.middelfartsgaarden.dk/venteliste/",
+"enheder": 114,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/6133a319-944a-4246-88f9-9882822ea379",
+"gebyr": 250,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://www.mollevangborup.dk/": {
+"status": "uklar",
+"side": "https://www.mollevangborup.dk/",
+"tjekket": "2026-12-17"
+},
+"https://xn--tmrerbo-q1a.andelsboligweb.dk/": {
+"status": "aaben",
+"side": "https://xn--tmrerbo-q1a.andelsboligweb.dk/",
+"metode": "online",
+"link": "https://waitly.dk/foreninger/2200-koebenhavn-n/a-b-toemrerbo/",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://braheshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://plantagen-ab.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sallim.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://silkeborgparken.dk/": {
+"status": "aaben",
+"side": "https://silkeborgparken.dk/",
+"metode": "side",
+"link": "https://silkeborgparken.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Venteliste Lyder dette som et sted du kunne tænke dig at bo, så er du velkommen til at blive skrevet op, og vi vil kontakte dig næste gang der komme en bolig til salg.",
+"tjekket": "2026-12-17"
+},
+"https://www.parkalleen.dk/": {
+"status": "aaben",
+"side": "https://www.parkalleen.dk/venteliste/",
+"metode": "formular",
+"link": "https://www.parkalleen.dk/venteliste/",
+"gebyr": 150,
+"aarlig": true,
+"bevis": "VENTELISTE Udfyld formen her for at komme på vores venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://abrormosen2.dk/": {
+"status": "uklar",
+"side": "https://abrormosen2.dk/?Salg_%26amp%3B_Venteliste",
+"enheder": 25,
+"tjekket": "2026-12-17"
+},
+"https://www.abf-langelandsvej28-44.dk/": {
+"status": "aaben",
+"side": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+"metode": "side",
+"link": "https://www.abf-langelandsvej28-44.dk/venteliste/ekstern-venteliste",
+"gebyr": null,
+"aarlig": false,
+"bevis": "________________________________________________ Her har du mulighed for at opskrive dig på vores venteliste både som intern og ekstern.",
+"tjekket": "2026-12-17"
+},
+"https://broendkaer.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abstefanshuus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://stempelhusene.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://singsing.dk/": {
+"status": "aaben",
+"side": "https://singsing.dk/venteliste/",
+"metode": "side",
+"link": "https://singsing.dk/venteliste/",
+"gebyr": 200,
+"aarlig": false,
+"bevis": "Hvis du vil skrives op på ventelisten skal du sende en mail herom til foreningens administrator, Advodan Helsingør , med dine kontaktoply",
+"tjekket": "2026-12-17"
+},
+"https://absjoelund.dk/": {
+"status": "aaben",
+"side": "https://absjoelund.dk/interesseliste",
+"pris_min": 1206929,
+"pris_max": 1206929,
+"afgift_min": 6994,
+"afgift_max": 8406,
+"m2_min": 105,
+"m2_max": 125,
+"enheder": 9,
+"metode": "online",
+"link": "https://andelsboligforeningen-sjolund-2.boligforeningsweb.dk/w/UicKZHjLzdmJCCdNEmr84eVwGdvmxdh5",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abschwenckestraede.com/": {
+"status": "aaben",
+"side": "https://abschwenckestraede.com/venteliste/",
+"metode": "formular",
+"link": "https://abschwenckestraede.com/venteliste/",
+"gebyr": 200,
+"aarlig": false,
+"bevis": "Din anciennitet på ventelisten starter fra det tidspunkt, du indsender dine oplysninger, men du vil være inaktiv på ventelisten, indtil vi modtager din indbetaling.",
+"tjekket": "2026-12-17"
+},
+"https://strandparken1.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.absolhuset.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-slotsparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbroennumsgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://smakkebo.dk/": {
+"status": "aaben",
+"side": "https://smakkebo.dk/venteliste",
+"enheder": 55,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/unlocated/a-b-smakkebo",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.ab-skovvaenget.dk/": {
+"status": "uklar",
+"side": "https://www.ab-skovvaenget.dk/venteliste/",
+"m2_min": 83,
+"m2_max": 93,
+"tjekket": "2026-12-17"
+},
+"https://www.abtoftevang.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abstjernen.dk/": {
+"status": "aaben",
+"side": "https://www.abstjernen.dk/ventelister",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/69c7e5fe-9185-4edf-a50c-5a422ccb8fbe",
+"gebyr": 100,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"http://www.ab-trianglen.dk/ab/": {
+"tjekket": "2026-12-17"
+},
+"http://www.absundtoften2.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abstudsgaarden.dk/": {
+"status": "anbefaling",
+"side": "https://abstudsgaarden.dk/lejligheder",
+"pris_min": 1067200,
+"pris_max": 2320000,
+"afgift_min": 2389,
+"afgift_max": 5193,
+"m2_min": 46,
+"m2_max": 100,
+"tjekket": "2026-12-17"
+},
+"http://svanemoellebo.dk/DK.aspx": {
+"status": "lukket",
+"side": "http://svanemoellebo.dk/DK/Venteliste.aspx",
+"tjekket": "2026-12-17"
+},
+"https://vesterbrogade100.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://xn--toftebkhus-i6a.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abviemosehus.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-traegaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.trylleskovparken.dk/": {
+"status": "aaben",
+"side": "https://www.trylleskovparken.dk/koeb-af-bolig/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/480829cc-c8cd-44a4-8410-fa1e443b2a8b",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.sopassagen.dk/": {
+"status": "aaben",
+"side": "https://www.sopassagen.dk/skriv-dig-op/",
+"metode": "side",
+"link": "https://www.sopassagen.dk/skriv-dig-op/",
+"gebyr": 250,
+"aarlig": true,
+"bevis": "Børn kan skrives op på venteliste fra den dag de er blevet født.",
+"tjekket": "2026-12-17"
+},
+"https://uvelsehave.dk/": {
+"status": "aaben",
+"side": "https://uvelsehave.dk/beboere-info/venteliste.html",
+"m2_min": 69,
+"m2_max": 106,
+"enheder": 40,
+"metode": "formular",
+"link": "https://uvelsehave.dk/beboere-info/venteliste.html",
+"gebyr": null,
+"aarlig": false,
+"bevis": "forsyning Venteliste Mere More child Venteliste Vi tilbyder mulighed for optagelse på vores venteliste til kommende, ledige boliger.",
+"tjekket": "2026-12-17"
+},
+"https://tg1.dk/": {
+"status": "aaben",
+"side": "https://tg1.dk/interesseliste/",
+"metode": "side",
+"link": "https://tg1.dk/interesseliste/",
+"gebyr": 200,
+"aarlig": true,
+"bevis": "ttelsesgebyr på 200 kr. samt et årligt gebyr på 100 kr., at blive tilmeldt vores interesseliste.",
+"tjekket": "2026-12-17"
+},
+"https://broenshoejtorv.probo.dk/": {
+"status": "aaben",
+"side": "https://broenshoejtorv.probo.dk/0f527a77-2d46-4995-97e9-f5793c52f2c8/",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2700-broenshoej/a-b-broenshoej-torv",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://vesterbrogade92.dk/": {
+"status": "uklar",
+"side": "https://vesterbrogade92.dk/salgogventeliste",
+"tjekket": "2026-12-17"
+},
+"https://abfudsigten.dk/": {
+"status": "uklar",
+"side": "https://abfudsigten.dk/ejendommen/venteliste/",
+"enheder": 12,
+"tjekket": "2026-12-17"
+},
+"https://soensgave.dk/": {
+"status": "uklar",
+"side": "https://soensgave.dk/venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://abwestend.dk/": {
+"status": "ingen",
+"side": "https://abwestend.dk/",
+"tjekket": "2026-12-17"
+},
+"https://www.abaaen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.vigerslevhave.dk/": {
+"status": "aaben",
+"side": "https://www.vigerslevhave.dk/venteliste/",
+"enheder": 84,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/0c109123-f89c-4eee-a2b2-9963efa00a03",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://aarhusparken1.dk/": {
+"status": "aaben",
+"side": "https://aarhusparken1.dk/",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/4200-slagelse/a-b-aarhusparken-i",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abvingaarden.dk/": {
+"status": "anbefaling",
+"side": "https://abvingaarden.dk/ventelister.html",
+"enheder": 57,
+"tjekket": "2026-12-17"
+},
+"https://vilhelmsrosyd.dk/": {
+"status": "aaben",
+"side": "https://vilhelmsrosyd.dk/venteliste-2",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/d4291947-ad9d-46a4-8053-8fe8a6bd36bc",
+"gebyr": 200,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://www.westend24-26.dk/": {
+"status": "lukket",
+"side": "https://www.westend24-26.dk/venteliste",
+"m2_min": 67,
+"m2_max": 134,
+"enheder": 17,
+"tjekket": "2026-12-17"
+},
+"https://abcarlsbev.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.willemoesgade20-24.dk/": {
+"status": "ingen",
+"side": "https://www.willemoesgade20-24.dk/",
+"enheder": 32,
+"tjekket": "2026-12-17"
+},
+"https://vingebo.dk/": {
+"status": "ingen",
+"side": "https://vingebo.dk/ejendommen/andel-til-salg-venteliste/",
+"m2_min": 59,
+"m2_max": 150,
+"enheder": 25,
+"tjekket": "2026-12-17"
+},
+"https://wittenberggaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.aboestermarken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-amagerbro.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abvestermarken.dk/": {
+"status": "uklar",
+"side": "https://www.abvestermarken.dk/praktisk-info/",
+"tjekket": "2026-12-17"
+},
+"https://isafjord.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-bytorvet.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.bastiansminde.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abchristianshavnsvoldgade11.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-fasanen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.kristinegaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.ab-lyshoej.dk/": {
+"status": "aaben",
+"side": "https://www.ab-lyshoej.dk/ventelister/",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2500-valby/a-b-lyshoej",
+"gebyr": 275,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://ab-rynkebakken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-moellemarksvej2.dk/": {
+"status": "aaben",
+"side": "https://ab-moellemarksvej2.dk/interesseliste/",
+"metode": "formular",
+"link": "https://ab-moellemarksvej2.dk/interesseliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hvis man gerne vil komme på vores interesseliste, bedes man venligst svare på kontaktoplysningerne, herunder anføre hvilken størrelse Bolig der ønsk",
+"tjekket": "2026-12-17"
+},
+"http://ab-rungstedlund.dk/": {
+"status": "aaben",
+"side": "http://ab-rungstedlund.dk/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/1cee8e34-a98a-4871-b30a-9c5a92b96744",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://ab-solholm.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-lindegaarden.dk/": {
+"status": "anbefaling",
+"side": "https://ab-lindegaarden.dk/venteliste.html",
+"enheder": 56,
+"tjekket": "2026-12-17"
+},
+"https://ab-hegnet-lellinge.dk/": {
+"status": "aaben",
+"side": "https://ab-hegnet-lellinge.dk/interesseliste",
+"m2_min": 60,
+"m2_max": 60,
+"enheder": 14,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/ab94b640-7c4f-44d2-829a-38760f668d6f",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://ab-hesteskoen.dk/": {
+"status": "aaben",
+"side": "https://ab-hesteskoen.dk/venteliste",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2860-soeborg/a-b-hesteskoen",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abdalen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abholbaekgaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablejren.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abildgaarden.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abdommervaenget.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmaltagade.dk/": {
+"status": "uklar",
+"side": "https://abmaltagade.dk/",
+"m2_min": 126,
+"m2_max": 126,
+"enheder": 94,
+"tjekket": "2026-12-17"
+},
+"https://abpaabjerget.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://dalum.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.frederikssundsvej180.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abwilliv.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.sundborg.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abprathor.dk/": {
+"status": "aaben",
+"side": "https://abprathor.dk/interesseliste",
+"m2_min": 73,
+"m2_max": 133,
+"enheder": 16,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/FxFW471GSFtNAt4rNNcp5kHdfMe3eh9S",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.absanktkjelds.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abstenlandsparken.dk/": {
+"status": "aaben",
+"side": "https://abstenlandsparken.dk/interesseliste",
+"m2_min": 67,
+"m2_max": 130,
+"enheder": 20,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/CnsIVnK4jKdanPBQWG1pNEmh1G1hxhQV",
+"gebyr": 100,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://www.abnansensgade.dk/": {
+"status": "aaben",
+"side": "http://www.abnansensgade.dk/?page_id=7",
+"metode": "side",
+"link": "http://www.abnansensgade.dk/?page_id=7",
+"gebyr": 150,
+"aarlig": true,
+"bevis": "Hvis du vil købe en lejlighed i A/B Nansensgade skal du skrives på venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://ab-bakkegaard.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://xn--abhjen1-s1a.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abdamhus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-damparken.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.tjoernen.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abcnp.dk/": {
+"status": "aaben",
+"side": "https://abcnp.dk/",
+"enheder": 44,
+"metode": "side",
+"link": "https://abcnp.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "For at blive skrevet op på foreningens venteliste, skal du kontakte vores administrator Qvortrup Administration A/S",
+"tjekket": "2026-12-17"
+},
+"https://abf1941.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhojen2.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abprinsesse.dk/": {
+"tjekket": "2026-12-17"
+},
+"http://abtietgensgade.dk/": {
+"status": "lukket",
+"side": "http://abtietgensgade.dk/",
+"enheder": 18,
+"tjekket": "2026-12-17"
+},
+"https://absalonsgade28.dk/": {
+"status": "ingen",
+"side": "https://absalonsgade28.dk/",
+"tjekket": "2026-12-17"
+},
+"https://dannefaerd.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abkb.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://www.abkb.dk/DK/Venteliste.aspx",
+"enheder": 120,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/1749-koebenhavn-v/a-b-kongens-bryghus",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://mariendalsvej5860.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-nt.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-fa.dk/": {
+"status": "aaben",
+"side": "https://ab-fa.dk/",
+"metode": "online",
+"link": "https://forms.gle/xyxNgRiT72cEj9Xu7",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://www.abisted.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://m.abkeh.dk": {
+"tjekket": "2026-12-17"
+},
+"https://abflinnesgade.dk/": {
+"status": "uklar",
+"side": "https://abflinnesgade.dk/salg-af-andele/venteliste/",
+"m2_min": 143,
+"m2_max": 143,
+"enheder": 65,
+"tjekket": "2026-12-17"
+},
+"https://abhyldebo.dk/": {
+"status": "uklar",
+"side": "https://abhyldebo.dk/ejendommen/interesseliste/",
+"tjekket": "2026-12-17"
+},
+"https://andel86.dk/": {
+"tjekket": "2026-12-17"
+},
+"http://blaesenborg.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://2100kbh.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://www.abmerkur.dk/DK.aspx": {
+"status": "lukket",
+"side": "https://www.abmerkur.dk/DK/Venteliste.aspx",
+"enheder": 173,
+"tjekket": "2026-12-17"
+},
+"https://www.abl1926.dk/": {
+"status": "aaben",
+"side": "https://www.abl1926.dk/ekstern-venteliste/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/1eb605c2-5fe4-4981-bd4f-3ad6868281e4",
+"gebyr": 300,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://andelsboligmh.dk/": {
+"status": "aaben",
+"side": "https://andelsboligmh.dk/venteliste/opskrivning-paa-venteliste-interesseliste/",
+"m2_min": 70,
+"m2_max": 100,
+"enheder": 29,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2970-hoersholm/a-b-mariehoej",
+"gebyr": 200,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://detblaastempel.probo.dk/": {
+"status": "uklar",
+"side": "https://detblaastempel.probo.dk/1628c376-5536-46bf-8f74-0b1711c5f4ce/",
+"tjekket": "2026-12-17"
+},
+"https://www.abenghaven.dk/": {
+"status": "lukket",
+"side": "http://www.abenghaven.dk/ventelister/",
+"enheder": 270,
+"tjekket": "2026-12-17"
+},
+"https://abdetgulehjoerne.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://alleparken.dk/": {
+"status": "anbefaling",
+"side": "https://alleparken.dk/ventelister/venteliste-c/",
+"m2_min": 40,
+"m2_max": 123,
+"tjekket": "2026-12-17"
+},
+"https://detrundehjoerne.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://dovrehus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://dybboelsgade47.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abdybbolsgade62.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://egeholm.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abellegaardsvej22.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://m.damgaardenab.dk": {
+"status": "lukket",
+"side": "https://m.damgaardenab.dk/ekstern-venteliste-2",
+"pris_min": 1060200,
+"pris_max": 1060200,
+"m2_min": 44,
+"m2_max": 152,
+"tjekket": "2026-12-17"
+},
+"https://elleparken.probo.dk/": {
+"status": "ingen",
+"side": "https://elleparken.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://elverparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abewaldsgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://falcken.probo.dk": {
+"tjekket": "2026-12-17"
+},
+"https://farommose.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://filosofvaenget.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://fiskedamsgade29.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://frederikshaab.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://frederikssundsvej96.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://friedrichshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://frimestergaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfuglen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfuglevang.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://faelleseje.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gadekaeret.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gefionsbakken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gertsensgaard.probo.dk/": {
+"status": "aaben",
+"side": "https://gertsensgaard.probo.dk/c6f42a31-a87d-4f55-9fb8-6f2d39cd8cc5/",
+"metode": "side",
+"link": "https://gertsensgaard.probo.dk/c6f42a31-a87d-4f55-9fb8-6f2d39cd8cc5/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Ønsker du at blive skrevet op på vores venteliste skal du kontakte vores administrator Karin Kjeldahl fra Advokaterne i Rosenborggade I/S.",
+"tjekket": "2026-12-17"
+},
+"https://abgothersgade154.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://groenlundsalle.probo.dk/": {
+"status": "lukket",
+"side": "https://groenlundsalle.probo.dk/3636fe97-987a-43f7-919e-2440ecc48118/",
+"m2_min": 81,
+"m2_max": 101,
+"enheder": 23,
+"tjekket": "2026-12-17"
+},
+"https://abguldberg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://guldbergsgade45.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-hab.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://haraldsted.probo.dk/": {
+"status": "ingen",
+"side": "https://haraldsted.probo.dk/ventelister-foraeldrekoeb/",
+"enheder": 156,
+"tjekket": "2026-12-17"
+},
+"https://harrestrupgaard.probo.dk/": {
+"status": "aaben",
+"side": "https://harrestrupgaard.probo.dk/",
+"metode": "side",
+"link": "https://harrestrupgaard.probo.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Du kan også finde information om, hvordan du bliver optaget på vores venteliste, hvis du ønsker at bo her i foreningen.",
+"tjekket": "2026-12-17"
+},
+"https://hauchsborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hedebygaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://heineshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://helgesvej23.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://helgesvej25.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hellebaek.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hellebaekgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://herbertshjorne.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://herlevparkgaard1.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hesseloegaard.probo.dk/": {
+"status": "ingen",
+"side": "https://hesseloegaard.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://hjoernestenen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abholsteinhave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://holsteinshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://howitz.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhulgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://husumgade4.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hveensborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://jmthorvald.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abjagtvej59.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://johannehus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abjohnstrupsalle9.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://juliusvalen.probo.dk": {
+"tjekket": "2026-12-17"
+},
+"https://karenblixenparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://katrinedal.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kildebo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkildevaeld.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abklinteparken.probo.dk/": {
+"status": "aaben",
+"side": "https://abklinteparken.probo.dk/venteliste/",
+"enheder": 15,
+"metode": "side",
+"link": "https://abklinteparken.probo.dk/venteliste/",
+"gebyr": 300,
+"aarlig": true,
+"bevis": "Vi vil derfor bede alle der opskrives på ventelisten, til at væbne sig med tålmodighed og håbe på, at det på et tidpunkt bliver deres tur i rækken til e",
+"tjekket": "2026-12-17"
+},
+"https://abkochsvej5b.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kongsborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://konsulensbakke.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abladegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ableif.probo.dk/": {
+"status": "anbefaling",
+"side": "https://ableif.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://liljeparken.probo.dk/": {
+"status": "anbefaling",
+"side": "https://liljeparken.probo.dk/7c1d0b6a-5143-422b-a5fd-e94990818221/",
+"tjekket": "2026-12-17"
+},
+"https://ablinoleumshuset.probo.dk/": {
+"status": "aaben",
+"side": "https://ablinoleumshuset.probo.dk/3a710cb9-2165-4a5f-b15e-660acd9125ca/",
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-linoleumshuset",
+"gebyr": 250,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://lundeparken.probo.dk/": {
+"status": "uklar",
+"side": "https://lundeparken.probo.dk/",
+"m2_min": 104,
+"m2_max": 104,
+"enheder": 16,
+"tjekket": "2026-12-17"
+},
+"https://lysholm.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablystoftegaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abloejtegaardsvej97c.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://magnusminde.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://mariaborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://mariendalshus.probo.dk/": {
+"status": "anbefaling",
+"side": "https://mariendalshus.probo.dk/d7658a13-60d5-4f11-a0ba-ba09416221ee/",
+"tjekket": "2026-12-17"
+},
+"https://abmarienhaab.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmarkskellet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://messinagaarden.probo.dk/": {
+"status": "aaben",
+"side": "https://messinagaarden.probo.dk/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/a032daac-3b88-454f-9d48-70cd35e957aa",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abmidtbyen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://morelgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmoseklyngen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://munkeparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmursejleren.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://nakskovhus.probo.dk/": {
+"status": "lukket",
+"side": "https://nakskovhus.probo.dk/",
+"m2_min": 94,
+"m2_max": 94,
+"tjekket": "2026-12-17"
+},
+"https://nansensgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://njalsaga.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://noraslyst.probo.dk/": {
+"status": "ingen",
+"side": "https://noraslyst.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://nyharaldsgade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://nytoejhus2.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://noejsomhedsvej3.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://norhil.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://norrebrag.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://oehlenschlaegersgade35.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://oehlenschlaegersgade40.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://parcelbroen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abpassagerne.probo.dk/": {
+"status": "anbefaling",
+"side": "https://abpassagerne.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://peterfaber.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abpilegaarden.probo.dk/": {
+"status": "ingen",
+"side": "https://abpilegaarden.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abpolarisvaenget.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://positiv.probo.dk/": {
+"status": "uklar",
+"side": "https://positiv.probo.dk/da5c9c49-4695-48a1-9e5d-61e2f62315c4/",
+"m2_min": 120,
+"m2_max": 120,
+"tjekket": "2026-12-17"
+},
+"https://prinsjorgen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abpaerehaven.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abravnsborggade22.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abrodosvej66.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://rosinesminde.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://roxy.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abrugbakken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ryesgade71.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://rodehoj.probo.dk/": {
+"status": "lukket",
+"side": "https://rodehoj.probo.dk/Venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://sagahus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sarepta.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://silkeborggade33.probo.dk/": {
+"status": "ingen",
+"side": "https://silkeborggade33.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://sindshvile.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://skandinavien.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://skolegade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://snogegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://soho.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://solbjerg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://solbjergsenior.probo.dk/": {
+"status": "uklar",
+"side": "https://solbjergsenior.probo.dk/b45edda4-e696-41b8-bd90-08c821b2108a/",
+"tjekket": "2026-12-17"
+},
+"https://absolstriben.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://statholder.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://storemariendal.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://stubnet.probo.dk/": {
+"status": "aaben",
+"side": "https://stubnet.probo.dk/057a31c1-d2b1-424a-a1a2-c77cc5ca5de5/",
+"enheder": 159,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2450-koebenhavn-sv/andelsboligforeningen-stubmoellegaarden",
+"gebyr": 300,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://svanehus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absvanemosegaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absydbyen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absyven.probo.dk/": {
+"status": "lukket",
+"side": "https://absyven.probo.dk/koeb/",
+"m2_min": 54,
+"m2_max": 147,
+"enheder": 122,
+"tjekket": "2026-12-17"
+},
+"https://soborghjerte.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://shg157-161.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absoelvholm.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://soendergaardbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://tagensbo.probo.dk/": {
+"status": "aaben",
+"side": "https://tagensbo.probo.dk/7219a3d4-af06-4d9a-99df-16b15abeae4c/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/8d951cdb-27ac-49c9-b4df-ca37af75fd4d",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://tagenshus.probo.dk/": {
+"status": "uklar",
+"side": "https://tagenshus.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://takstgraensen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://theklahusii.probo.dk/": {
+"status": "lukket",
+"side": "https://theklahusii.probo.dk/d232d0e6-ea80-4e11-8335-fa2361f3bea0/",
+"tjekket": "2026-12-17"
+},
+"https://thorsborg.probo.dk/": {
+"status": "ingen",
+"side": "https://thorsborg.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://toften.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://toftlund.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://torsminde.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://taasingegaard.probo.dk/": {
+"status": "aaben",
+"side": "https://taasingegaard.probo.dk/Ventelister/",
+"metode": "online",
+"link": "https://waitly.dk/foreninger/2100-koebenhavn-oe/a-b-taasingegaard/",
+"gebyr": 0,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://universitetshaven.probo.dk/": {
+"status": "uklar",
+"side": "https://universitetshaven.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://util.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvhuset.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valby.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valdemarsgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvaldemarsgade24.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valdemarsgade28.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valdemarsgade30.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valthaeus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vandvaerksbakken.probo.dk/": {
+"status": "uklar",
+"side": "https://vandvaerksbakken.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://vangebo.probo.dk/": {
+"status": "lukket",
+"side": "https://vangebo.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://vanloesehoej.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vedfuglebakken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvedhegnet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvegavaenget.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vejlandsgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vendersgade20.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ab-venneminde.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvennemindehaven.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvestergasvaerk.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abvesterhus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vestervang.probo.dk/": {
+"status": "aaben",
+"side": "https://vestervang.probo.dk/3b91a5d0-8127-4345-a67f-d0e7ee77f35e/",
+"metode": "online",
+"link": "https://forms.gle/ioJGdV6J3N64dpsp7",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://vibensgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vimmelskaftet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vodroffsvej57.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://voelundsgade15.probo.dk/": {
+"status": "ingen",
+"side": "https://voelundsgade15.probo.dk/",
+"m2_min": 70,
+"m2_max": 70,
+"enheder": 10,
+"tjekket": "2026-12-17"
+},
+"https://wagnsborg.probo.dk/": {
+"status": "ingen",
+"side": "https://wagnsborg.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abwienholtz.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aerten.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aboeresundshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ostersogade108.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://oesterbrogade150.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://glkongevej172.probo.dk/": {
+"status": "aaben",
+"side": "https://glkongevej172.probo.dk/",
+"metode": "side",
+"link": "https://glkongevej172.probo.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": " ledige lejligheder og det er kun foreningens medlemmer der kan optages på venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://abgroennegade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kirkelunden.probo.dk/": {
+"status": "uklar",
+"side": "https://kirkelunden.probo.dk/51038f81-723a-4d79-b644-80ffedf26c8b/",
+"tjekket": "2026-12-17"
+},
+"https://abklampenborghus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://praestevaenget.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absanktpaulsgade14.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://solkilden.probo.dk/": {
+"status": "aaben",
+"side": "https://solkilden.probo.dk/2a13c1a7-cee9-4310-9353-e0258157b1cd/",
+"enheder": 20,
+"metode": "side",
+"link": "https://solkilden.probo.dk/2a13c1a7-cee9-4310-9353-e0258157b1cd/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Venteliste procedure Skulle man være interesseret i at høre mere om seniorbofællesskabet Solkilden, er man velkommen til at kontakte Boligudvalget via e-mail: [email protected] Interesserede kan henvende sig direkte til bofællesskab",
+"tjekket": "2026-12-17"
+},
+"https://aalholmhus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkammahus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bogebakken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://norrevedbaek.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://thorvaldsminde.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vesterfaelledvej5.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abgraevlingen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aabonet.probo.dk/": {
+"status": "lukket",
+"side": "https://aabonet.probo.dk/",
+"enheder": 64,
+"tjekket": "2026-12-17"
+},
+"https://aalandshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abelcathrine.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abelcathrineshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://alexandrahus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abamagerbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abandante.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://andelskronen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://angvilla.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://annabo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abartillerigarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://asgerryg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbagvolden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bakkegaardsparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbaldersgade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://baldershus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbavnehoj.probo.dk/": {
+"status": "lukket",
+"side": "https://abbavnehoj.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://bayshave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbentzonsvej45.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://beringgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bispehusene.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bjelken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abbjerrebo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bjoernebo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://borgervangen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://borupsplads.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://boserupvej.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://brohave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://brotorvet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bryggergaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bryggervangen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://broenshave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://buddingevej.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bymidten.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bytoften.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://boegegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://carlsgave.probo.dk/": {
+"status": "lukket",
+"side": "https://carlsgave.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://christianshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://classensgade46.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://caeciliahus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://damgaarden1.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://damsbovaenge.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://damsohusene.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://damsoevaenget.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abdamtofteparken1.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://dannebrogsgade33.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abegeskovparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://elbahus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abelmeboulevarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abelverhoejen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://emdrupsopark.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://enghavepladsflensborggade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://esboel.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://esterhojen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://evaldsbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://falken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://falsterborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfrederikssundsvej184a.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfaegtegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abfaellesbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gammelmoelle.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gladbohus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://glentehus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://glinkasrubin.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abgodthaabsbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abgodtland.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://groendalshave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gurrevej87.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://gyldenloeve.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abgyvelbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://haraldsgade4.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abharaldsgaarden.probo.dk/": {
+"status": "aaben",
+"side": "https://abharaldsgaarden.probo.dk/ekstern_venteliste/",
+"enheder": 71,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2100-kobenhavn/2030-ab-haraldsgarden",
+"gebyr": 250,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://haraldshus.probo.dk/": {
+"status": "uklar",
+"side": "https://haraldshus.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://harrestruphjoernet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://helenesminde.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hjoernegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhoumannshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hovgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://humlebjerg.probo.dk/": {
+"status": "aaben",
+"side": "https://humlebjerg.probo.dk/",
+"metode": "side",
+"link": "https://humlebjerg.probo.dk/",
+"gebyr": 150,
+"aarlig": true,
+"bevis": "boligerne Områdekort Om Humlebæk Faktura til A/B Humlebjerg Ventelisten Dokumenter Kontakt bestyrelsen Om Newsec Log ind for at hente dokumenter og læse nyheder.",
+"tjekket": "2026-12-17"
+},
+"https://abhusaren.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://husumtorv.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://hvidovrevang.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://jagthuset.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://jelsbuen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abjernalderen.probo.dk/": {
+"status": "aaben",
+"side": "https://abjernalderen.probo.dk/Interesseliste/",
+"metode": "side",
+"link": "https://abjernalderen.probo.dk/Interesseliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": " lejligheder, sociale liv og praktiske oplysninger, hvis du vil skrives op på interesselisten.",
+"tjekket": "2026-12-17"
+},
+"https://abjyllingehuse.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkanalbo.probo.dk/": {
+"status": "ingen",
+"side": "https://abkanalbo.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abkastanien.probo.dk/": {
+"status": "aaben",
+"side": "https://abkastanien.probo.dk/868686bd-f683-43e8-9fd2-1fa1d27210cc/",
+"metode": "online",
+"link": "https://waitly.dk/foreninger/2720-vanloese/a-b-kastanien/",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abkastanjegaarden.probo.dk/": {
+"status": "aaben",
+"side": "https://abkastanjegaarden.probo.dk/",
+"metode": "side",
+"link": "https://abkastanjegaarden.probo.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Der er ingen mulighed for opskrivning af eksterne personer på venteliste.",
+"tjekket": "2026-12-17"
+},
+"https://klintegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abknudepunktet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kobberhjoernet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kongskjold.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kongedybet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkornerupsvaenge10.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkm.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kronborggade13.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkronborggade18.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://kronjyden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abkrusaagade.probo.dk/": {
+"status": "lukket",
+"side": "https://abkrusaagade.probo.dk/158ce8fc-4712-498f-8c79-9ca081f5cca7/",
+"tjekket": "2026-12-17"
+},
+"https://kraemmerhuset.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablandlyst.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://landlystvang.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://langager.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablangagerhuse.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ledashave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablilleclassenshus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablillestrandstraede18.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lindebo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lindstrand.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://liva.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablocator.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lyacvej.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lybaekgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://lykkebogaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ablyngbyhus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://loghus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://loengangen.probo.dk/": {
+"status": "aaben",
+"side": "https://loengangen.probo.dk/bbbdc9b3-1de0-4ce9-a52a-9bb0a61ff47b/",
+"metode": "side",
+"link": "https://loengangen.probo.dk/bbbdc9b3-1de0-4ce9-a52a-9bb0a61ff47b/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hvis du ønsker at blive skrevet op på foreningens venteliste, udfylder du formularen 'optagelse på venteliste' og sender den til Andelsbo, foreningens administrator.",
+"tjekket": "2026-12-17"
+},
+"https://madvighus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://maltahus4.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://marienborgpark.probo.dk/": {
+"status": "aaben",
+"side": "https://marienborgpark.probo.dk/",
+"metode": "side",
+"link": "https://marienborgpark.probo.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Andelsforeningen har ikke nogen venteliste, og henvendelser vedrørende opskrivning på vente- eller interesseliste vil derfor ikke blive besvaret.",
+"tjekket": "2026-12-17"
+},
+"https://merlegaardsparkenii.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmoellebakkehus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmoenten.probo.dk/": {
+"status": "anbefaling",
+"side": "https://abmoenten.probo.dk/eksternventeliste/",
+"tjekket": "2026-12-17"
+},
+"https://nannasgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://nansensborg.probo.dk/": {
+"status": "ingen",
+"side": "https://nansensborg.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abndrfrihavnsgade47.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abnordrefrihavnsgade80.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://novembervangen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abnymoelle.probo.dk": {
+"status": "ingen",
+"side": "https://abnymoelle.probo.dk/venteliste/",
+"tjekket": "2026-12-17"
+},
+"https://abnoejsomhedsvej7.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abnoerrefaber.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abnoerresoegade33.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://odinshus.probo.dk/": {
+"status": "ingen",
+"side": "https://odinshus.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://aboldermandsgaarden.probo.dk/": {
+"status": "aaben",
+"side": "https://aboldermandsgaarden.probo.dk/venteliste/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/9748dfc6-1507-43a7-9bd2-0d074269ca9a",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://aboxford.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://peterbang.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abpileparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://poppelparken.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://roarsvej.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abrosengaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ryvanggaard.probo.dk/": {
+"status": "uklar",
+"side": "https://ryvanggaard.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://raeveholm.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://rodehest.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abroedegaard.probo.dk/": {
+"status": "uklar",
+"side": "https://abroedegaard.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://abroerholmsgade15.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sagasvej10.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sankthans.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://saxogade9.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abschlegelsalle4.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absctkjeldsgade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absilkeborghus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://skellet.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abskolehaven.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abskovaasen.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://slettegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sneppebo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absommersted.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sophienborgbo.probo.dk/": {
+"status": "uklar",
+"side": "https://sophienborgbo.probo.dk/a16f4734-755c-434d-9afe-e65135fabe45/",
+"tjekket": "2026-12-17"
+},
+"https://absortedam.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abstecker.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://absteenblicher.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://stegis.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abstenhuggergaarden.probo.dk/": {
+"status": "aaben",
+"side": "https://abstenhuggergaarden.probo.dk/52113a48-c379-4bc4-9f86-cf5449e28d13/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/9668d55d-912a-40d6-9954-396cd20151f1",
+"gebyr": 250,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://abstjernebo.probo.dk": {
+"status": "ingen",
+"side": "https://abstjernebo.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://strandborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abstrandgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://strandlodsgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://sundbygaard.probo.dk/": {
+"status": "lukket",
+"side": "https://sundbygaard.probo.dk/f8989404-4407-4c7a-8756-ea8d5cd8e210/",
+"tjekket": "2026-12-17"
+},
+"https://ab-sundbyvester.probo.dk/": {
+"status": "aaben",
+"side": "https://ab-sundbyvester.probo.dk/9eee3dee-fd32-43ca-8aab-a7892d5e2fb0/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/b6ac76b0-5b72-486c-9da3-0fb0f20661f1",
+"gebyr": 120,
+"aarlig": true,
+"tjekket": "2026-12-17"
+},
+"https://absvanholm.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://syvensalle.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://bfsb.probo.dk/": {
+"status": "ingen",
+"side": "https://bfsb.probo.dk/ventelister-offentligt/",
+"tjekket": "2026-12-17"
+},
+"https://soenderstrandhus.probo.dk/": {
+"status": "aaben",
+"side": "https://soenderstrandhus.probo.dk/9ff522b4-2534-47a2-a7ce-27808669d004/",
+"metode": "side",
+"link": "https://soenderstrandhus.probo.dk/9ff522b4-2534-47a2-a7ce-27808669d004/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Er du ikke beboer i Sønderstrandhus, men ønsker at blive optaget på den eksterne venteliste, skal du henvende dig til Waitly.dk, som administrerer foreningens ventelister. (som andelshaver ka",
+"tjekket": "2026-12-17"
+},
+"https://abtaba.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://thingstedgaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://thomaslaub.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://thomaslaubsgade.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://thordagmar.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://tibirkegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://topperoegel.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://torvebo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abtroejborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abtunoevej.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://tvegaarden.probo.dk": {
+"status": "aaben",
+"side": "https://tvegaarden.probo.dk/",
+"enheder": 153,
+"metode": "online",
+"link": "https://waitly.eu/da/foreninger/2500-valby/a-b-tvegaarden",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abtaarnvejii.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://tomrerbo.probo.dk/": {
+"status": "aaben",
+"side": "https://tomrerbo.probo.dk/78efa90f-040c-44c4-94a0-d6339ef80211/",
+"metode": "online",
+"link": "https://waitly.dk/foreninger/2200-koebenhavn-n/a-b-toemrerbo/",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abulleroedpark.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ulriksborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://ulstruphave.probo.dk/": {
+"status": "aaben",
+"side": "https://ulstruphave.probo.dk/",
+"metode": "side",
+"link": "https://ulstruphave.probo.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Interesseliste Hvis du er interesseret i bebyggelsen og ønsker at komme i betragtning til en bolig, skal du henvende dig til administrator på mailadressen [email protected] og blive skrevet på foreningens interesseli",
+"tjekket": "2026-12-17"
+},
+"https://underelmene.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valbo.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://valbylanggaard.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vanloeseport.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vedmoenten.probo.dk/": {
+"status": "uklar",
+"side": "https://vedmoenten.probo.dk/",
+"tjekket": "2026-12-17"
+},
+"https://veksoehuse.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vesterbrogade115.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://viadukten.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abviben.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://viborggade17.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vigerslevhus.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://virumengpark.probo.dk/": {
+"status": "aaben",
+"side": "https://virumengpark.probo.dk/306624cf-2e02-4a32-8df6-15593f0c0fb4/",
+"metode": "online",
+"link": "https://app.waitly.dk/signup/bab72564-f370-4134-9a3f-e0829a7f04ef",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://vaernedamsvej11.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://vaevergaarden.probo.dk/": {
+"status": "aaben",
+"side": "https://vaevergaarden.probo.dk/2abc2203-00ff-4aae-b035-2fc288b8a9be/",
+"enheder": 60,
+"metode": "online",
+"link": "https://app.waitly.dk/signup/23a145a8-4e33-4d68-b54a-568d96d27e8c",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-17"
+},
+"https://abwestend10.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abwilledam.probo.dk/": {
+"status": "ingen",
+"side": "https://abwilledam.probo.dk/",
+"enheder": 28,
+"tjekket": "2026-12-17"
+},
+"https://ydunsgade7.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aalekistevej49.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abaeblelunden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://oeresundshave.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aboeresundsborg.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://oesterbrogade154.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aboesterhoejpark.probo.dk/": {
+"status": "aaben",
+"side": "https://aboesterhoejpark.probo.dk/",
+"metode": "side",
+"link": "https://aboesterhoejpark.probo.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "m Ballerup Fælles faciliteter Salg af andel Køb af andel og opskrivning på interesseliste Ledige andele Dokumenter Generalforsamlings referater Økonomi - Årsrapport og Budget Vedtægter og H",
+"tjekket": "2026-12-17"
+},
+"https://oesterled.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aboestrigsgaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abmoellegaarden.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://aprilhusene.probo.dk/": {
+"tjekket": "2026-12-17"
+},
+"https://abhavkik.dk/": {
+"status": "aaben",
+"side": "https://abhavkik.dk/",
+"m2_min": 54,
+"m2_max": 60,
+"metode": "mail",
+"mail": "venteliste@abhavkik.dk",
+"link": "https://abhavkik.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Opskrivning til Venteliste Vi har venteliste i vores andelsforening, og det koster penge at være skrevet op.",
+"tjekket": "2026-12-17"
+},
+"https://www.abandelsgaarden.dk/": {
+"status": "aaben",
+"side": "https://www.abandelsgaarden.dk/",
+"metode": "mail",
+"mail": "ab-andelsgaarden@outlook.dk",
+"link": "https://www.abandelsgaarden.dk/",
+"gebyr": 0,
+"aarlig": false,
+"bevis": "u at købe en andelsbolig kan du med fordel blive skrevet på venteliste Send en mail med navn og telefonnummer til ab-andelsgaarden@outlook.dk Skriv 'venteliste' i emnefeltet D",
+"tjekket": "2026-12-17"
+},
+"https://www.ab-rosenhaven.dk/": {
+"status": "aaben",
+"side": "https://www.ab-rosenhaven.dk/",
+"metode": "mail",
+"mail": "info@realadmin.dk",
+"link": "https://www.ab-rosenhaven.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Venteliste Såfremt man ønsker at komme på foreningens venteliste kan foreningens administrator kontaktes på info@realadmin.dk.",
+"tjekket": "2026-12-17"
+},
+"https://abtofthoejparken.dk/": {
+"status": "aaben",
+"side": "https://abtofthoejparken.dk/salg-af-lejligheder-2.html",
+"metode": "mail",
+"mail": "venteliste@abtofthoejparken.dk",
+"link": "https://abtofthoejparken.dk/salg-af-lejligheder-2.html",
+"gebyr": 200,
+"aarlig": true,
+"bevis": "20 28 73 35 eller skriv til os på mail: venteliste@abtofthoejparken.dk",
+"tjekket": "2026-12-17"
+},
+"https://backersvej13.dk/": {
+"status": "aaben",
+"side": "https://backersvej13.dk/venteliste",
+"metode": "mail",
+"mail": "venteliste@backersvej13.dk",
+"link": "https://backersvej13.dk/venteliste",
+"gebyr": 150,
+"aarlig": false,
+"bevis": "Ønsker du/I at komme på ventelisten skal du/I skrive til venteliste@backersvej13.dk Man kan stå på venteliste i 12 måneder.",
+"tjekket": "2026-12-17"
+},
+"https://kroyerparken.dk/": {
+"status": "aaben",
+"side": "https://kroyerparken.dk/",
+"afgift_min": 5283,
+"afgift_max": 6874,
+"m2_min": 68,
+"m2_max": 93,
+"enheder": 30,
+"metode": "mail",
+"mail": "venteliste@kroyerparken.dk",
+"link": "https://kroyerparken.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": " i pris på samme hustype.” Når et hus - stort eller lille - bliver ledigt og udbydes til salg, tilskrives alle på ventelisten med tilbud om forevisning og køb.",
+"tjekket": "2026-12-17"
+},
+"https://ved-gadekaeret.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://ved-gadekaeret.boligforeningsweb.dk/interesseliste-og-kontakt",
+"metode": "mail",
+"mail": "interesse@ved-gadekæret.dk",
+"link": "https://ved-gadekaeret.boligforeningsweb.dk/interesseliste-og-kontakt",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hvis dette falder positivt ud, kan ansøgerne optages på interesselisten. § 3.",
+"tjekket": "2026-12-17"
+},
+"https://www.ab-bovieranhelsinge.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://www.ab-bovieranhelsinge.dk/DK/Til%20salg%20(x30x)%20Interesseliste.aspx",
+"enheder": 55,
+"metode": "mail",
+"mail": "interesseliste@ab-bovieranhelsinge.dk",
+"link": "https://www.ab-bovieranhelsinge.dk/DK/Til%20salg%20(x30x)%20Interesseliste.aspx",
+"gebyr": null,
+"aarlig": false,
+"bevis": "o sammen med os under og over palmerne i Bovieran Helsinge, kan du skrive dig på vores eksterne interesseliste.",
+"tjekket": "2026-12-17"
+},
+"https://abballerupbytorv.dk/": {
+"status": "aaben",
+"side": "https://abballerupbytorv.dk/",
+"metode": "mail",
+"mail": "abballerupbytorv@gmail.com",
+"link": "https://abballerupbytorv.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Tilmeld dig interesselisten Læs vedtægter Beliggenhed Sct.",
+"tjekket": "2026-12-17"
+},
+"https://xn--strandgrden1-zcb.dk/": {
+"status": "aaben",
+"side": "https://xn--strandgrden1-zcb.dk/venteliste",
+"m2_min": 68,
+"m2_max": 85,
+"enheder": 36,
+"metode": "mail",
+"mail": "ab.1@outlook.dk",
+"link": "https://xn--strandgrden1-zcb.dk/venteliste",
+"gebyr": 250,
+"aarlig": true,
+"bevis": "Du skal selv sikre indbetaling til ventelisten hvert år, da der ikke sendes opkrævninger eller påmindelser ud.",
+"tjekket": "2026-12-17"
+},
+"https://ab-bovieranfrv.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://ab-bovieranfrv.dk/DK/Interesseliste(x0x)Salg.aspx",
+"afgift_min": 6000,
+"afgift_max": 8300,
+"enheder": 55,
+"metode": "mail",
+"mail": "bestyrelsen@b-frv.dk",
+"link": "https://ab-bovieranfrv.dk/DK/Interesseliste(x0x)Salg.aspx",
+"gebyr": null,
+"aarlig": false,
+"bevis": " HUSORDEN-2025(2) ANSØGNING-FREDERIKSVÆRK- Tilmeldingen til interesselisten foregår ved at udfylde ovenstående formular og sende den til efterfølgende sender vi en bekræftelsesmail.",
+"tjekket": "2026-12-17"
+},
+"https://ab-bovieranhelsingoer.dk/DK.aspx": {
+"status": "aaben",
+"side": "https://ab-bovieranhelsingoer.dk/DK/INTERESSELISTE.aspx",
+"afgift_min": 2026,
+"afgift_max": 2026,
+"m2_min": 62,
+"m2_max": 104,
+"enheder": 55,
+"metode": "mail",
+"mail": "bestyrelsen@ab-bovieranhelsingoer.dk",
+"link": "https://ab-bovieranhelsingoer.dk/DK/INTERESSELISTE.aspx",
+"gebyr": 250,
+"aarlig": true,
+"bevis": "der palmerne i Seniorbofælleskabet i A/B Bovieran Helsingør kan du/I lade jer skrive op på vores interesseliste.",
+"tjekket": "2026-12-17"
+},
+"https://xn--ab-prstevangen-4ib.dk/": {
+"status": "aaben",
+"side": "https://xn--ab-prstevangen-4ib.dk/koeb-og-salg/interesseliste/",
+"enheder": 36,
+"metode": "mail",
+"mail": "abpraest@outlook.dk",
+"link": "https://xn--ab-prstevangen-4ib.dk/koeb-og-salg/interesseliste/",
+"gebyr": 150,
+"aarlig": true,
+"bevis": "af foreningen, få information om foreningens boliger, og få mulighed for at søge optagelse på foreningens “ Interesseliste ” for køb af ledige andelsboliger. få information om hvorledes foreningen beskytter dine personlige",
+"tjekket": "2026-12-17"
+},
+"https://skovlyst-hp1.andelsboligweb.dk/": {
+"status": "aaben",
+"side": "https://skovlyst-hp1.andelsboligweb.dk/",
+"m2_min": 106,
+"m2_max": 106,
+"metode": "mail",
+"mail": "bestyrelsen@skovlyst-hp1.dk",
+"link": "https://skovlyst-hp1.andelsboligweb.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Så bliv registreret på foreningens interesseliste, klik her:",
+"tjekket": "2026-12-17"
+},
+"https://hafniahusab.dk/": {
+"status": "aaben",
+"side": "https://hafniahusab.dk/venteliste/",
+"m2_min": 148,
+"m2_max": 148,
+"enheder": 70,
+"metode": "mail",
+"mail": "info@hafniahusab.dk",
+"link": "https://hafniahusab.dk/venteliste/",
+"gebyr": 200,
+"aarlig": true,
+"bevis": "Det koster 200,00 kr om året at stå på ventelisten.",
+"tjekket": "2026-12-17"
+},
+"https://abmariendalsvej.dk/": {
+"status": "aaben",
+"side": "https://abmariendalsvej.dk/lejligheder-til-salg/",
+"m2_min": 47,
+"m2_max": 70,
+"metode": "mail",
+"mail": "abmariendalsvej@gmail.com",
+"link": "https://abmariendalsvej.dk/lejligheder-til-salg/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Ønsker du/I at blive skrevet op på interesselisten, kontakt da bestyrelsen på mail, og fortæl lidt om dig/jer selv, hvor stor lejlighed/andel I ønsker/er godkendt",
+"tjekket": "2026-12-17"
+},
+"https://abrosenhaven.dk/": {
+"status": "aaben",
+"side": "https://abrosenhaven.dk/",
+"pris_min": 1033872,
+"pris_max": 1804208,
+"afgift_min": 5700,
+"afgift_max": 10000,
+"m2_min": 65,
+"m2_max": 115,
+"enheder": 48,
+"metode": "mail",
+"mail": "info@abrosenhaven.dk",
+"link": "https://abrosenhaven.dk/",
+"gebyr": 0,
+"aarlig": false,
+"bevis": "fra eksisterende beboer Hvornår der er brug for en bolig Da opskrivning på vores venteliste er gratis, skal alle hvert år inden udgangen af januar måned, sende en mail til info@abrosenhaven.d",
+"tjekket": "2026-12-17"
+},
+"https://marinaen3.dk/": {
+"status": "aaben",
+"side": "https://marinaen3.dk/oplysninger/venteliste",
+"enheder": 26,
+"metode": "mail",
+"mail": "venteliste@marinaen3.dk",
+"link": "https://marinaen3.dk/oplysninger/venteliste",
+"gebyr": 350,
+"aarlig": false,
+"bevis": "teliste Kontakt Mere More child AB Marinaen 3 AB Marinaen 3 Venteliste Ønsker man at blive optaget på ventelisten til andele der kommer til salg, sendes en mail til venteliste@marinaen3.dk indeholdende følgende oplysninger:",
+"tjekket": "2026-12-17"
+},
+"https://abkrohaven.dk/": {
+"status": "aaben",
+"side": "https://abkrohaven.dk/venteliste/",
+"metode": "side",
+"link": "https://abkrohaven.dk/venteliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Venteliste Er du interesseret i at høre om lejligheder til salg, så udfyld ventelisteskemaet Hvis du udfylder og sender dine oplysninger til os, accepterer du, at vi behandler og gemmer de oplysninger vi modtager fra di",
+"tjekket": "2026-12-17"
+},
+"https://slettebjerget160-190.dk/": {
+"status": "aaben",
+"side": "https://slettebjerget160-190.dk/dokumenter/venteliste",
+"metode": "mail",
+"mail": "post@slettebjerget160-190.dk",
+"link": "https://slettebjerget160-190.dk/dokumenter/venteliste",
+"gebyr": 150,
+"aarlig": false,
+"bevis": "ndre links Andelsboligernes fællesrepræsentation Venteliste Venteliste Hvis du er interesseret i at blive skrevet op på ventelisten til Andelsboligforeningen Slettebjerget skal du sende en mail til post@slettebjerget160-190.dk Skriv \"venteliste\" i emnefeltet.",
+"tjekket": "2026-12-17"
+},
+"https://ab-oasen.dk/": {
+"status": "aaben",
+"side": "https://ab-oasen.dk/interesseliste",
+"enheder": 42,
+"metode": "mail",
+"mail": "interesseliste@ab-oasen.dk",
+"link": "https://ab-oasen.dk/interesseliste",
+"gebyr": 200,
+"aarlig": true,
+"bevis": "Er du interesseret i at blive en del af vores forening, kan du tilmelde dig vores interesseliste, så vil du få besked, når der er andele til salg.",
+"tjekket": "2026-12-17"
+},
+"https://ab-vesterhegnet.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://ab-vesterhegnet.boligforeningsweb.dk/interesseliste-og-salg",
+"enheder": 19,
+"metode": "mail",
+"mail": "andelsboligvesterhegnet1@gmail.com",
+"link": "https://ab-vesterhegnet.boligforeningsweb.dk/interesseliste-og-salg",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Ønsker du at blive skrevet på interesselisten, skal du kontakte bestyrelsen på andelsboligvesterhegnet1@gmail.com og oplyse navn, telefonnummer og e-mail.",
+"tjekket": "2026-12-17"
+},
+"https://klosterparken.dk/": {
+"status": "aaben",
+"side": "https://klosterparken.dk/pages/ventelisteinfo.php",
+"enheder": 24,
+"metode": "mail",
+"mail": "venteliste@klosterparken.dk",
+"link": "https://klosterparken.dk/pages/ventelisteinfo.php",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Er der spørgsmål angående ventelisten kontakt venligst ventelisteansvarlig på venteliste@klosterparken.dk .",
+"tjekket": "2026-12-17"
+},
+"https://seniorbo2970.dk/": {
+"status": "aaben",
+"side": "https://seniorbo2970.dk/interesseliste",
+"m2_min": 70,
+"m2_max": 100,
+"enheder": 30,
+"metode": "side",
+"link": "https://seniorbo2970.dk/interesseliste",
+"gebyr": 200,
+"aarlig": false,
+"bevis": "Hvis du er interesseret i en bolig, kan du tilmeldes foreningens interesseliste, download skemaet nederst på denne side.",
+"tjekket": "2026-12-17"
+},
+"https://abslotsgaarden.dk/": {
+"status": "aaben",
+"side": "https://abslotsgaarden.dk/venteliste/",
+"metode": "side",
+"link": "https://abslotsgaarden.dk/venteliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hvis du er interesseret i en bolig i foreningen kan du skrive dig på vores venteliste hos Waitly.eu",
+"tjekket": "2026-12-17"
+},
+"https://ab-vesterparken.dk/": {
+"status": "aaben",
+"side": "https://ab-vesterparken.dk/ventelister",
+"enheder": 64,
+"metode": "side",
+"link": "https://ab-vesterparken.dk/ventelister",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Hent blanket til opskrivning / se venteliste (klik her).",
+"tjekket": "2026-12-17"
+},
+"https://abnaurhegnet.dk/": {
+"status": "aaben",
+"side": "https://abnaurhegnet.dk/om-os/venteliste/",
+"enheder": 24,
+"metode": "mail",
+"mail": "abnaurhegnet@gmail.com",
+"link": "https://abnaurhegnet.dk/om-os/venteliste/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "Er du interesseret i at købe en andel, kan du lade dig skrive op på vores eksterne venteliste, så får du besked, når der er andele til salg.",
+"tjekket": "2026-12-17"
+},
+"https://www.abnjal.dk/": {
+"status": "aaben",
+"side": "https://www.abnjal.dk/ventelister/",
+"metode": "mail",
+"mail": "venteliste@admdk.dk",
+"link": "https://www.abnjal.dk/ventelister/",
+"gebyr": 0,
+"aarlig": false,
+"bevis": "Det er gratis at stå på listen.",
+"tjekket": "2026-12-17"
+},
+"https://bofaellesskabetbauneholm.dk/": {
+"status": "aaben",
+"side": "https://bofaellesskabetbauneholm.dk/",
+"m2_min": 121,
+"m2_max": 130,
+"enheder": 14,
+"metode": "mail",
+"mail": "infobauneholm@gmail.com",
+"link": "https://bofaellesskabetbauneholm.dk/",
+"gebyr": null,
+"aarlig": false,
+"bevis": "fællesskabet Bauneholm Få besked, når vi får en ledig andel Skriv dig op på vores interesseliste, så sender vi en mail, når vi har en ledig lejlighed eller nyheder om Bauneholm.",
+"tjekket": "2026-12-17"
+},
+"https://abtrekanten.dk/": {
+"status": "anbefaling",
+"side": "https://abtrekanten.dk/for-beboerne/ventelister",
+"tjekket": "2026-12-17"
+},
+"https://abjojo.dk/": {
+"status": "aaben",
+"side": "https://abjojo.dk/bliv-andelshaver/opskrivning-paa-ekstern-venteliste/",
+"ventetid_aar": 10.0,
+"metode": "side",
+"link": "https://abjojo.dk/bliv-andelshaver/opskrivning-paa-ekstern-venteliste/",
+"gebyr": 250,
+"aarlig": true,
+"bevis": "Du kan logge ind og se din placering, samt forny opskrivningen på https://venteliste.abjojo.dk/login/.",
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-lindehoj.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://andelsboligforeningen-lindehoj.boligforeningsweb.dk/venteliste",
+"metode": "mail",
+"mail": "ablindehoj2@gmail.com",
+"link": "https://andelsboligforeningen-lindehoj.boligforeningsweb.dk/venteliste",
+"gebyr": null,
+"aarlig": false,
+"bevis": "For at komme på venteliste bedes du / I sende nogle oplysninger pr. post eller e-mail til :",
+"tjekket": "2026-12-17"
+},
+"https://ab-bispegaarden.dk/": {
+"status": "aaben",
+"side": "https://ab-bispegaarden.dk/ventelisten/",
+"metode": "mail",
+"mail": "bispegaarden@ab-bispegaarden.dk",
+"link": "https://ab-bispegaarden.dk/ventelisten/",
+"gebyr": 500,
+"aarlig": false,
+"bevis": "e bestemmer får retten til andelen/lejligheden Optagelse på ventelister Ekstern venteliste Ved personlig henvendelse kan enhver over 18 år, der henvender sig og får bestyrelsens accept blive optaget på den eksterne venteliste mod et gebyr.",
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-storevang.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://andelsboligforeningen-storevang.boligforeningsweb.dk/interesseliste",
+"m2_min": 98,
+"m2_max": 98,
+"enheder": 15,
+"metode": "mail",
+"mail": "interesseliste@abstorevang.dk",
+"link": "https://andelsboligforeningen-storevang.boligforeningsweb.dk/interesseliste",
+"gebyr": 0,
+"aarlig": false,
+"bevis": "i betragtning som medlem af Andelsboligforeningen Storevang kan interesserede tilmelde sig på følgende mail: interesseliste@abstorevang.dk Står du på interesselisten, er du sikret at få besked, når en bolig bliver ledig.",
+"tjekket": "2026-12-17"
+},
+"https://andelsboligforeningen-tomsvaenget.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://andelsboligforeningen-tomsvaenget.boligforeningsweb.dk/optagelse-pa-venteliste",
+"m2_min": 76,
+"m2_max": 110,
+"metode": "mail",
+"mail": "venteliste@tomsvaenget.dk",
+"link": "https://andelsboligforeningen-tomsvaenget.boligforeningsweb.dk/optagelse-pa-venteliste",
+"gebyr": 100,
+"aarlig": true,
+"bevis": "Optagelse på venteliste Ønskes optagelse på \"abTomsvænget's\" venteliste?",
+"tjekket": "2026-12-17"
+}
+}

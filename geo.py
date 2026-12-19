@@ -14,6 +14,7 @@ Kørsel:
     python geo.py --max 200    # højst 200 nye opslag (fx i den daglige kørsel)
 """
 import argparse
+import collections
 import json
 import re
 import time
@@ -86,7 +87,7 @@ def name_street(navn):
     if not m:
         return None
     vej = m.group(2)
-    if m.group(1) and vej.lower() in KORT:
+    if m.group(1) and vej.lower() in KORT and m.group(1).lower() not in vej.lower():
         vej = f"{m.group(1)} {vej}"
     return f"{vej} {m.group(3).replace(' ', '')}"
 
@@ -113,7 +114,8 @@ def site_address(url):
     text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
     for m in SITE_ADR.finditer(text):
         forrige, vej = m.group(1) or "", m.group(2)
-        if vej.lower() in IKKE_VEJ or SKIP_ADR.search(text[max(0, m.start() - 80):m.start()]):
+        if vej.lower() in IKKE_VEJ or SKIP_ADR.search(text[max(0, m.start() - 80):m.start()]) \
+                or re.search(r"administreret\s+af|velabo", text[m.end():m.end() + 120], re.I):  # platformens sidefod
             continue
         veje = [f"{vej} {m.group(3)}"]
         if forrige[:1].isupper() and forrige.lower() not in IKKE_VEJ:
@@ -140,6 +142,51 @@ def geo_site(urls):
     return None
 
 
+ADM = re.compile(r"administrat|advoka|advodan|revis|by\s*(?:&|og)\s*bolig|ejendom|bolig(?:kontor|service)|\ba/s\b|\baps\b|\bi/s\b|"
+                 r"deas|newsec|cobblestone|boligexperten|qvortrup|\bcej\b", re.I)
+
+
+SIDEFOD = set()
+DELTE = set()  # adresser, som mange foreninger er registreret på: en administrators (sættes i main)
+
+
+def adr_nøgle(f):
+    return re.sub(r"\W", "", f"{(f.get('vej') or '').split(',')[0]}{f.get('postnr')}".lower())
+
+
+def egen_adresse(f):
+    """Er CVR-adressen foreningens egen? Ikke hvis det er administratorens adresse eller hans sagsnummer
+    ('7-155', 'matr. 4022, C/O Vest Administrationen A/S')."""
+    vej = f.get("vej") or ""
+    if f.get("adm_adresse") or not vej or not f.get("postnr") or adr_nøgle(f) in DELTE:
+        return False
+    gade, *co = re.split(r"\bc/o\b", vej, flags=re.I)
+    if co and ADM.search(" ".join(co)):
+        return False
+    return bool(re.search(r"[A-Za-zÆØÅæøåéü]{3,}\D*\s\d", gade)) and not re.match(r"\s*matr", gade, re.I) and not ADM.search(gade)
+
+
+def landsdel(postnr):
+    p = int(postnr) if str(postnr or "").isdigit() else 0
+    return ("København og omegn" if 1000 <= p < 3000 else "Nordsjælland" if 3000 <= p < 3700 else
+            "Bornholm" if 3700 <= p < 4000 else "Sjælland og øerne" if 4000 <= p < 5000 else None)
+
+
+def ret_sted(foreninger, punkter, byer):
+    """Salgssiderne har fået by/postnr. fra CVR. Er det administratorens, bruges foreningens rigtige sted - eller intet."""
+    p = DATA / "andelsboliger.json"
+    if not p.exists():
+        return
+    adm = {f["cvr"] for f in foreninger if f.get("cvr") and not egen_adresse(f)}
+    sted = {x["cvr"]: (re.findall(r"\b[1-4]\d{3}\b(?=\D*$)", x["adresse"]) or [""])[0] for x in punkter if x["cvr"] in adm}
+    salg = json.loads(p.read_text(encoding="utf-8"))
+    for a in salg:
+        if a.get("cvr") in adm:
+            nr = sted.get(a["cvr"], "")
+            a["postnr"], a["by"], a["landsdel"] = nr, byer.get(nr, ""), landsdel(nr)
+    p.write_text(json.dumps(salg, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
 def status_map():
     """cvr/forening -> bedste salgsstatus fra andelsboliger.json."""
     p = DATA / "andelsboliger.json"
@@ -148,11 +195,12 @@ def status_map():
         return out
     rang = {"til salg": 3, "uklar": 2, "ingen": 1}
     for a in json.loads(p.read_text(encoding="utf-8")):
-        if not a.get("paa_sitet") or not a.get("cvr"):
+        if not a.get("paa_sitet") or not (a.get("cvr") or a.get("site")):
             continue
-        prev = out.get(a["cvr"])
+        k = a.get("cvr") or a["site"]
+        prev = out.get(k)
         if not prev or rang.get(a["status"], 0) > rang.get(prev["status"], 0):
-            out[a["cvr"]] = {"status": a["status"], "url": a["url"], "pris": a.get("pris"), "areal": a.get("areal")}
+            out[k] = {"status": a["status"], "url": a["url"], "pris": a.get("pris"), "areal": a.get("areal")}
     return out
 
 
@@ -161,14 +209,22 @@ def main():
     ap.add_argument("--max", type=int, default=10_000, help="højst så mange nye opslag")
     args = ap.parse_args()
     foreninger = [f for f in json.loads((DATA / "foreninger.json").read_text(encoding="utf-8")) if f.get("i_cvr", True)]
+    ekstra = DATA / "ekstra_sider.json"  # foreninger uden entydigt CVR-nummer: placeres efter navn eller hjemmeside
+    if ekstra.exists():
+        foreninger += [{**e, "adm_adresse": True} for e in json.loads(ekstra.read_text(encoding="utf-8"))]
+    taelling = collections.Counter(adr_nøgle(f) for f in foreninger if f.get("vej"))
+    DELTE.update(k for k, n in taelling.items() if n >= 3)
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    # adresser, der står på mange foreningers hjemmesider: platformens eller administratorens (sidefod)
+    paa_sider = collections.Counter(re.sub(r"\W", "", v["adresse"].lower()) for k, v in cache.items() if k.startswith("site|") and v)
+    SIDEFOD.update(k for k, n in paa_sider.items() if n >= 2)
     salg = status_map()
     calls = 0
     for i, f in enumerate(foreninger):
         if calls >= args.max:
             print(f"Stopper efter {calls} nye opslag - resten tages næste gang")
             break
-        if not f.get("adm_adresse") and f.get("vej") and f.get("postnr"):
+        if egen_adresse(f):
             key = f"cvr|{f['vej']}|{f['postnr']}"
             if key not in cache:
                 try:
@@ -190,7 +246,7 @@ def main():
             if (not street or not cache.get(key)) and f.get("site"):
                 skey = f"site|{f['site']}"
                 if skey not in cache:
-                    urls = [f["site"]] + [u for u in [salg.get(f.get("cvr"), {}).get("url")] if u and u != f["site"]]
+                    urls = [f["site"]] + [u for u in [salg.get(f.get("cvr") or f.get("site"), {}).get("url")] if u and u != f["site"]]
                     try:
                         cache[skey] = geo_site(urls)
                     except requests.RequestException:
@@ -201,9 +257,17 @@ def main():
             print(f"  {calls} opslag ({i + 1}/{len(foreninger)} foreninger)", flush=True)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
 
+    # postnr. -> by, så alle adresser kan søges frem på bynavn
+    tael = collections.defaultdict(collections.Counter)
+    for f in foreninger:
+        if f.get("postnr") and f.get("by"):
+            tael[f["postnr"]][f["by"]] += 1
+    byer = {str(nr): "København K" if nr < 1500 else "København V" if nr < 1800 else "Frederiksberg C" for nr in range(1000, 2000)}
+    byer.update({nr: c.most_common(1)[0][0] for nr, c in tael.items()})
+
     punkter = []
     for f in foreninger:
-        if not f.get("adm_adresse") and f.get("vej") and f.get("postnr"):
+        if egen_adresse(f):
             g, adr = cache.get(f"cvr|{f['vej']}|{f['postnr']}"), f"{f['vej']}, {f['postnr']} {f.get('by', '')}"
         else:
             street = name_street(f["navn"])
@@ -211,16 +275,28 @@ def main():
             adr = f"{street}, {g.get('postnr', '')}".strip(", ") if g else ""
             if not g and f.get("site"):
                 g = cache.get(f"site|{f['site']}")
-                adr = g["adresse"] if g else ""
+                adr = re.sub(r"^(\S+) \1\b", r"\1", g["adresse"]) if g else ""
+                if g and re.sub(r"\W", "", g["adresse"].lower()) in SIDEFOD:
+                    g = None
+                gade = lambda x: re.sub(r"[\d\W]", "", re.split(r"\d", x or "")[0].lower())
+                if g and f.get("vej") and gade(adr) == gade(f["vej"]) and f.get("postnr", "") in adr:
+                    g = None  # hjemmesidens adresse er den samme som administratorens i CVR
         if not g or not (54.4 < g["lat"] < 56.3 and 10.7 < g["lng"] < 15.3):
             continue
-        s = salg.get(f.get("cvr")) or {}
+        adr = re.sub(r"([1-4]\d{3})$", lambda m: f"{m.group(1)} {byer.get(m.group(1), '')}".strip(), adr)
+        s = salg.get(f.get("cvr") or f.get("site")) or {}
         punkter.append({
             "navn": f["navn"], "cvr": f.get("cvr"), "adresse": adr, "lat": g["lat"], "lng": g["lng"],
             "ca": g["kilde"] == "postnr", "site": f.get("site"),
             "status": s.get("status") or ("hjemmeside" if f.get("site") else ""),
             "url": s.get("url"), "pris": s.get("pris"), "areal": s.get("areal"),
         })
+    # samme adresse for mange foreninger = administratorens (fra hjemmesidens sidefod): ikke foreningens placering
+    deles = collections.Counter(re.sub(r"\W", "", x["adresse"].lower()) for x in punkter)
+    punkter = [x for x in punkter if deles[re.sub(r"\W", "", x["adresse"].lower())] < 3]
+    nøgle = lambda adr: re.sub(r"\W", "", re.sub(r"^(.*?,\s*[1-9]\d{3}).*$", r"\1", adr).lower())
+    punkter = [x for x in punkter if nøgle(x["adresse"]) not in DELTE]  # en kendt administrators adresse
+    ret_sted(foreninger, punkter, byer)
     OUT.write_text(json.dumps(punkter, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Færdig: {len(punkter)} af {len(foreninger)} foreninger på kortet ({calls} nye opslag)")
 

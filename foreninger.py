@@ -186,6 +186,26 @@ def matches(html, f, strict=False):
     return any(any(v in text for v in ascii_variants(k)) for k in keys if k)
 
 
+KENDTE_CVR = set()  # alle foreninger i CVR-udtrækket (sættes i main)
+CVR_NR = re.compile(r"(?:CVR|SE)[^0-9]{0,20}(\d{2} ?\d{2} ?\d{2} ?\d{2})\b", re.I)
+
+
+def anden_forening(html, f):
+    """Siden tilhører en anden: den oplyser en anden kendt forenings CVR-nr., eller ligger vest for Storebælt.
+    (Mange foreninger hedder det samme, fx 'Søparken' og 'Toftebækhus', så navnet alene er ikke nok.)"""
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup.select("script, style"):
+        t.decompose()
+    text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+    numre = {n.replace(" ", "") for n in CVR_NR.findall(text)}
+    if f["cvr"] in numre:
+        return False
+    if numre & KENDTE_CVR:
+        return True
+    postnr = [p for p in re.findall(r"\b([1-9]\d{3}) [A-ZÆØÅ][a-zæøå]{2,}", text) if not p.startswith(("19", "20"))]
+    return bool(postnr) and sum(p >= "5000" for p in postnr) * 2 > len(postnr)
+
+
 def find_site(f):
     for d, strict in candidates(f["navn"], f.get("email"), own_vej(f)):
         if not resolves(d):
@@ -195,7 +215,7 @@ def find_site(f):
             continue
         # sendt videre til et andet domæne (fx en administrator eller en anden forening): kræv navnet i titlen
         moved = urlparse(url).netloc.lower().removeprefix("www.") != d
-        if matches(html, f, strict or moved):
+        if matches(html, f, strict or moved) and not anden_forening(html, f):
             return url
     return None
 
@@ -236,7 +256,7 @@ def platform_site(f, platform):
             continue
         finally:
             _platform_last[platform] = time.time()
-        if r.status_code == 200 and platform_ok(r.text, f):
+        if r.status_code == 200 and platform_ok(r.text, f) and not anden_forening(r.text, f):
             return f"https://{s}.{host}/"
     return None
 
@@ -322,10 +342,15 @@ def main():
         o = old.get(c)
         if not o:
             return True
+        if o.get("uden_for"):  # ligger uden for området - kun administratoren har adresse her
+            return False
+        if o.get("kilde") == "arkiv" and o.get("site"):  # fundet via Common Crawl og koblet på CVR-nr./adresse: kan ikke gættes igen
+            return False
         if o.get("metode", 1) < METODE:  # nye gæt: prøv igen (fund på platformene beholdes)
             return not (o.get("site") and (".probo.dk" in o["site"] or ".boligforeningsweb.dk" in o["site"]))
         return not o.get("site") and not o.get("dublet_af") and (date.fromisoformat(today) - date.fromisoformat(o["tjekket"])).days >= RETRY_DAYS
 
+    KENDTE_CVR.update(cvr)
     todo = [c for c in cvr if due(c)][:args.limit]
     print(f"{len(cvr)} foreninger i CVR-udtræk, {len(todo)} skal undersøges")
     t0 = time.time()
@@ -360,7 +385,7 @@ def main():
     # Platformene køres parallelt (forskellige servere), men hver platform får kun ét kald ad gangen.
     def lane(platform):
         key = f"{platform}_tjekket"
-        q = [c for c in cvr if c in old and not old[c].get("site") and not old[c].get("dublet_af") and not old[c].get(key)][:args.probo]
+        q = [c for c in cvr if c in old and not old[c].get("site") and not old[c].get("dublet_af") and not old[c].get("uden_for") and not old[c].get(key)][:args.probo]
         print(f"{platform}: undersøger {len(q)} foreninger ...", flush=True)
         for i, c in enumerate(q, 1):
             if old[c].get("site"):  # fundet på en anden platform imens
