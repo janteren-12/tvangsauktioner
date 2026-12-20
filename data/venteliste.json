@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-19T11:55",
+"opdateret": "2026-12-20T12:02",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -5071,6 +5071,19 @@
 "ventetid_kilde": "skøn"
 },
 {
+"navn": "A/B Margrethehåbsparken",
+"cvr": "27177050",
+"site": "https://ab-margrethehabsparken.boligforeningsweb.dk/",
+"adresse": "Kornvej 16, 4000 Roskilde",
+"postnr": "4000",
+"by": "Roskilde",
+"landsdel": "Sjælland og øerne",
+"lat": 55.64281,
+"lng": 12.04279,
+"status": "lukket",
+"side": "https://ab-margrethehabsparken.boligforeningsweb.dk/interesseliste"
+},
+{
 "navn": "A/B Skovbæltet",
 "cvr": "29097208",
 "site": "http://abskovbaeltet.dk/DK.aspx",
@@ -5276,6 +5289,27 @@
 "lng": 11.98471,
 "status": "uklar",
 "side": "https://www.mollevangborup.dk/"
+},
+{
+"navn": "A/B Katrinelyst I",
+"cvr": "29988234",
+"site": "https://ab-katrinelyst.boligforeningsweb.dk/",
+"adresse": "Storkens Kvarter 29, 4180 Sorø",
+"postnr": "4180",
+"by": "Sorø",
+"landsdel": "Sjælland og øerne",
+"lat": 55.45296,
+"lng": 11.54375,
+"status": "aaben",
+"side": "https://ab-katrinelyst.boligforeningsweb.dk/venteliste",
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/QVyTwtxvTAKjL8g6iyJoTJ9bWbOC4FP9",
+"mail": null,
+"gebyr": 150,
+"aarlig": true,
+"antal": null,
+"m2_min": 95,
+"m2_max": 95
 },
 {
 "navn": "Andelsboligforeningen Frederiksberg Have",

@@ -4110,5 +4110,22 @@
 "aarlig": true,
 "bevis": "Brug dette link til opskrivning på venteliste Post til bestyrelsen .",
 "tjekket": "2026-12-19"
+},
+"https://ab-katrinelyst.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://ab-katrinelyst.boligforeningsweb.dk/venteliste",
+"m2_min": 95,
+"m2_max": 95,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/QVyTwtxvTAKjL8g6iyJoTJ9bWbOC4FP9",
+"gebyr": 150,
+"aarlig": true,
+"tjekket": "2026-12-20"
+},
+"https://ab-margrethehabsparken.boligforeningsweb.dk/": {
+"status": "lukket",
+"side": "https://ab-margrethehabsparken.boligforeningsweb.dk/interesseliste",
+"enheder": 28,
+"tjekket": "2026-12-20"
 }
 }
