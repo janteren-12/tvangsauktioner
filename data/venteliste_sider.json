@@ -4081,9 +4081,6 @@
 "https://abstrand.probo.dk/": {
 "tjekket": "2026-12-19"
 },
-"https://ab-hojen.boligforeningsweb.dk/": {
-"tjekket": "2026-12-19"
-},
 "https://ab-centrum.dk/": {
 "tjekket": "2026-12-19"
 },
@@ -4127,5 +4124,18 @@
 "side": "https://ab-margrethehabsparken.boligforeningsweb.dk/interesseliste",
 "enheder": 28,
 "tjekket": "2026-12-20"
+},
+"https://ab-svanedammen.boligforeningsweb.dk/": {
+"tjekket": "2026-12-21"
+},
+"https://ydunsparken.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://ydunsparken.boligforeningsweb.dk/interesseliste",
+"enheder": 13,
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/fbXVSjF5AiZNDk9veSOtDdI6XNLFeKho",
+"gebyr": null,
+"aarlig": false,
+"tjekket": "2026-12-21"
 }
 }

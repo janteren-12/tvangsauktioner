@@ -1305,7 +1305,7 @@
 "links": [
 "https://www.ab-bryggerparken.dk/andele-til-salg"
 ],
-"fundet": "2026-12-13"
+"fundet": "2026-12-21"
 },
 "https://brillerne.dk/": {
 "links": [],
@@ -4041,5 +4041,15 @@
 "https://abkornerupsgaard.probo.dk/55c9502c-b727-4864-a7ad-d19894396d95/"
 ],
 "fundet": "2026-12-20"
+},
+"https://ab-katrinelyst.boligforeningsweb.dk/": {
+"links": [
+"https://ab-katrinelyst.boligforeningsweb.dk/venteliste"
+],
+"fundet": "2026-12-21"
+},
+"https://ab-margrethehabsparken.boligforeningsweb.dk/": {
+"links": [],
+"fundet": "2026-12-21"
 }
 }

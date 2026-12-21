@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-20T12:02",
+"opdateret": "2026-12-21T14:24",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -5885,6 +5885,26 @@
 "m2_min": 105,
 "m2_max": 125,
 "enheder": 9
+},
+{
+"navn": "Andelsboligforening Ydunsparken",
+"cvr": "32240291",
+"site": "https://ydunsparken.boligforeningsweb.dk/",
+"adresse": "Bragesvej 13, 4873 Væggerløse",
+"postnr": "4873",
+"by": "Væggerløse",
+"landsdel": "Sjælland og øerne",
+"lat": 54.70629,
+"lng": 11.92975,
+"status": "aaben",
+"side": "https://ydunsparken.boligforeningsweb.dk/interesseliste",
+"metode": "online",
+"link": "https://app.boligforeningsweb.dk/w/fbXVSjF5AiZNDk9veSOtDdI6XNLFeKho",
+"mail": null,
+"gebyr": null,
+"aarlig": false,
+"antal": null,
+"enheder": 13
 },
 {
 "navn": "Andelsboligforeningen Gartnerhaven",
