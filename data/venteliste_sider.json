@@ -4137,5 +4137,30 @@
 "gebyr": null,
 "aarlig": false,
 "tjekket": "2026-12-21"
+},
+"https://andelsboligforeningen-borreparken.boligforeningsweb.dk/": {
+"status": "uklar",
+"side": "https://andelsboligforeningen-borreparken.boligforeningsweb.dk/",
+"enheder": 18,
+"tjekket": "2026-12-22"
+},
+"https://andelsboligforeningen-duevang.boligforeningsweb.dk/": {
+"status": "aaben",
+"side": "https://andelsboligforeningen-duevang.boligforeningsweb.dk/interesseliste",
+"enheder": 22,
+"salg_aar": 1.5,
+"metode": "mail",
+"mail": "andelsboligforeningen.duevang@gmail.com",
+"link": "https://andelsboligforeningen-duevang.boligforeningsweb.dk/interesseliste",
+"gebyr": 300,
+"aarlig": true,
+"bevis": "Når vi har modtaget jeres ansøgning vil vi vende tilbage med om I kan optages på vores interesseliste Andelsboligforeningen DUEVANG 4632 Bjæverskov Danmark CVR:",
+"tjekket": "2026-12-22"
+},
+"https://andelsboligforeningen-granparken.boligforeningsweb.dk/": {
+"tjekket": "2026-12-22"
+},
+"https://ab-hojen.boligforeningsweb.dk/": {
+"tjekket": "2026-12-22"
 }
 }

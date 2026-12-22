@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-21T14:24",
+"opdateret": "2026-12-22T13:54",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -5474,6 +5474,19 @@
 "enheder": 24
 },
 {
+"navn": "Andelsboligforeningen BORREPARKEN",
+"cvr": "30866002",
+"site": "https://andelsboligforeningen-borreparken.boligforeningsweb.dk/",
+"adresse": "Borreparken 8, 4270 Høng",
+"postnr": "4270",
+"by": "Høng",
+"landsdel": "Sjælland og øerne",
+"lat": 55.51281,
+"lng": 11.30337,
+"status": "uklar",
+"side": "https://andelsboligforeningen-borreparken.boligforeningsweb.dk/"
+},
+{
 "navn": "Andelsboligforeningen Langeås",
 "cvr": "32518621",
 "site": "https://langeaas.dk/",
@@ -5670,7 +5683,7 @@
 },
 {
 "navn": "Andelsboligforeningen Hegnet",
-"cvr": "29566666",
+"cvr": "31962129",
 "site": "https://andelsboligforeningen-hegnet.boligforeningsweb.dk/",
 "adresse": "Strædet 16, Lellinge, 4600 Køge",
 "postnr": "4600",
@@ -5713,6 +5726,27 @@
 "m2_min": 60,
 "m2_max": 60,
 "enheder": 14
+},
+{
+"navn": "Andelsboligforeningen DUEVANG",
+"cvr": "32876080",
+"site": "https://andelsboligforeningen-duevang.boligforeningsweb.dk/",
+"adresse": "Duevang 15, 4632 Bjæverskov",
+"postnr": "4632",
+"by": "Bjæverskov",
+"landsdel": "Sjælland og øerne",
+"lat": 55.46075,
+"lng": 12.03911,
+"status": "aaben",
+"side": "https://andelsboligforeningen-duevang.boligforeningsweb.dk/interesseliste",
+"metode": "mail",
+"link": "https://andelsboligforeningen-duevang.boligforeningsweb.dk/interesseliste",
+"mail": "andelsboligforeningen.duevang@gmail.com",
+"gebyr": 300,
+"aarlig": true,
+"antal": null,
+"enheder": 22,
+"salg_aar": 1.5
 },
 {
 "navn": "Andelsboligforening Solbærvænget",
