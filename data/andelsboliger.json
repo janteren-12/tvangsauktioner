@@ -16,9 +16,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ee3d98848ea33cccca41d1ee5fd2a027b7491f36",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -38,9 +38,9 @@
 "by": "",
 "landsdel": null,
 "hash": "a29add14442adf3f9b963f3eafd1b9a057188df1",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -60,9 +60,9 @@
 "landsdel": "Sjælland og øerne",
 "hash": "c6478ee49949e4bc7c0b015a4b66a9bc305a8a90",
 "til_salg_siden": "2026-11-29",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "aendret": "2026-12-22",
 "opslag": false
@@ -83,9 +83,9 @@
 "by": "",
 "landsdel": null,
 "hash": "33b003ef92fd350d2ce02181c25404d45ab96b46",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -106,9 +106,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "e7c0028cbbb82c53a9646af0c442f54cd571dc8e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -128,9 +128,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "dd6d9bf61fc49aa41965b61f1644fb761df138c0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -150,9 +150,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "a69290bf7ea8b5bb54d4a90524d8fc4b34290381",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -172,9 +172,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "6abfc0ccd04216233ca50e8eb8c58afad13dbfaa",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -194,9 +194,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "d62bb0c208e05ef8b716b5c755ad8a7e8db09975",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -216,32 +216,33 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "388a0199d400255b07ea25bcabffaaeba70907ee",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
 "status": "uklar",
 "opslag": false,
 "pris": null,
-"areal": 83,
+"areal": null,
 "vaerelser": null,
 "ydelse": null,
 "id": "https://ab-soeparken.dk/andelsbolig-kob-salg/",
 "url": "https://ab-soeparken.dk/andelsbolig-kob-salg/",
-"titel": "Andelsbolig Køb og Salg - AB Søparken | Handel trin for trin",
+"titel": "One moment, please...",
 "forening": "A/B Andelsboligforeningen Søparken",
 "cvr": "31971659",
 "site": "https://ab-soeparken.dk/",
 "postnr": "",
 "by": "",
 "landsdel": null,
-"hash": "48717084bc02a27ccf736148c092628c3ada9f3d",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-11"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-11",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -260,9 +261,9 @@
 "by": "Frederiksværk",
 "landsdel": "Nordsjælland",
 "hash": "344de4f92ac6a9d1560dfa7a95b042791e03d6a0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -282,9 +283,9 @@
 "by": "",
 "landsdel": null,
 "hash": "b95bcf515d2ef198e011b4b6d002f90a9c4adb5f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -303,9 +304,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "9dd7d87f72f6abb7f02ddfff27ff1149f8064544",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -326,9 +327,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "b6c5e020d2f46ccda91bca211b96715370e90390",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -348,9 +349,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "8e493966623bb1fe1505e4ce918d98886b3e550d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -371,9 +372,9 @@
 "landsdel": "Sjælland og øerne",
 "hash": "a0e509e87bcf42824937852f0caeab3536373497",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -393,9 +394,9 @@
 "by": "",
 "landsdel": null,
 "hash": "4c2fba8593738d41479b51baa15aed945d8bb024",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -415,9 +416,9 @@
 "by": "Søborg",
 "landsdel": "København og omegn",
 "hash": "5ab0d6daab4609218c5c4a8835efb950c03714e9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -437,9 +438,9 @@
 "by": "Tølløse",
 "landsdel": "Sjælland og øerne",
 "hash": "62f34a6f370c5ecf7e69819d133d0b596a43a504",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -459,9 +460,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "5176d7761a55ff06c982cfbc83e03598c19899e5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -481,9 +482,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "4bb68be98ff912b1a16e00b72e84991ecebda9c7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -502,9 +503,9 @@
 "by": "Ishøj",
 "landsdel": "København og omegn",
 "hash": "7667fca49fada3f78fa7148f43bfca1e7a958fbb",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": true,
 "til_salg_siden": "2026-12-11"
@@ -572,9 +573,9 @@
 "by": "Ishøj",
 "landsdel": "København og omegn",
 "hash": "24b7ae1de962f6af53e4a9b7d7234d28dcc92131",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -594,9 +595,9 @@
 "landsdel": "København og omegn",
 "hash": "579e8e80916d3173ccd95f56f54bdec83fcc8723",
 "til_salg_siden": "2026-11-29",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -617,9 +618,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c42be4ad8c5a621494522df13f9ae9b3a97f2845",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -640,9 +641,9 @@
 "by": "",
 "landsdel": null,
 "hash": "71dc604a90025500edfd55672b6cc20ef50f2c9b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -662,9 +663,9 @@
 "by": "",
 "landsdel": null,
 "hash": "74a66c43ac21c840e25451d11201b7cb2f754f86",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -684,9 +685,9 @@
 "by": "",
 "landsdel": null,
 "hash": "3cec27380060cb889882433e93c479179b7818d1",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -705,9 +706,9 @@
 "by": "Brønshøj",
 "landsdel": "København og omegn",
 "hash": "fcfc2ee9789370cb2ce0aee419a84a9fc039c17a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -728,9 +729,9 @@
 "by": "Brønshøj",
 "landsdel": "København og omegn",
 "hash": "e180833971b0989a9e038e452a6d9d08c55b5f2e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -751,7 +752,7 @@
 "landsdel": null,
 "hash": "7002eee431d0a72372242f0f164dda6cf2d4b519",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -772,9 +773,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "9653c25ed231bf05788d4096d48d5d1c64cecb3d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -785,19 +786,20 @@
 "ydelse": null,
 "id": "https://ep5.dk/index.php/salg-af-lejlighed/",
 "url": "https://ep5.dk/index.php/salg-af-lejlighed/",
-"titel": "Salg af lejlighed – A/B Enighedens Park 5",
+"titel": "One moment, please...",
 "forening": "A/B Enighedens Park 5",
 "cvr": "30012569",
 "site": "https://ep5.dk/",
 "postnr": "",
 "by": "",
 "landsdel": null,
-"hash": "bcf48df012936458a89adcad1b50831ad9e28e2e",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
-"opslag": false
+"opslag": false,
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -808,18 +810,19 @@
 "ydelse": null,
 "id": "https://ep5.dk/index.php/venteliste/",
 "url": "https://ep5.dk/index.php/venteliste/",
-"titel": "Venteliste – A/B Enighedens Park 5",
+"titel": "One moment, please...",
 "forening": "A/B Enighedens Park 5",
 "cvr": "30012569",
 "site": "https://ep5.dk/",
 "postnr": "",
 "by": "",
 "landsdel": null,
-"hash": "16b60b1aa3c61404975685dfedef8075b520b56d",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-11"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-11",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -838,9 +841,9 @@
 "by": "",
 "landsdel": null,
 "hash": "d7910e33220986afc185545c7577ab2273472c81",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -859,9 +862,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "7a782394aafa1db03bbd26bcc98e0506aebe33ea",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -882,9 +885,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "50235bc205f45b0b5ee5cc213487ebc3cea3d8b4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -904,9 +907,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f2a63f6265b2ab6717e5bed2a74811079e8b20a6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-19"
 },
 {
@@ -925,9 +928,9 @@
 "by": "Holbæk",
 "landsdel": "Sjælland og øerne",
 "hash": "5c653cce54c02f3efc2f081fb578848df1b83414",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -948,9 +951,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "d822840ec945278c879dcaf90d728499c4fa7bf8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -970,9 +973,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "2b65f82175a5c992bb302f8d221fb0624685d9ba",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -992,9 +995,9 @@
 "by": "",
 "landsdel": "København og omegn",
 "hash": "4d58b001183c27f5f0ac2f89d25aefb609dffe47",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1013,9 +1016,9 @@
 "by": "Kastrup",
 "landsdel": "København og omegn",
 "hash": "a35dc729738b246afbd81e295c200f273f161045",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -1036,9 +1039,9 @@
 "by": "Kastrup",
 "landsdel": "København og omegn",
 "hash": "668ad2947b2254d257f0cf76a8858d45f5a94743",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1059,9 +1062,9 @@
 "landsdel": null,
 "hash": "e2c93e8a2bbf9826e5d4efcbe32c53e597657d38",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1081,9 +1084,9 @@
 "by": "",
 "landsdel": null,
 "hash": "06638f51ce99311eeea67002c53ad8dae8b0b675",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1103,9 +1106,9 @@
 "by": "",
 "landsdel": null,
 "hash": "d1bea44d19adfeebd7624068ed32d224b1dd79e4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1125,9 +1128,9 @@
 "by": "Rødovre",
 "landsdel": "København og omegn",
 "hash": "edd930f634f187ade09126a55b80417c154d26b7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1169,9 +1172,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c80c86e146ef86d8b95540016c04fe2dfa0e842b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -1192,9 +1195,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c2e78a2f53936e88497e797b1e7f507bed935c16",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1214,9 +1217,9 @@
 "by": "",
 "landsdel": null,
 "hash": "32ae5b535b8fa9eaee791e4472301c271778bcb6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1236,9 +1239,9 @@
 "by": "Rønne",
 "landsdel": "Bornholm",
 "hash": "b55559f7d1080f34b1ad1dc7068619b1d429f7eb",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1258,9 +1261,9 @@
 "by": "",
 "landsdel": null,
 "hash": "2251400cf1253835e3c53c057f251c556fb13fd0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1280,9 +1283,9 @@
 "by": "",
 "landsdel": null,
 "hash": "a3688401b7836aae0a28e08bfa2f711d035cc20c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1303,7 +1306,7 @@
 "landsdel": "København og omegn",
 "hash": "915ab37c10575bbda642e4c35bf6beb643ac5be5",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-21"
@@ -1325,9 +1328,9 @@
 "by": "",
 "landsdel": null,
 "hash": "08847ec0851834d1b5b8ec0f3b17bc5316d1e2a6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1347,9 +1350,9 @@
 "by": "",
 "landsdel": null,
 "hash": "1f3e70061422c690297913758630c28d72f8a7d2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1369,9 +1372,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "84734f64bb8341b40f8b50e6692bca095f95dfec",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1391,9 +1394,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "5aead395548e2c5187aa11f886617b16cbf47294",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1413,9 +1416,9 @@
 "by": "",
 "landsdel": null,
 "hash": "6683c85c307506f52934bef7978c0f930078b151",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1435,32 +1438,10 @@
 "by": "",
 "landsdel": "København og omegn",
 "hash": "37a7087518241eb8343b7ddcb46c1225eca6528f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
-},
-{
-"status": "ingen",
-"opslag": false,
-"pris": null,
-"areal": null,
-"vaerelser": null,
-"ydelse": null,
-"id": "https://ab-hojen.boligforeningsweb.dk/andel-til-salg",
-"url": "https://ab-hojen.boligforeningsweb.dk/andel-til-salg",
-"titel": "Andel til salg | A/B Højen I",
-"forening": "A/B Højen",
-"cvr": "31522692",
-"site": "https://ab-hojen.boligforeningsweb.dk/",
-"postnr": "",
-"by": "",
-"landsdel": null,
-"hash": "7e9a7fe57821a482c0a2900159df6a8642d514e4",
-"tjekket": "2026-12-21",
-"paa_sitet": false,
-"sidst_set": "2026-12-21",
-"foerst_set": "2026-12-20"
 },
 {
 "status": "ingen",
@@ -1479,9 +1460,9 @@
 "by": "Slagelse",
 "landsdel": "Sjælland og øerne",
 "hash": "7e9a7fe57821a482c0a2900159df6a8642d514e4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1523,9 +1504,9 @@
 "by": "",
 "landsdel": null,
 "hash": "583d207305d9a19e02ce140e1668018b63a70abf",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1545,9 +1526,9 @@
 "by": "",
 "landsdel": null,
 "hash": "94b8850890ca281c0527b8c4cf030ced0c065774",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1567,9 +1548,9 @@
 "by": "",
 "landsdel": null,
 "hash": "e6d2ef155d680fd3859236c35f50170b0096f149",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1589,9 +1570,9 @@
 "by": "Sorø",
 "landsdel": "Sjælland og øerne",
 "hash": "eb4bbb8696c9f77655840be7ec79ee3243c8ca02",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-21"
 },
 {
@@ -1611,9 +1592,9 @@
 "by": "",
 "landsdel": "København og omegn",
 "hash": "e569f79cb94826a110b3281c5ecd138fc0e26128",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1633,9 +1614,9 @@
 "by": "Føllenslev",
 "landsdel": "Sjælland og øerne",
 "hash": "37618665badabe2acbe0978e192fd4691ad7778f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1655,9 +1636,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ff2d291a60d0ee92b1bf641887aa2ff1161f514a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1677,9 +1658,9 @@
 "by": "",
 "landsdel": "København og omegn",
 "hash": "3fa3a85262150e2bb57d06edf933e3c3cf64dc5c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1691,18 +1672,19 @@
 "ydelse": null,
 "id": "https://www.abl1926.dk/ekstern-venteliste/",
 "url": "https://www.abl1926.dk/ekstern-venteliste/",
-"titel": "Venteliste – A/B Lersøgaard",
+"titel": "One moment, please...",
 "forening": "A/B Lersøgaard",
 "cvr": null,
 "site": "https://www.abl1926.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "b9dc7ec029dfff2a6ec7f942e5cc12b988f055e3",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-13"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-13",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -1713,18 +1695,19 @@
 "ydelse": null,
 "id": "https://www.abl1926.dk/tjekliste-inden-salg-af-lejlighed/",
 "url": "https://www.abl1926.dk/tjekliste-inden-salg-af-lejlighed/",
-"titel": "Tjekliste inden salg af lejlighed – A/B Lersøgaard",
+"titel": "One moment, please...",
 "forening": "A/B Lersøgaard",
 "cvr": null,
 "site": "https://www.abl1926.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "53deb6d6f8bd4eafba7ce2597cbf97728a8c37d8",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-13"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-13",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -1743,9 +1726,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f98dbf7c86db2a1fb96e67e27b43e5e1316f0b7f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1765,9 +1748,9 @@
 "by": "",
 "landsdel": null,
 "hash": "0b091c0ffd38cb4334d3e0848e7695ef5a1899e3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1787,9 +1770,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "1c292ebd9a9f19ae56d1b42c079d345e56902ff9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1809,9 +1792,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "9a3aeb9d487a2b35c9265672e8324c5a73f7ae45",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1831,9 +1814,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "d61eeb3df26cafa5aa3f5092f03a22c0d6c2ffba",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -1853,9 +1836,9 @@
 "by": "",
 "landsdel": null,
 "hash": "87cd522764297f508b8aea25e1ec1030b44faaf5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1875,9 +1858,9 @@
 "by": "Køge",
 "landsdel": "Sjælland og øerne",
 "hash": "dc4c97a8062866bb44bc3cac78fbbfc174be9a83",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -1898,7 +1881,7 @@
 "landsdel": null,
 "hash": "105928ca7a0e010551d58688719eab479f837b6e",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -1920,7 +1903,7 @@
 "landsdel": null,
 "hash": "347a9e84710b802f738f35584898fdf9e8eb0584",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -1942,7 +1925,7 @@
 "landsdel": null,
 "hash": "160d8a28ad6457237b91d9ad0f88f2d11fe34cf6",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -1964,7 +1947,7 @@
 "landsdel": null,
 "hash": "b063a6159c9e46fed5b61e738fd798aba25dacec",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -1985,9 +1968,9 @@
 "by": "København NV",
 "landsdel": "København og omegn",
 "hash": "a4eddeb39fbe8d7a44d7abeb38e40ab2a5ceb18e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2007,9 +1990,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "5de13ebd15ba431f188011c4f6094726d7c7797d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2029,9 +2012,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "2b6cb8d4187f266570a739f037b7648d19288c58",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2051,9 +2034,9 @@
 "by": "",
 "landsdel": null,
 "hash": "cebd15ea41824c0b65df171acfa872a1a4a6c4a6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2073,9 +2056,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "f3b470dda3a9d0a2a29a26118faa957759f1d904",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -2096,9 +2079,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "1e652a946ed98134c01ddef46c3f446cfd2ed85b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2118,9 +2101,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "1e652a946ed98134c01ddef46c3f446cfd2ed85b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2140,9 +2123,9 @@
 "by": "Albertslund",
 "landsdel": "København og omegn",
 "hash": "4b0c397097a223b8ef7d6e809f94b6d6559b98ca",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-21"
 },
@@ -2163,9 +2146,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "886dc2053410ac7ffd0474184b75f07bcfa2c5c3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2185,9 +2168,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "886dc2053410ac7ffd0474184b75f07bcfa2c5c3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2207,9 +2190,9 @@
 "by": "Nivå",
 "landsdel": "København og omegn",
 "hash": "3163aa188c5c8d16579e59251ba213349c29c3e9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2228,9 +2211,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "868579a4a4a54c4133b874aaf0822d6b5a14ab6a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -2251,9 +2234,9 @@
 "by": "Glostrup",
 "landsdel": "København og omegn",
 "hash": "6f9f7cfc8f7d5911cf809d2ef6d2683187c8982e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2273,9 +2256,9 @@
 "by": "",
 "landsdel": null,
 "hash": "6e25ec43b69bf696d135d65a7f85b3caae747dce",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2295,9 +2278,9 @@
 "by": "",
 "landsdel": null,
 "hash": "86c4ed8fa5f5889b9026eb99f2678d7c5fcbd82b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2317,9 +2300,9 @@
 "by": "",
 "landsdel": null,
 "hash": "22c3102dd1e67faea6fabe8ff911de0d3b3fc707",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2338,9 +2321,9 @@
 "by": "",
 "landsdel": null,
 "hash": "fb2c766dda1a9452712ad5e7ac67ff4dd05f42ac",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -2361,9 +2344,9 @@
 "by": "",
 "landsdel": null,
 "hash": "0174b298d9cb9d74e116e1b71275b5a7e6ebea41",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2382,9 +2365,9 @@
 "by": "Frederiksberg C",
 "landsdel": "København og omegn",
 "hash": "304894ce3ee37504edb6b27e9d7966d1787327d2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -2405,9 +2388,9 @@
 "by": "",
 "landsdel": null,
 "hash": "7a7df8b9eb02c88635515d102e250ed8bf8e1bb4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2427,9 +2410,9 @@
 "by": "Birkerød",
 "landsdel": "Nordsjælland",
 "hash": "a5d3521731042fd221726771c66c615fbe0da086",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2450,7 +2433,7 @@
 "landsdel": null,
 "hash": "1096561ab63194530e79a0d19d4a6cdc0e73cca1",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -2471,7 +2454,7 @@
 "landsdel": null,
 "hash": "383f546501dca6ba59a487bc011d3be31ac9c26d",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-11-29",
 "opslag": false
@@ -2516,7 +2499,7 @@
 "landsdel": null,
 "hash": "bcdc337fed99f9d861610677047e79b949fd2578",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-11"
 },
@@ -2536,9 +2519,9 @@
 "by": "",
 "landsdel": null,
 "hash": "9d42e172a72c25b1322d0efe080d39e5ff4cbac0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -2583,9 +2566,9 @@
 "landsdel": "København og omegn",
 "hash": "265b9e876a10ae08e4ccefee643b801fc2df3dd1",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2606,9 +2589,9 @@
 "landsdel": "København og omegn",
 "hash": "8defebf7629a340b786daf938d2068ec02b017c3",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2628,9 +2611,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "ee178ff9a863d34d2f447b9bd6486fb81646b4ed",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2650,9 +2633,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "ff3700cbdf424c4cc23e0d5735dd5c08dddd99b6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2673,9 +2656,9 @@
 "landsdel": "København og omegn",
 "hash": "09e6f909d08400d821a91596946f891ea83bb0a8",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2696,9 +2679,9 @@
 "landsdel": "København og omegn",
 "hash": "ff957b81bdd2ef6549ad70313141bc4722d622bc",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2718,9 +2701,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "aa683e95cedc8934c82b9e000936fb862fdbb06b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2740,9 +2723,9 @@
 "by": "Slangerup",
 "landsdel": "Nordsjælland",
 "hash": "365bf06c758a9b578a4e5872123aaf77ada10dee",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2762,9 +2745,9 @@
 "by": "",
 "landsdel": null,
 "hash": "748bc84db16b03f3c7289c1112bddac96daac3b6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2784,9 +2767,9 @@
 "by": "",
 "landsdel": null,
 "hash": "aab08e3c928192ef007dc293b121f0bb013d2e33",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2807,7 +2790,7 @@
 "landsdel": "København og omegn",
 "hash": "732833b49dfc35c3b89e84441700653818abf2c8",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -2829,7 +2812,7 @@
 "landsdel": "København og omegn",
 "hash": "732833b49dfc35c3b89e84441700653818abf2c8",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -2850,9 +2833,9 @@
 "by": "Skovlunde",
 "landsdel": "København og omegn",
 "hash": "39332663f390746bad107587f023a2e0e3180ac5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -2873,9 +2856,9 @@
 "landsdel": null,
 "hash": "af9ebd6470f937618ebd38f77a530043825a1fb7",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2895,9 +2878,9 @@
 "by": "",
 "landsdel": null,
 "hash": "7ac8df297b0baa6ff5a2df83add8a87188cf7c5e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2917,9 +2900,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "6a8addb5cc9367d5eed5ad3b271f6c7de9310947",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2940,7 +2923,7 @@
 "landsdel": null,
 "hash": "04e2089ce628e3d0271f08bc9cd29e2364a3320e",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -2961,9 +2944,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "7298fe72ed00b3b9ba8afbc74e6d8f25bf89df3b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -2982,9 +2965,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "52102a707c524fedbe0526cf46a3a09607eb886e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3004,9 +2987,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "6f2586392c73023db38b54099b53311018bc94f6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3026,9 +3009,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "ec619425d8ebd0c47213cfd0158c769b7d415a71",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3093,9 +3076,9 @@
 "by": "",
 "landsdel": null,
 "hash": "9691a273b2de8d3cf2e9d5b89594cff56246d89a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3115,9 +3098,9 @@
 "by": "",
 "landsdel": null,
 "hash": "8751202f8d1a5a0992beea20e663ec33aea9520d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3137,9 +3120,9 @@
 "by": "",
 "landsdel": null,
 "hash": "358a646c3c8d6fa0baaac545b30999636ba8df9b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3160,9 +3143,9 @@
 "landsdel": null,
 "hash": "ab7967752412703a0a3061bd9164a5765a892e0c",
 "til_salg_siden": "2026-12-11",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3183,9 +3166,9 @@
 "landsdel": null,
 "hash": "cad813072108234697af6771290dc200467a8b1a",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3227,9 +3210,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "fcf25fb3a08a7e730b9ce023bed9327b1dc83483",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3250,9 +3233,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "fb4f08809f69718dcb54d402d950c9a0b65f5f54",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3273,9 +3256,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "fb4f08809f69718dcb54d402d950c9a0b65f5f54",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3296,9 +3279,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "34cd0863b7f2b5d233639ec0daadacedf3e54aab",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3319,9 +3302,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "34cd0863b7f2b5d233639ec0daadacedf3e54aab",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3342,9 +3325,9 @@
 "by": "",
 "landsdel": null,
 "hash": "fcba1aab904b6c118355a240c202ff81b9c79803",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3364,9 +3347,9 @@
 "by": "",
 "landsdel": null,
 "hash": "0b71f08bb3b556a7c175bb0ad87eb2345d6a9818",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3386,9 +3369,9 @@
 "by": "",
 "landsdel": null,
 "hash": "8f3b0006e2098c89b957b785fbb02a72ac440efb",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3408,9 +3391,9 @@
 "by": "",
 "landsdel": null,
 "hash": "6ac82bec3a0aaae4504445e5aeccc8d46d9c269a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3430,9 +3413,9 @@
 "by": "Køge",
 "landsdel": "Sjælland og øerne",
 "hash": "7e36ef6dfb6e2aebf9c7134f17de22d286751062",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3452,9 +3435,9 @@
 "by": "",
 "landsdel": null,
 "hash": "5f470f357d4a7859586c65363905010e191fe0f4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3475,9 +3458,9 @@
 "by": "",
 "landsdel": null,
 "hash": "8cf6f71bec898218846a29503432a288cb309830",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3497,9 +3480,9 @@
 "by": "",
 "landsdel": null,
 "hash": "81a80f670c4a5db520be6a18f04233dd12a4861b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -3519,9 +3502,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "49f32b064e1d866a08a82c2afac1b79ce941f14d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3542,9 +3525,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c25a4550c047f8105f966db3c53b5a9078d67a2d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3564,9 +3547,9 @@
 "by": "København NV",
 "landsdel": "København og omegn",
 "hash": "32adf62fcb091f4dfceb25bba2dfe54ef4899373",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3586,9 +3569,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f8e2ac45d718692844f84e1bf58e4419adc18a0c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3607,9 +3590,9 @@
 "by": "",
 "landsdel": null,
 "hash": "2e4fe003df01225a3faaa5f424aa5fcc1adfd1ff",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3628,13 +3611,13 @@
 "postnr": "",
 "by": "",
 "landsdel": null,
-"hash": "cc39a1e4c998c1291cfe99eb32fe96bf496c2ed2",
-"tjekket": "2026-12-22",
+"hash": "3ded44c80c0d977e058d75b965152efbe17b327d",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false,
-"aendret": "2026-12-20"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -3653,9 +3636,9 @@
 "by": "",
 "landsdel": null,
 "hash": "1150ffc090259b1a380082eb7eef1e301cd301e6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3674,9 +3657,9 @@
 "by": "",
 "landsdel": null,
 "hash": "8ed4474626929bda50824625d28ca0629534229b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3696,9 +3679,9 @@
 "by": "",
 "landsdel": null,
 "hash": "09308a1295b4d3eaa747cdfd883773e13d6c9777",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3719,9 +3702,9 @@
 "by": "",
 "landsdel": null,
 "hash": "bb6cd242eda64fe2e2a837806725ac4d1b4b9f28",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3741,9 +3724,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "1e8a64bd37420230eaaa04587be769f9dbe2ca56",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3763,9 +3746,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "56dc5e35f745b59041ffd3d7a4c077576d9acbf4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3785,32 +3768,33 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "33ecbc43a2c931488882828bd4efa28c2d62852b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
 "status": "uklar",
 "opslag": false,
 "pris": null,
-"areal": 59,
-"vaerelser": 4,
+"areal": null,
+"vaerelser": null,
 "ydelse": null,
 "id": "https://udbygaard.dk/?page_id=446",
 "url": "https://udbygaard.dk/?page_id=446",
-"titel": "Venteliste | Velkommen til A/B Udbygård",
+"titel": "One moment, please...",
 "forening": "A/B UDBYGÅRD",
 "cvr": "19292444",
 "site": "https://udbygaard.dk/",
 "postnr": "",
 "by": "",
 "landsdel": null,
-"hash": "6ce0c365eb52edf83fda8a974a9bf125bee7bf43",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-13"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-13",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -3828,9 +3812,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "d7b39562ab6fc33f811e22fdc6364db96b7ff427",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -3851,9 +3835,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "2b59fb1d30a3efd257433fb627d139da5ed89f3a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3873,9 +3857,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "bc0eb2f473ef5c665703ff1fb6863a51163b646d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -3896,9 +3880,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "382c114bf25fac1c1ec7e60578430623fd914b75",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -3918,9 +3902,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "84f30548dee71616acabd666ce4a239c78275b16",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-22"
 },
@@ -3963,9 +3947,9 @@
 "by": "",
 "landsdel": null,
 "hash": "04144c3661548ca6252504f470e82f7753ad154b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -3985,9 +3969,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "bba245c93e54ce375e0d9b17fbbd2be4b6847af9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4007,9 +3991,9 @@
 "by": "",
 "landsdel": null,
 "hash": "86264f4a9679efe2422700509155c6d8ed45f7e2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4028,9 +4012,9 @@
 "by": "",
 "landsdel": null,
 "hash": "877bd0221f91337c1e906c770c1116239b17766f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -4050,9 +4034,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "333d312cd8393f7ce760e1e93877fb4daab4dbb6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -4073,9 +4057,9 @@
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
 "hash": "4220e11da00110279e1e60f70054f6908b57f5c3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4095,9 +4079,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "2bec10b8215a82d546d37153a5a551fdf95e7bc9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4117,9 +4101,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "aa6d436b9d9671a03148c6b6e3a21fa585d7becc",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4139,9 +4123,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "45d2a85d9e387fa8a9c4e0cc45ccf870b56bc505",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4161,9 +4145,9 @@
 "by": "",
 "landsdel": null,
 "hash": "5b849df5adbfa37cb9a73dc84efcba724eee96f3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4183,9 +4167,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "1888498be370e21ad25a2b61559ed0eeefb42622",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4205,9 +4189,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "9882e8011a7f27e389090422aeb43ed33d01d343",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4227,9 +4211,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "71dc604a90025500edfd55672b6cc20ef50f2c9b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4249,9 +4233,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "cc9130d49cba895f9cc8fdf337a274485575751c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4270,9 +4254,9 @@
 "by": "Høng",
 "landsdel": "Sjælland og øerne",
 "hash": "6f45462f36097d69958a9d44a4e51ecb9841f667",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -4293,9 +4277,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "ea7c5ef0107daac348ae256f54748153c75d12af",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4314,12 +4298,12 @@
 "postnr": "2500",
 "by": "Valby",
 "landsdel": "København og omegn",
-"hash": "eba22386db03bf066eaa7c82a603869516f5827f",
-"tjekket": "2026-12-22",
+"hash": "ea3bc5adc4fccdf3d1577d0285a5bbfb2a4d24bf",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
-"aendret": "2026-12-22"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -4337,12 +4321,12 @@
 "postnr": "2500",
 "by": "Valby",
 "landsdel": "København og omegn",
-"hash": "a5512207bed1efe3d0434cee39c90d270789e19c",
-"tjekket": "2026-12-22",
+"hash": "7fc6da24b5951a9b01ca7f087a8f980a1b1e8884",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
-"aendret": "2026-12-22"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -4360,12 +4344,12 @@
 "postnr": "2500",
 "by": "Valby",
 "landsdel": "København og omegn",
-"hash": "ed5fbf2f204134fe2c1c53e035e893384be37c81",
-"tjekket": "2026-12-22",
+"hash": "fa2c8229941a5779ac4936297bfa5effb1425081",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
-"aendret": "2026-12-22"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -4383,12 +4367,12 @@
 "postnr": "2500",
 "by": "Valby",
 "landsdel": "København og omegn",
-"hash": "a236661ce51bb6608a29c5d39752fdcd2122ed61",
-"tjekket": "2026-12-22",
+"hash": "a025e7fc4e60892f49f444d3a6eddc015a6eb661",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
-"aendret": "2026-12-22"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -4429,9 +4413,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "f5430a55a10eb0f739a80e8f054cc4d74bed6d9d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4451,9 +4435,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "36454316b147285340dc3f5ff4fe83c91e05e4db",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4473,9 +4457,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "886ceefbddf35b8a9e360bb336bcb0d70280dc17",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4495,9 +4479,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "886ceefbddf35b8a9e360bb336bcb0d70280dc17",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4509,18 +4493,19 @@
 "ydelse": null,
 "id": "https://ab-fa.dk/",
 "url": "https://ab-fa.dk/",
-"titel": "Frederiksberg Arbejderhjem – Venteliste og annoncer om salg",
+"titel": "One moment, please...",
 "forening": "AB Frederiksberg Arbejderhjem",
 "cvr": null,
 "site": "https://ab-fa.dk/",
 "postnr": "2000",
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
-"hash": "a8c7cace0a54b6ddde9494811f38ef93dca75ad4",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-13"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-13",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -4531,18 +4516,19 @@
 "ydelse": null,
 "id": "https://ab-fa.dk/ab-fa/",
 "url": "https://ab-fa.dk/ab-fa/",
-"titel": "Køb-salg-Frederiksberg-Arbejderhjem – Frederiksberg Arbejderhjem",
+"titel": "One moment, please...",
 "forening": "AB Frederiksberg Arbejderhjem",
 "cvr": null,
 "site": "https://ab-fa.dk/",
 "postnr": "2000",
 "by": "Frederiksberg",
 "landsdel": "København og omegn",
-"hash": "71dc604a90025500edfd55672b6cc20ef50f2c9b",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-13"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-13",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -4561,9 +4547,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "190029eea5a9623529dab3a62ac84eabfffacf8d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4583,9 +4569,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "57dc0fae7206bfc4337d081459e76ff333f2c596",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4605,9 +4591,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "1a4d896f6a544c028c13d932d7393a799d77423b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4649,9 +4635,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "aab1e17dbedc7f50d407d8a9e67ff8ea9c8abede",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4671,9 +4657,9 @@
 "by": "",
 "landsdel": null,
 "hash": "9549a94460bf9e1735d0c27e83c6fc958ed5c930",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4694,7 +4680,7 @@
 "landsdel": "København og omegn",
 "hash": "39eb26ebe936a279cf75c4a33565415d738d1a25",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -4716,7 +4702,7 @@
 "landsdel": "København og omegn",
 "hash": "e29ca4e405cf1db1dcd82e6e222efdbef8f6beb4",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -4738,7 +4724,7 @@
 "landsdel": "København og omegn",
 "hash": "50a802d17dffb79d8e76c87bc5ae53cb964f5339",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -4759,9 +4745,9 @@
 "by": "",
 "landsdel": null,
 "hash": "b090c2475368bdd781aff8002545e69c9fa9f223",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4781,9 +4767,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c62e48c5ce1d52312230acecbb9c92f3b9e318d7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4802,9 +4788,9 @@
 "by": "",
 "landsdel": null,
 "hash": "d575a4c89a216d20a6643aafbbd90045b0264ac7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "aendret": "2026-12-11",
 "opslag": false
@@ -4826,9 +4812,9 @@
 "by": "Viby Sjælland",
 "landsdel": "Sjælland og øerne",
 "hash": "795058c4af78c55655ed39c1d4db1881223f2fae",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4848,9 +4834,9 @@
 "by": "",
 "landsdel": null,
 "hash": "0aed8cd288c281d04a7eaad866f136aedf9449b8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -4871,7 +4857,7 @@
 "landsdel": null,
 "hash": "0ec3f6f76b50f9201eab9b6532b9a8490c4558de",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -4892,9 +4878,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "b1f8b4b080a167b77ea37a859baf08e215f4fcb2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4914,9 +4900,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "24afd6fb3ebd6364825d363202d69357108bcd66",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4936,9 +4922,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "83c0f8e82e71513649bc7b9dcdf15edaaca43e7e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -4957,9 +4943,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "0ec2f9e6af78bf68c720889471d8b42b20ea2dd0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -4980,9 +4966,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "23348df4feb930ee6572f1ae81ab59c6d4b89052",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5002,9 +4988,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "b5e84241952bbee0640f117f7f7546caf083dfe8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5024,9 +5010,9 @@
 "by": "",
 "landsdel": null,
 "hash": "77695565bb467128dd10c0f36f0dac10fc97d3c9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5046,9 +5032,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f0d4ec2b2e9dee3ebf05bdb696062fe83a7116f5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5069,9 +5055,9 @@
 "landsdel": null,
 "hash": "50bab3ad444ffb204537fe97f12c9b4320bd080d",
 "til_salg_siden": "2026-12-11",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5091,9 +5077,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "d6c2e15cca86d96e640b5304b61dac068630282b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-21"
 },
@@ -5114,9 +5100,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "85f2904bc3f04d63d70ac54b925ca90e91f3c8b8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5136,9 +5122,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "8309beeb137fc87efa855430f92f0f924760dbee",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-21"
 },
@@ -5160,9 +5146,9 @@
 "landsdel": "København og omegn",
 "hash": "3b115d586b4e55627e262ea68b6cf8326c945590",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5182,9 +5168,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "9a0b367d9468b86a1a5793b4652f637985af6ca5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5204,9 +5190,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "229a9beafaf7b52953c5422104054a14982b7839",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5226,9 +5212,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "18725abf0d07ae57b4483490e8313701ae30e28a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5248,9 +5234,9 @@
 "by": "",
 "landsdel": null,
 "hash": "1f9477f995924530c64c8895a7b5b394bb4986bc",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5270,9 +5256,9 @@
 "by": "",
 "landsdel": null,
 "hash": "171c1b8125d97b0eef5ef37a01b5a5031416e136",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-20"
 },
 {
@@ -5292,9 +5278,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "da83600e79601423e5321897af94e04dff030bd9",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5313,9 +5299,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ecb556d85b2f6eeb87b1aa80b06d9a2a6c1420a4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -5336,9 +5322,9 @@
 "by": "",
 "landsdel": null,
 "hash": "464f59d3ff923013c3068dafe9d5c1240c85e077",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -5359,9 +5345,9 @@
 "by": "",
 "landsdel": null,
 "hash": "bdeebc62e68e85991eddd5fa8cdc7a5c6f68b8a4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -5382,9 +5368,9 @@
 "by": "",
 "landsdel": null,
 "hash": "9fab06a9550947828fe40f2b9657a805825538ce",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -5405,9 +5391,9 @@
 "by": "",
 "landsdel": null,
 "hash": "df538af3d1f727d0739cd79982175046ae695b06",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -5428,9 +5414,9 @@
 "by": "",
 "landsdel": null,
 "hash": "d48a4933970439301053491abce648a2fac7e1e7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -5451,9 +5437,9 @@
 "by": "",
 "landsdel": null,
 "hash": "67a6021e0e3ce0b84b1655c23b0d9ef13a041260",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -5474,9 +5460,9 @@
 "by": "",
 "landsdel": null,
 "hash": "773c8aa80beed504a3ac6f1ece6d07b164150f39",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "aendret": "2026-12-19"
 },
@@ -5496,9 +5482,9 @@
 "by": "Nivå",
 "landsdel": "København og omegn",
 "hash": "69110926d9594424f642f62cfb6f497b77721bd6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -5519,9 +5505,9 @@
 "by": "Nivå",
 "landsdel": "København og omegn",
 "hash": "f6f8783cbbf9148290f7133cfbae66cfe23f4b30",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5540,9 +5526,9 @@
 "by": "",
 "landsdel": null,
 "hash": "7713832cdf0700ec4e7b32e834fdf111caaf8d78",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -5563,9 +5549,9 @@
 "by": "",
 "landsdel": null,
 "hash": "3bc7c6685d9dc7cd52b97748446eefe644694e5d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5584,9 +5570,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "936f8508d15c100030d067cb5d48a4f99ecf3a1d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": true,
 "til_salg_siden": "2026-12-11"
@@ -5607,9 +5593,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "00be5a32d325f81495168f6cbafab79ffd23c4af",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -5630,9 +5616,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "83ba1b0c32a0928b80f2903a38014bfbcfecab06",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5652,9 +5638,9 @@
 "by": "København NV",
 "landsdel": "København og omegn",
 "hash": "cc14df046f19dd1f22e755f2dc78808c08b1ea01",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5674,9 +5660,9 @@
 "by": "København NV",
 "landsdel": "København og omegn",
 "hash": "f8410cee4e086e01c6347f33401a643930643ff4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5696,9 +5682,9 @@
 "by": "",
 "landsdel": null,
 "hash": "954e309fd1dee6abd0e502cbfa01fcd585141e0a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5718,9 +5704,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "0c20a5a4f27da4000dc990f257d23c5843ef6c91",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5740,9 +5726,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "9e33b71f02e90831839fa32247fb46805594d929",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5754,18 +5740,19 @@
 "ydelse": null,
 "id": "https://sallim.dk/kob-og-salg/",
 "url": "https://sallim.dk/kob-og-salg/",
-"titel": "Køb og salg – A/B Sallim",
+"titel": "One moment, please...",
 "forening": "ANDELSBOLIGFORENINGEN SALLIM",
 "cvr": "21998516",
 "site": "https://sallim.dk/",
 "postnr": "",
 "by": "",
 "landsdel": null,
-"hash": "66e86413749e6b5507e563f99fb8e7d7c30fde14",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-13"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-13",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -5784,9 +5771,9 @@
 "by": "",
 "landsdel": null,
 "hash": "af3066590f5759c09ce1ea091bd92ed50776fcfe",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5806,9 +5793,9 @@
 "by": "Snekkersten",
 "landsdel": "Nordsjælland",
 "hash": "dca72a29f6ddb9e750b579be35ece950699063aa",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5828,9 +5815,9 @@
 "by": "Snekkersten",
 "landsdel": "Nordsjælland",
 "hash": "e721dd7f5c49a3f00b0a69bbc3ecb734d7731818",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5850,9 +5837,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c486e65404460f24174c9e335ba21f73b4b1fab6",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5873,9 +5860,9 @@
 "landsdel": "København og omegn",
 "hash": "700157e36fcf57a733d04d2632c6e814bf2a03ee",
 "til_salg_siden": "2026-12-11",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -5917,9 +5904,9 @@
 "by": "Rødovre",
 "landsdel": "København og omegn",
 "hash": "2913b76d8652cc9b52a011c01d8e5f82aea6afc5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5939,9 +5926,9 @@
 "by": "",
 "landsdel": null,
 "hash": "a0e7abc3c233793de44099a05a770bc2f09c888c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5961,9 +5948,9 @@
 "by": "",
 "landsdel": null,
 "hash": "a0e7abc3c233793de44099a05a770bc2f09c888c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -5983,9 +5970,9 @@
 "by": "",
 "landsdel": null,
 "hash": "36878de73314fc47ca7615fca5dbfbeb540c4abf",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6005,9 +5992,9 @@
 "by": "",
 "landsdel": null,
 "hash": "e2f0bd44ae535f9db115cdf6cc18c2f232a8c1ad",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6027,9 +6014,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "994bba8e2612f3943da4b0d6928636ef3c319f93",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6049,9 +6036,9 @@
 "by": "",
 "landsdel": null,
 "hash": "aadb599797ef7877a3bc12633a793e6817360859",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6071,9 +6058,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "81373668513e24c530b2bcbda2f0f5d79cac79db",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6093,9 +6080,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "da70d97baedbb69c1c43323b97bc772b19368918",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6115,9 +6102,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "5f1841b7d6e87abb930457bab57d38e506b654e2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6137,9 +6124,9 @@
 "landsdel": null,
 "hash": "c6cea7c168e6957ab7c0db954619e28e3ef4f451",
 "til_salg_siden": "2026-11-29",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -6160,9 +6147,9 @@
 "landsdel": "Nordsjælland",
 "hash": "4206df9b13e5d0398601366631f7fabe6a465c44",
 "til_salg_siden": "2026-12-11",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -6183,9 +6170,9 @@
 "by": "Frederikssund",
 "landsdel": "Nordsjælland",
 "hash": "dc991b796c77ec1b609ea0bdb66343a91545722f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6205,9 +6192,9 @@
 "by": "Frederikssund",
 "landsdel": "Nordsjælland",
 "hash": "ad71dcb0fe3892960a85cb62783bb20c8f435c61",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6227,9 +6214,9 @@
 "by": "Vanløse",
 "landsdel": "København og omegn",
 "hash": "66eedc49635361245681365aaf4b7d3163210cd2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6248,9 +6235,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f3956299506a2f71dfac64dd4419324b1215adf5",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -6271,9 +6258,9 @@
 "by": "Store Heddinge",
 "landsdel": "Sjælland og øerne",
 "hash": "7346ed9aea84e1d24839c10b8292faff3b4b3ed2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6316,9 +6303,9 @@
 "by": "Gentofte",
 "landsdel": "København og omegn",
 "hash": "8702c422bfe6075a9ab57278f92546c02d961ad3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6338,9 +6325,9 @@
 "by": "Gentofte",
 "landsdel": "København og omegn",
 "hash": "e80f89bb09d89ec8cef5351a459d09451f6bbf82",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6360,9 +6347,9 @@
 "by": "Gentofte",
 "landsdel": "København og omegn",
 "hash": "e80f89bb09d89ec8cef5351a459d09451f6bbf82",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6382,9 +6369,9 @@
 "by": "Albertslund",
 "landsdel": "København og omegn",
 "hash": "5c0167d2cef51065a40f3312b9b00fc8179d30fb",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6404,9 +6391,9 @@
 "by": "Albertslund",
 "landsdel": "København og omegn",
 "hash": "bafd98afa6dfeea6a35d54b6bb7f64a796f3f81e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6426,9 +6413,9 @@
 "by": "",
 "landsdel": null,
 "hash": "975ddffaf1a206e0f958b4533af873b683dd3c1a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6448,9 +6435,9 @@
 "by": "København S",
 "landsdel": "København og omegn",
 "hash": "a633e85f6016eb06382a82db675b8792d62b8c02",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6469,9 +6456,9 @@
 "by": "",
 "landsdel": null,
 "hash": "914add97c13d87b0d951e140a4db95f2125f0eec",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -6492,9 +6479,9 @@
 "by": "",
 "landsdel": null,
 "hash": "1e16a653d82e6047fd689fbae2a3e73c7dd6f2a4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6514,9 +6501,9 @@
 "by": "",
 "landsdel": null,
 "hash": "553e503d3ec37abc33c9efb87c5a3aab58e225cd",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6536,9 +6523,9 @@
 "by": "",
 "landsdel": null,
 "hash": "1f4936095fdde08e35e0ca809325343ecec459eb",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6558,9 +6545,9 @@
 "by": "",
 "landsdel": null,
 "hash": "b134fc19143c39567f13c2ffb4dcbf64b60a43d7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6580,9 +6567,9 @@
 "by": "",
 "landsdel": null,
 "hash": "29d823aa141591e3fc033de4359933ee96bd3d19",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6602,9 +6589,9 @@
 "by": "",
 "landsdel": null,
 "hash": "96768fe08d5344e898c741a3eb4eb4e7d05f2b65",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6624,9 +6611,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ea5336e978ef77b4dc325ed703e7bdca767831ba",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6646,9 +6633,9 @@
 "by": "",
 "landsdel": null,
 "hash": "660ba340e7940fbdc32db55625fc5d825213197c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13",
 "til_salg_siden": "2026-12-13"
 },
@@ -6669,9 +6656,9 @@
 "by": "",
 "landsdel": null,
 "hash": "2231f877d5066d8ff415837f614702dff08189b2",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6691,9 +6678,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f9c3d059f6c07d5837910576924a7d178e736b19",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6712,9 +6699,9 @@
 "by": "Frederikssund",
 "landsdel": "Nordsjælland",
 "hash": "ce50e5251a48eef7f71edbdec27bb60a745ed8c8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -6734,9 +6721,9 @@
 "by": "Helsinge",
 "landsdel": "Nordsjælland",
 "hash": "f6d7453f268206178022f9eed9cd8a489da364a3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -6756,9 +6743,9 @@
 "by": "Ishøj",
 "landsdel": "København og omegn",
 "hash": "655bef84c891ea9d77af6340a9098c43b5f04fa3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -6779,9 +6766,9 @@
 "by": "Hedehusene",
 "landsdel": "København og omegn",
 "hash": "5c48f56effa08bb6ca937537324b7cd9d82c4818",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-22"
 },
@@ -6802,9 +6789,9 @@
 "by": "Solrød Strand",
 "landsdel": "København og omegn",
 "hash": "e3535814f97314c33cf64551e54f4548bbfa9981",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6823,9 +6810,9 @@
 "by": "Jyderup",
 "landsdel": "Sjælland og øerne",
 "hash": "3002cf5cfef9b8419ce239256e94541f74f19e7f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -6847,9 +6834,9 @@
 "landsdel": "Bornholm",
 "hash": "0628d4dd37ffce42bc860b92157b7537cc591bd2",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6869,9 +6856,9 @@
 "by": "Næstved",
 "landsdel": "Sjælland og øerne",
 "hash": "f29ba9b69a314099356793eae42298179672713b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -6891,9 +6878,9 @@
 "by": "",
 "landsdel": null,
 "hash": "2873b7dda178f1385b04c7bfe5f4c9efd5f015cf",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6914,9 +6901,9 @@
 "landsdel": "Nordsjælland",
 "hash": "5c1296397140c997fe0e3e5f21233a6dea986664",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -6937,7 +6924,7 @@
 "landsdel": "København og omegn",
 "hash": "c38eac9e928d8a8f0425b3d26e95e1ad0317dd2c",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-13"
 },
@@ -6949,41 +6936,43 @@
 "ydelse": null,
 "id": "https://www.heimstaden.dk/til-salg/",
 "url": "https://www.heimstaden.dk/til-salg/",
-"titel": "Boliger og P-pladser til salg | Heimstaden Danmark",
+"titel": "One moment, please...",
 "forening": "Andelsboligforeningen Hostrups Have",
 "cvr": "30458788",
 "site": "https://www.heimstaden.dk/ejendom/hostrups-have/",
 "postnr": "2100",
 "by": "København Ø",
 "landsdel": "København og omegn",
-"hash": "27ec9ebcfc1a5e5722f7795040b5974cd4245908",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
-"opslag": false
+"opslag": false,
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
-"pris": 200000,
+"pris": null,
 "areal": null,
 "vaerelser": null,
 "ydelse": null,
 "id": "https://www.heimstaden.dk/til-salg/p-plads/",
 "url": "https://www.heimstaden.dk/til-salg/p-plads/",
-"titel": "P-Plads til salg hos Heimstaden",
+"titel": "One moment, please...",
 "forening": "Andelsboligforeningen Hostrups Have",
 "cvr": "30458788",
 "site": "https://www.heimstaden.dk/ejendom/hostrups-have/",
 "postnr": "2100",
 "by": "København Ø",
 "landsdel": "København og omegn",
-"hash": "a710c839835fbcbaf1d16e8942ced5a299253827",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
-"opslag": false
+"opslag": false,
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -7003,7 +6992,7 @@
 "landsdel": "København og omegn",
 "hash": "fd7f9b1058d511d993a75687b6af054300e8b398",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-19"
 },
@@ -7025,7 +7014,7 @@
 "landsdel": "København og omegn",
 "hash": "312852bd620091511e50e2eead944cc26ce95b36",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-19"
 },
@@ -7047,7 +7036,7 @@
 "landsdel": "København og omegn",
 "hash": "65d1a7ef38e0be447b7c115c8a2b4b5f7cd840b6",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-19"
 },
@@ -7069,7 +7058,7 @@
 "landsdel": "København og omegn",
 "hash": "b228bf05cae6c335d77f26d0560dc82dbe721d64",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-19"
 },
@@ -7091,7 +7080,7 @@
 "landsdel": "København og omegn",
 "hash": "8c6d02f817d3eaafe0e913f3dd188a7b7291511e",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-19"
 },
@@ -7113,7 +7102,7 @@
 "landsdel": "København og omegn",
 "hash": "e6117b8bfb094bc057af18aee5a87a3085a8d0c5",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-19"
 },
@@ -7134,9 +7123,9 @@
 "by": "Humlebæk",
 "landsdel": "Nordsjælland",
 "hash": "361b020df9ec043090dadfa798bf9159dabbe0f0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7156,10 +7145,32 @@
 "by": "Hvidovre",
 "landsdel": "København og omegn",
 "hash": "3036c36a71cc00407765cd1826b6d721c9ea9247",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
+},
+{
+"status": "ingen",
+"opslag": false,
+"pris": null,
+"areal": null,
+"vaerelser": null,
+"ydelse": null,
+"id": "https://ab-hojen.boligforeningsweb.dk/andel-til-salg",
+"url": "https://ab-hojen.boligforeningsweb.dk/andel-til-salg",
+"titel": "Andel til salg | A/B Højen I",
+"forening": "Andelsboligforeningen Højen",
+"cvr": "31302188",
+"site": "https://ab-hojen.boligforeningsweb.dk/",
+"postnr": "",
+"by": "",
+"landsdel": null,
+"hash": "7e9a7fe57821a482c0a2900159df6a8642d514e4",
+"tjekket": "2026-12-23",
+"paa_sitet": true,
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-20"
 },
 {
 "status": "uklar",
@@ -7178,9 +7189,9 @@
 "by": "Slagelse",
 "landsdel": "Sjælland og øerne",
 "hash": "1a4ab68a26f31161e070a7b797a4a04016d4fc4d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7200,9 +7211,9 @@
 "by": "",
 "landsdel": null,
 "hash": "55f4f6cdc8de4a68c8321a61587052804d928504",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7285,9 +7296,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ad907c5022fbd47d673475a563c1439c7a471b89",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7307,9 +7318,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ee6e20468b6501588e46c6fcc7e7f168a9eecf91",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7329,9 +7340,9 @@
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
 "hash": "87bac6cfa5cf4bf3c2ba60765e8044d8f0972c76",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7351,9 +7362,9 @@
 "by": "Borup",
 "landsdel": "Sjælland og øerne",
 "hash": "de506cdcf15a60d91c2d08d57d5a0bc5bcf9b22f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7373,9 +7384,9 @@
 "by": "Rødovre",
 "landsdel": "København og omegn",
 "hash": "4c6db82e4e8373e7da7adc86a8cce709d275624e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7395,9 +7406,9 @@
 "by": "Borup",
 "landsdel": "Sjælland og øerne",
 "hash": "85c460ecaad594cf5f98453c5544598cc369662d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7417,9 +7428,9 @@
 "by": "",
 "landsdel": null,
 "hash": "cb830afa985358ac9b65ca269b493134471c6dc3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -7439,9 +7450,9 @@
 "by": "",
 "landsdel": null,
 "hash": "95397fe81eaa4bbc89cfb1defbbcdace34205ca4",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -7462,9 +7473,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "7fb56bf7c2ca2f0c394b1c946ee14d2790106579",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7484,9 +7495,9 @@
 "by": "Nivå",
 "landsdel": "København og omegn",
 "hash": "ed9f690173232daf125df7f2504385b2f6e95cbd",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7505,9 +7516,9 @@
 "by": "Asnæs",
 "landsdel": "Sjælland og øerne",
 "hash": "df74a9be6306071ad1ffb1c617453b64dcb4304d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -7528,9 +7539,9 @@
 "by": "",
 "landsdel": null,
 "hash": "f7a9a4f5800927d9492c69c1f26bbf2e3fc7629a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7549,33 +7560,34 @@
 "by": "Vipperød",
 "landsdel": "Sjælland og øerne",
 "hash": "9f00887ba5345232696370677116e6aed2c00b1f",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
 {
-"status": "ingen",
+"status": "uklar",
 "pris": null,
 "areal": null,
 "vaerelser": null,
 "ydelse": null,
 "id": "https://abmarinaen.dk/?page_id=33",
 "url": "https://abmarinaen.dk/?page_id=33",
-"titel": "Boliger til salg – Andelsboligforenningen Marinaen",
+"titel": "One moment, please...",
 "forening": "Andelsboligforeningen Marinaen",
 "cvr": "31112184",
 "site": "https://abmarinaen.dk/",
 "postnr": "4300",
 "by": "Holbæk",
 "landsdel": "Sjælland og øerne",
-"hash": "08fdddff10fa53247823be1fdba68061b52fd230",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
-"opslag": false
+"opslag": false,
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -7594,9 +7606,9 @@
 "by": "Holbæk",
 "landsdel": "Sjælland og øerne",
 "hash": "e3b8cb8779a5be95805ff0cdd391a712d7d24435",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7616,9 +7628,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "84b2eab391c69a5de6828a4c9594ad2d86f323c7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7638,9 +7650,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "bc7fe428d3249168683ab2a4951832c9d3c760ed",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7660,9 +7672,9 @@
 "by": "København Ø",
 "landsdel": "København og omegn",
 "hash": "1de2c07b26732e0084d85e7c5d69439388dc2cf3",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7682,17 +7694,17 @@
 "by": "Allerød",
 "landsdel": "Nordsjælland",
 "hash": "127481f266f02c6940ec348aae44573ecea7a039",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
 "status": "til salg",
-"pris": 833321,
+"pris": 844431,
 "areal": 75,
 "vaerelser": 2,
-"ydelse": 6517,
+"ydelse": null,
 "id": "https://ab-oasen.dk/andel-til-salg",
 "url": "https://ab-oasen.dk/andel-til-salg",
 "titel": "Andel til salg | AB Oasen",
@@ -7702,13 +7714,13 @@
 "postnr": "4000",
 "by": "Roskilde",
 "landsdel": "Sjælland og øerne",
-"hash": "2104dfc25c5ea111863be26195376d1862b76c45",
+"hash": "9e7276669771d9a0d4228be47a4af05eb8e7f944",
 "til_salg_siden": "2026-11-29",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
-"aendret": "2026-12-11",
+"aendret": "2026-12-23",
 "opslag": true
 },
 {
@@ -7728,9 +7740,9 @@
 "by": "",
 "landsdel": null,
 "hash": "b0749e8bb9f4f76f4d24dcfe26746711de83bcd0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7751,9 +7763,9 @@
 "landsdel": "Sjælland og øerne",
 "hash": "011eac94694bfbaa785258681328140aaa9526b3",
 "til_salg_siden": "2026-12-11",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7795,9 +7807,9 @@
 "by": "Lejre",
 "landsdel": "Sjælland og øerne",
 "hash": "2254f7a4efda54977836026065e4cc846b513564",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7817,9 +7829,9 @@
 "by": "",
 "landsdel": null,
 "hash": "cc57b31638c18c95efe0b8ac6605ebb84c34252c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7839,9 +7851,9 @@
 "by": "",
 "landsdel": null,
 "hash": "cc57b31638c18c95efe0b8ac6605ebb84c34252c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7884,9 +7896,9 @@
 "landsdel": "Nordsjælland",
 "hash": "9415fb4dae7aa6ac274aa65bdb0e90935f5c4d02",
 "til_salg_siden": "2026-12-11",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7906,9 +7918,9 @@
 "by": "",
 "landsdel": null,
 "hash": "a356e4418ec1557744b91e4a94c8276c01085ddd",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -7928,9 +7940,9 @@
 "by": "",
 "landsdel": null,
 "hash": "cdf1b430f8ecc1abee1bce9c915d133c19b0baa7",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7950,9 +7962,9 @@
 "by": "Hillerød",
 "landsdel": "Nordsjælland",
 "hash": "97691170be9d7d236b77003985a69a01156f249c",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -7971,9 +7983,9 @@
 "by": "",
 "landsdel": null,
 "hash": "bd1422357d57e882e6f46055fa1eb20ccde655b0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -7995,7 +8007,7 @@
 "landsdel": null,
 "hash": "9eba22cbe56411c705f84be04fbab5b64dd7c636",
 "tjekket": "2026-12-22",
-"paa_sitet": true,
+"paa_sitet": false,
 "sidst_set": "2026-12-22",
 "foerst_set": "2026-12-11"
 },
@@ -8015,9 +8027,9 @@
 "by": "",
 "landsdel": null,
 "hash": "79eafda28626d981e70890f0f504419fc5bb854a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -8038,9 +8050,9 @@
 "by": "Hillerød",
 "landsdel": "Nordsjælland",
 "hash": "454f6445899ad3cd071c85b832bdc55be868d49d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8059,9 +8071,9 @@
 "by": "Hillerød",
 "landsdel": "Nordsjælland",
 "hash": "19e243a15efbf87b8f1ae8aa43968bf814e62015",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -8082,9 +8094,9 @@
 "by": "",
 "landsdel": null,
 "hash": "1d216c8d0e603f5f2ba76fb6f483aea6132ef4bd",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8104,9 +8116,9 @@
 "by": "",
 "landsdel": null,
 "hash": "9956b28130f72cfdb7c6ce17415cf78c36fd9c7a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8126,9 +8138,9 @@
 "by": "",
 "landsdel": null,
 "hash": "c7f9f43cd1f9596b8dc90b8e2899449cbfb471ed",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8148,9 +8160,9 @@
 "by": "",
 "landsdel": null,
 "hash": "fc70ebbe16c1c333dadfc77c4e2b4150a6759b5d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8214,9 +8226,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "7a173f55723b10f59e9cbd3e81850768507e401e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8235,11 +8247,12 @@
 "postnr": "2450",
 "by": "København SV",
 "landsdel": "København og omegn",
-"hash": "8cf05803e047fbedf0d690e79e8dae017ed0a1ff",
-"tjekket": "2026-12-22",
+"hash": "99d76252d642f83e4096d45f0df2ee5a41f73864",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-11"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-11",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -8257,9 +8270,9 @@
 "by": "Hillerød",
 "landsdel": "Nordsjælland",
 "hash": "1b0cbf38571f850a39ad41dc96d5f1ddb8ddb829",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -8280,9 +8293,9 @@
 "by": "Hillerød",
 "landsdel": "Nordsjælland",
 "hash": "ff9616a1331e49cf668df14a9fe86bbdb72aaee0",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8303,9 +8316,9 @@
 "landsdel": null,
 "hash": "8f4911fe9a365a094332a1bbd718785d4baf14bb",
 "til_salg_siden": "2026-12-13",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8325,9 +8338,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "5d60cf8de2ddfffd97e42ffeb9e8726607d10213",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8347,9 +8360,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "0e6d5d880f0c36fd25e6f08c46da945660ddc3ba",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8369,9 +8382,9 @@
 "by": "Sorø",
 "landsdel": "Sjælland og øerne",
 "hash": "170e5e9c0eb24e14f2a8478cc48fe9517afa0b2a",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8391,9 +8404,9 @@
 "by": "Slangerup",
 "landsdel": "Nordsjælland",
 "hash": "347700061cc009f277255404c2fe2e13b782a5ab",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8412,9 +8425,9 @@
 "by": "Rødovre",
 "landsdel": "København og omegn",
 "hash": "fde58256e6e74ced302cab1b784e06921a4fb75d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -8434,9 +8447,9 @@
 "by": "København V",
 "landsdel": "København og omegn",
 "hash": "06f08a0079eaba5861fe9fa511a435ae06b872ed",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -8457,9 +8470,9 @@
 "by": "",
 "landsdel": null,
 "hash": "23053c91f0025e1cc596bf9845f1e487181b8741",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8479,9 +8492,9 @@
 "by": "",
 "landsdel": null,
 "hash": "a4ca2f53c288f34564fe7f1ae35b184fbd753822",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8500,9 +8513,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "c72fac94581574d18415db0140f839b86647da27",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -8522,9 +8535,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "ebf90f0f9cfbff686ea4f6ef47d98ea94798a51b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "aendret": "2026-12-11",
 "opslag": true,
@@ -8546,9 +8559,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "3fbf339027003097b054454d6cf4e8920cd8469b",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
@@ -8569,9 +8582,9 @@
 "by": "København K",
 "landsdel": "København og omegn",
 "hash": "39dd1475cbb378883c87e7f0d91e472b21edd893",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8591,9 +8604,9 @@
 "by": "",
 "landsdel": null,
 "hash": "ae0b8e97b77d9a6f15e84253a48786aaaf3ece88",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8613,9 +8626,9 @@
 "by": "",
 "landsdel": null,
 "hash": "14e36db3fb926ab0123659764d33d2413effdc08",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "aendret": "2026-12-19"
 },
@@ -8636,9 +8649,9 @@
 "by": "København N",
 "landsdel": "København og omegn",
 "hash": "ef9f6b4c8262047206fda797502e40bcd853ae5e",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8657,9 +8670,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "cfe05e15dfe2f4d193af6e1ab0ac089dd8ef15c8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -8679,9 +8692,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "72ea9731c8c2284ac8c5afa9ca9adfa8c03a2d74",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -8701,9 +8714,9 @@
 "by": "Ballerup",
 "landsdel": "København og omegn",
 "hash": "66b70634c60ebf5b71eba09e53e17f8240d2357d",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
 "opslag": false
 },
@@ -8724,9 +8737,9 @@
 "by": "Hørsholm",
 "landsdel": "København og omegn",
 "hash": "ac809997d4b9f62787aa6c54d81be21db2f77d72",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8746,9 +8759,9 @@
 "by": "Hørsholm",
 "landsdel": "København og omegn",
 "hash": "0f8cbb8f63e9f7fc7b2a309608e766414027fb91",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8768,9 +8781,9 @@
 "by": "Hørsholm",
 "landsdel": "København og omegn",
 "hash": "0cea74d36e88a5da301a8dbb41361a2017403459",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8790,9 +8803,9 @@
 "by": "Hørsholm",
 "landsdel": "København og omegn",
 "hash": "828522ac3747b1f3d8a34d9d82a30106a25c8dd8",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-13"
 },
 {
@@ -8804,19 +8817,19 @@
 "ydelse": null,
 "id": "https://ab-bispegaarden.dk/",
 "url": "https://ab-bispegaarden.dk/",
-"titel": "AB Bispegården",
+"titel": "One moment, please...",
 "forening": "BOLIGFORENINGEN BISPEGÅRDEN",
 "cvr": "63409812",
 "site": "https://ab-bispegaarden.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "0544c93cb75106b5b2f22dcdda0d76244f4c921a",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11",
-"aendret": "2026-12-19"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -8827,42 +8840,43 @@
 "ydelse": null,
 "id": "https://ab-bispegaarden.dk/drejebog-for-kob-og-salg/",
 "url": "https://ab-bispegaarden.dk/drejebog-for-kob-og-salg/",
-"titel": "Drejebog for køb og salg – AB Bispegården",
+"titel": "One moment, please...",
 "forening": "BOLIGFORENINGEN BISPEGÅRDEN",
 "cvr": "63409812",
 "site": "https://ab-bispegaarden.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "9512022a98b7036325ee33ddd5ae0d22d7e30502",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-11"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-11",
+"aendret": "2026-12-23"
 },
 {
-"status": "til salg",
+"status": "uklar",
 "pris": null,
-"areal": 68,
+"areal": null,
 "vaerelser": null,
 "ydelse": null,
 "id": "https://ab-bispegaarden.dk/lejligheder-til-salg/",
 "url": "https://ab-bispegaarden.dk/lejligheder-til-salg/",
-"titel": "Lejligheder til salg – AB Bispegården",
+"titel": "One moment, please...",
 "forening": "BOLIGFORENINGEN BISPEGÅRDEN",
 "cvr": "63409812",
 "site": "https://ab-bispegaarden.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "018a2e2fa1a4f083bc04c0e32e771f9015420d74",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
-"opslag": true,
+"opslag": false,
 "til_salg_siden": "2026-12-11",
-"aendret": "2026-12-21"
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -8873,18 +8887,19 @@
 "ydelse": null,
 "id": "https://ab-bispegaarden.dk/overdragelse-og-ventelisteregler/",
 "url": "https://ab-bispegaarden.dk/overdragelse-og-ventelisteregler/",
-"titel": "Overdragelse og ventelisteregler – AB Bispegården",
+"titel": "One moment, please...",
 "forening": "BOLIGFORENINGEN BISPEGÅRDEN",
 "cvr": "63409812",
 "site": "https://ab-bispegaarden.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "b48ac003a0e85b182da488d4d4c24a0a7bd4014a",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-11"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-11",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -8895,18 +8910,19 @@
 "ydelse": null,
 "id": "https://ab-bispegaarden.dk/ventelisten/",
 "url": "https://ab-bispegaarden.dk/ventelisten/",
-"titel": "Ventelisten – AB Bispegården",
+"titel": "One moment, please...",
 "forening": "BOLIGFORENINGEN BISPEGÅRDEN",
 "cvr": "63409812",
 "site": "https://ab-bispegaarden.dk/",
 "postnr": "2200",
 "by": "København N",
 "landsdel": "København og omegn",
-"hash": "61b2d2a4935077ce00557c045ff33971d99a714c",
-"tjekket": "2026-12-22",
+"hash": "88180a9099e0b58b35f1574809c8ff8aba679141",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
-"foerst_set": "2026-12-11"
+"sidst_set": "2026-12-23",
+"foerst_set": "2026-12-11",
+"aendret": "2026-12-23"
 },
 {
 "status": "uklar",
@@ -8925,9 +8941,9 @@
 "by": "Valby",
 "landsdel": "København og omegn",
 "hash": "aa3df6e9c6046607e098a0d8637c12dbb75df744",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-12-11"
 },
 {
@@ -8946,9 +8962,9 @@
 "by": "Hillerød",
 "landsdel": "Nordsjælland",
 "hash": "e28a6468e8507ecb3377192e1d45d37a4a76e140",
-"tjekket": "2026-12-22",
+"tjekket": "2026-12-23",
 "paa_sitet": true,
-"sidst_set": "2026-12-22",
+"sidst_set": "2026-12-23",
 "foerst_set": "2026-11-29",
 "opslag": false
 },
