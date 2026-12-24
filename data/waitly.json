@@ -1,5 +1,7 @@
 [
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/andelsboligforeningen-amaliegade-26-til-36",
 "navn": "Andelsboligforeningen Amaliegade 26 til 36",
 "hjemmeside": null,
@@ -23,9 +25,11 @@
 },
 "enheder": 27,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/andelsboligforeningen-halvtolv",
 "navn": "Andelsboligforeningen Halvtolv",
 "hjemmeside": null,
@@ -49,9 +53,11 @@
 },
 "enheder": 156,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/andelsboligforeningen-noerre-soegade-33",
 "navn": "Andelsboligforeningen Nørre Søgade 33",
 "hjemmeside": null,
@@ -75,9 +81,11 @@
 },
 "enheder": 29,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/n-s-noerre-soegade-25a-c",
 "navn": "N/S Nørre Søgade 25A-C",
 "hjemmeside": null,
@@ -101,9 +109,11 @@
 },
 "enheder": 21,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1000-koebenhavn-k/peblingegaarden",
 "navn": "Peblingegaarden",
 "hjemmeside": null,
@@ -127,9 +137,20 @@
 },
 "enheder": 100,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Nuværende adresse",
+"Telefonnummer",
+"Fødselsdag",
+"Relationens fulde navn",
+"Relationens e-mailadresse",
+"Relationens adresse"
+],
 "url": "https://waitly.eu/da/foreninger/1366-koebenhavn-k/a-b-gyldenloeve",
 "navn": "A/B Gyldenløve",
 "hjemmeside": "https://gyldenloeve.probo.dk/",
@@ -164,24 +185,22 @@
 {
 "navn": "Relations venteliste",
 "aaben": true,
-"aktive": 93,
-"antal": 153
+"aktive": 95,
+"antal": 155
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
 "E-mailadresse",
-"Nuværende adresse",
 "Telefonnummer",
-"Fødselsdag",
 "Relationens fulde navn",
 "Relationens e-mailadresse",
 "Relationens adresse"
-]
-},
-{
+],
 "url": "https://waitly.eu/da/foreninger/1416-koebenhavn-k/a-b-sankt-annae-gade-33-35",
 "navn": "A/B Sankt Annæ Gade 33-35",
 "hjemmeside": "https://st-ag.probo.dk",
@@ -218,22 +237,19 @@
 {
 "navn": "Relations venteliste",
 "aaben": true,
-"aktive": 30,
-"antal": 30
+"aktive": 29,
+"antal": 29
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
 "E-mailadresse",
-"Telefonnummer",
-"Relationens fulde navn",
-"Relationens e-mailadresse",
-"Relationens adresse"
-]
-},
-{
+"Telefonnummer"
+],
 "url": "https://waitly.eu/da/foreninger/1420-koebenhavn-k/a-b-positiv",
 "navn": "A/B Positiv",
 "hjemmeside": "https://positiv.probo.dk",
@@ -266,19 +282,15 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 762,
-"antal": 811
+"aktive": 761,
+"antal": 814
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Telefonnummer"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1428-koebenhavn-k/a-b-brandes-minde",
 "navn": "Brandes Minde",
 "hjemmeside": null,
@@ -302,9 +314,11 @@
 },
 "enheder": 15,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/a-b-af-1-april-1986",
 "navn": "A/B af 1. april 1986",
 "hjemmeside": null,
@@ -328,9 +342,11 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/a-b-asgeringer",
 "navn": "A/B Asgeringer",
 "hjemmeside": null,
@@ -354,9 +370,11 @@
 },
 "enheder": 39,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/a-b-reverdilsgade-6-8",
 "navn": "A/B Reverdilsgade 6-8",
 "hjemmeside": null,
@@ -380,9 +398,11 @@
 },
 "enheder": 21,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/a-b-stenohus",
 "navn": "A/B Stenohus",
 "hjemmeside": null,
@@ -406,9 +426,11 @@
 },
 "enheder": 19,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/ab-kongshoej",
 "navn": "AB Kongshøj",
 "hjemmeside": null,
@@ -432,9 +454,11 @@
 },
 "enheder": 19,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-arkonagade-20-koebenhavn-v",
 "navn": "Andelsboligforeningen Arkonagade 20, København V",
 "hjemmeside": null,
@@ -458,9 +482,11 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-carls-gave",
 "navn": "Andelsboligforeningen Carls Gave",
 "hjemmeside": null,
@@ -484,9 +510,11 @@
 },
 "enheder": 31,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-carlsborg",
 "navn": "Andelsboligforeningen Carlsborg",
 "hjemmeside": null,
@@ -510,9 +538,11 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-dannebrogsgade-18-24",
 "navn": "Andelsboligforeningen Dannebrogsgade 18-24",
 "hjemmeside": null,
@@ -536,9 +566,11 @@
 },
 "enheder": 35,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-det-gule-hjoerne",
 "navn": "Andelsboligforeningen Det Gule Hjørne",
 "hjemmeside": null,
@@ -562,9 +594,11 @@
 },
 "enheder": 27,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghave-park-vesterbro",
 "navn": "Andelsboligforeningen Enghave park, Vesterbro",
 "hjemmeside": null,
@@ -588,9 +622,11 @@
 },
 "enheder": 156,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghave-plads-1-dybboelsgade-70",
 "navn": "Andelsboligforeningen Enghave Plads 1/Dybbølsgade 70",
 "hjemmeside": null,
@@ -614,9 +650,11 @@
 },
 "enheder": 14,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-enghaven",
 "navn": "A/B Enghaven",
 "hjemmeside": "https://www.abenghaven.dk/",
@@ -644,8 +682,8 @@
 {
 "navn": "AB Enghaven - Intern Venteliste",
 "aaben": false,
-"aktive": 311,
-"antal": 325
+"aktive": 313,
+"antal": 327
 },
 {
 "navn": "AB Enghaven - Ekstern Venteliste",
@@ -654,11 +692,11 @@
 "antal": 949
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-esbern-snares-gade-16-18",
 "navn": "Andelsboligforeningen Esbern Snares Gade 16-18",
 "hjemmeside": null,
@@ -682,9 +720,11 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-eskildsgade-60",
 "navn": "Andelsboligforeningen Eskildsgade 60",
 "hjemmeside": null,
@@ -708,9 +748,11 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-humlegaarden",
 "navn": "Andelsboligforeningen Humlegården",
 "hjemmeside": null,
@@ -734,9 +776,11 @@
 },
 "enheder": 101,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-krusaagade-13-til-27",
 "navn": "Andelsboligforeningen Krusågade 13 til 27",
 "hjemmeside": null,
@@ -760,9 +804,11 @@
 },
 "enheder": 72,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-oehlenschlaegersgade-73-og-75",
 "navn": "Andelsboligforeningen Oehlenschlægersgade 73 og 75",
 "hjemmeside": null,
@@ -786,9 +832,11 @@
 },
 "enheder": 15,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-sagahus",
 "navn": "Andelsboligforeningen Sagahus",
 "hjemmeside": null,
@@ -812,9 +860,11 @@
 },
 "enheder": 58,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-sankt-joergens-gaard",
 "navn": "Andelsboligforeningen Sankt Jørgens Gård",
 "hjemmeside": null,
@@ -838,9 +888,11 @@
 },
 "enheder": 62,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-valdemarsgade-31-matthaeusgade-27",
 "navn": "Andelsboligforeningen Valdemarsgade 31/Matthæusgade 27",
 "hjemmeside": null,
@@ -864,9 +916,11 @@
 },
 "enheder": 22,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-viktoria",
 "navn": "Andelsboligforeningen Viktoria",
 "hjemmeside": null,
@@ -890,9 +944,11 @@
 },
 "enheder": 40,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/andelsboligforeningen-yrsa-ro",
 "navn": "Andelsboligforeningen Yrsa- Ro",
 "hjemmeside": null,
@@ -916,9 +972,11 @@
 },
 "enheder": 42,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/gladsaxe-almennyttige-andelsboligforening",
 "navn": "Gladsaxe Almennyttige Andelsboligforening",
 "hjemmeside": null,
@@ -941,9 +999,11 @@
 "currency": "DKK"
 },
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1500-koebenhavn-v/ingerslev-ii-andelsboligforening",
 "navn": "Ingerslev II andelsboligforening",
 "hjemmeside": null,
@@ -967,9 +1027,14 @@
 },
 "enheder": 70,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse"
+],
 "url": "https://waitly.eu/da/foreninger/1610-koebenhavn-v/gammel-kongevej",
 "navn": "A/B Gl Kongevej 35 A - 37 A",
 "hjemmeside": null,
@@ -1003,18 +1068,15 @@
 {
 "navn": "A/B Gl Kongevej 35 A - 37 A - Ekstern venteliste",
 "aaben": true,
-"aktive": 807,
-"antal": 870
+"aktive": 810,
+"antal": 873
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1619-kobenhavn-v/949-ab-vaernedamsvejtullinsgade",
 "navn": "A/B Værnedamsvej/Tullinsgade",
 "hjemmeside": null,
@@ -1047,7 +1109,7 @@
 {
 "navn": "Hjemmeboende børn",
 "aaben": false,
-"aktive": 8,
+"aktive": 9,
 "antal": 12
 },
 {
@@ -1069,9 +1131,11 @@
 "antal": 151
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1620-koebenhavn-v/a-b-vesterbrogade-141-vesterfaelledvej-1a-c",
 "navn": "A/B Vesterbrogade 141/Vesterfælledvej 1A-C",
 "hjemmeside": "https://vesterbrogade141.probo.dk/",
@@ -1122,11 +1186,17 @@
 "antal": 80
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Telefonnummer",
+"Fødselsdag",
+"Ansøgning"
+],
 "url": "https://waitly.eu/da/foreninger/1624-kobenhavn-v/2123-ab-brorson",
 "navn": "A/B Brorson",
 "hjemmeside": null,
@@ -1159,21 +1229,15 @@
 {
 "navn": "Ekstern venteslite",
 "aaben": true,
-"aktive": 37,
-"antal": 37
+"aktive": 39,
+"antal": 39
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Telefonnummer",
-"Fødselsdag",
-"Ansøgning"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1650-kobenhavn-v/1909-ab-rosenaen",
 "navn": "A/B Rosenåen",
 "hjemmeside": null,
@@ -1204,11 +1268,14 @@
 "antal": 206
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse"
+],
 "url": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-istegade-140-mysundegade-26-30",
 "navn": "A/B Istedgade 140 / Mysundegade 26-30",
 "hjemmeside": "https://istedmysunde.probo.dk/",
@@ -1247,14 +1314,14 @@
 "antal": 355
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
 "E-mailadresse"
-]
-},
-{
+],
 "url": "https://waitly.eu/da/foreninger/1650-koebenhavn-v/a-b-isto",
 "navn": "A/B Isto",
 "hjemmeside": "https://isto.probo.dk/",
@@ -1299,14 +1366,17 @@
 "antal": 154
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
-"E-mailadresse"
-]
-},
-{
+"E-mailadresse",
+"Nuværende adresse",
+"Telefonnummer",
+"Fødselsdag"
+],
 "url": "https://waitly.eu/da/foreninger/1651-kobenhavn-v/ab-reventlowsgade-12-a-b",
 "navn": "A/B Reventlowsgade 12 A-B",
 "hjemmeside": "https://abrev12.probo.dk/",
@@ -1343,21 +1413,21 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 121,
-"antal": 127
+"aktive": 120,
+"antal": 126
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
 "E-mailadresse",
-"Nuværende adresse",
-"Telefonnummer",
-"Fødselsdag"
-]
-},
-{
+"Relationens fulde navn",
+"Relationens e-mailadresse",
+"Relationens adresse"
+],
 "url": "https://waitly.eu/da/foreninger/1652-koebenhavn-v/a-b-lille-colbjoernsensgade-6-10",
 "navn": "A/B Lille Colbjørnsensgade 6-10",
 "hjemmeside": "https://ablillecolbjoernsensgade6-10.probo.dk/",
@@ -1392,21 +1462,15 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 108,
-"antal": 111
+"aktive": 110,
+"antal": 113
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Relationens fulde navn",
-"Relationens e-mailadresse",
-"Relationens adresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1656-kobenhavn-v/1908-ab-gasvaerksvej-12-m-fl",
 "navn": "A/B GASVÆRKSVEJ 12 M FL",
 "hjemmeside": null,
@@ -1439,11 +1503,17 @@
 "antal": 50
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Relationens fulde navn",
+"Relationens e-mailadresse",
+"Relationens adresse"
+],
 "url": "https://waitly.eu/da/foreninger/1656-koebenhavn-v/a-b-lutzhoefts-minde",
 "navn": "A/B Lützhøfts Minde",
 "hjemmeside": null,
@@ -1480,17 +1550,11 @@
 "antal": 52
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Relationens fulde navn",
-"Relationens e-mailadresse",
-"Relationens adresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1661-koebenhavn/a-b-westend",
 "navn": "A/B Westend 24-26",
 "hjemmeside": null,
@@ -1527,11 +1591,11 @@
 "antal": 150
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1668-kobenhavn-v/2138-ab-frederiksstadsgade-3-mysundegade-1-3",
 "navn": "A/B Frederiksstadsgade 3 / Mysundegade 1-3",
 "hjemmeside": null,
@@ -1564,9 +1628,11 @@
 "antal": 0
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1668-koebenhavn-v/a-b-mysundegade-15-17",
 "navn": "A/B Mysundegade 15-17",
 "hjemmeside": "https://mysundegade15-17.probo.dk/",
@@ -1611,11 +1677,11 @@
 "antal": 40
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1672-kobenhavn/2023-ab-broager",
 "navn": "A/B Broager",
 "hjemmeside": "https://broager.probo.dk/",
@@ -1652,9 +1718,14 @@
 "antal": 33
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse"
+],
 "url": "https://waitly.eu/da/foreninger/1674-koebenhavn-v/a-b-tusindfryd",
 "navn": "A/B Tusindfryd",
 "hjemmeside": "https://tusindfryd.probo.dk/",
@@ -1687,18 +1758,15 @@
 {
 "navn": "A/B Tusindfryd - Ekstern venteliste",
 "aaben": true,
-"aktive": 419,
-"antal": 448
+"aktive": 420,
+"antal": 449
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-halmtorvet-36-42",
 "navn": "A/B Halmtorvet 36-42",
 "hjemmeside": "https://homannlaw.dk/index.php?id=206",
@@ -1735,11 +1803,17 @@
 "antal": 125
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Nuværende adresse",
+"Telefonnummer",
+"Fødselsdag"
+],
 "url": "https://waitly.eu/da/foreninger/1700-koebenhavn-v/a-b-lille-colbjoernsensgade-1-3",
 "navn": "A/B Lille Colbjørnsensgade 1-3",
 "hjemmeside": "https://ablillecolbjoern.probo.dk/",
@@ -1772,21 +1846,15 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 192,
-"antal": 207
+"aktive": 191,
+"antal": 206
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Nuværende adresse",
-"Telefonnummer",
-"Fødselsdag"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1703-kobenhavn/ab-lille-colbjornsens-5-9",
 "navn": "A/B Lille Colbjørnsens 5-9",
 "hjemmeside": null,
@@ -1823,11 +1891,11 @@
 "antal": 80
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1705-kobenhavn-v/2154-ab-ingerslev-ii",
 "navn": "A/B Ingerslev II",
 "hjemmeside": null,
@@ -1857,11 +1925,18 @@
 "antal": 0
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Telefonnummer",
+"Relationens fulde navn",
+"Relationens e-mailadresse",
+"Relationens adresse"
+],
 "url": "https://waitly.eu/da/foreninger/1720-kobenhavn-v/1966-ab-refleks",
 "navn": "A/B Refleks",
 "hjemmeside": null,
@@ -1893,22 +1968,22 @@
 {
 "navn": "Relationsventeliste",
 "aaben": true,
-"aktive": 108,
-"antal": 110
+"aktive": 107,
+"antal": 109
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
 "E-mailadresse",
-"Telefonnummer",
+"Fødselsdag",
 "Relationens fulde navn",
 "Relationens e-mailadresse",
 "Relationens adresse"
-]
-},
-{
+],
 "url": "https://waitly.eu/da/foreninger/1720-kobenhavn-v/ab-bisp",
 "navn": "A/B Bisp",
 "hjemmeside": "https://bisp.probo.dk/",
@@ -1946,22 +2021,21 @@
 {
 "navn": "Relations venteliste",
 "aaben": true,
-"aktive": 622,
-"antal": 650
+"aktive": 621,
+"antal": 649
 }
 ],
-"tjekket": "2026-12-17",
+"tjekket": "2026-12-24"
+},
+{
 "tilmeld_aaben": true,
 "felter": [
 "Fulde navn",
 "E-mailadresse",
-"Fødselsdag",
 "Relationens fulde navn",
 "Relationens e-mailadresse",
 "Relationens adresse"
-]
-},
-{
+],
 "url": "https://waitly.eu/da/foreninger/1721-koebenhavn-v/a-b-carlsborg",
 "navn": "A/B Carlsborg",
 "hjemmeside": "https://carlsborg.probo.dk/",
@@ -2000,17 +2074,11 @@
 "antal": 65
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Relationens fulde navn",
-"Relationens e-mailadresse",
-"Relationens adresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1726-kobenhavn-v/ab-arkonagade-6-8",
 "navn": "A/B Arkonagade 6-8",
 "hjemmeside": "https://arkonagade.sjeldani.dk/velkommen-til-ab-arkonagade-6-8",
@@ -2042,11 +2110,11 @@
 "antal": 60
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1749-koebenhavn-v/a-b-kongens-bryghus",
 "navn": "A/B Kongens Bryghus",
 "hjemmeside": "http://abkb.dk/DK.aspx",
@@ -2085,11 +2153,11 @@
 "antal": 500
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1754-koebenhavn-v/a-b-baghuset",
 "navn": "A/B Baghuset",
 "hjemmeside": null,
@@ -2126,11 +2194,11 @@
 "antal": 301
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1760-kobenhavn-v/ab-carlsborg",
 "navn": "A/B Carlsborg",
 "hjemmeside": "https://abcarlsborg.probo.dk/",
@@ -2166,9 +2234,11 @@
 "antal": 49
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1762-koebenhavn-v/a-b-ny-carlsberg",
 "navn": "A/B Ny Carlsberg",
 "hjemmeside": null,
@@ -2195,8 +2265,8 @@
 {
 "navn": "Intern",
 "aaben": false,
-"aktive": 237,
-"antal": 254
+"aktive": 238,
+"antal": 255
 },
 {
 "navn": "Ekstern",
@@ -2205,11 +2275,11 @@
 "antal": 500
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1764-koebenhavn-v/a-b-dannevirke",
 "navn": "A/B Dannevirke",
 "hjemmeside": "https://abdannevirke.dk/",
@@ -2242,13 +2312,15 @@
 {
 "navn": "A/B Dannevirke - Ekstern venteliste",
 "aaben": false,
-"aktive": 131,
-"antal": 149
+"aktive": 130,
+"antal": 148
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/a-b-vesterbrogade-176-kochsvej-44-46",
 "navn": "A/B Vesterbrogade 176 / Kochsvej 44-46",
 "hjemmeside": "https://veko.probo.dk/",
@@ -2280,15 +2352,15 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 239,
+"aktive": 238,
 "antal": 250
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/ab-gammel-kongevej-167",
 "navn": "AB Gammel Kongevej 167",
 "hjemmeside": null,
@@ -2312,9 +2384,11 @@
 },
 "enheder": 14,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-ab-platanvej-32",
 "navn": "Andelsboligforeningen AB Platanvej 32",
 "hjemmeside": null,
@@ -2338,9 +2412,11 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-alleparken-v",
 "navn": "Andelsboligforeningen Alleparken V",
 "hjemmeside": null,
@@ -2364,9 +2440,11 @@
 },
 "enheder": 52,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bomhoffs-have",
 "navn": "Andelsboligforeningen Bomhoffs Have",
 "hjemmeside": null,
@@ -2390,9 +2468,11 @@
 },
 "enheder": 50,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-bulowsvej-48-a-til-b",
 "navn": "Andelsboligforeningen Bülowsvej 48 A til B",
 "hjemmeside": null,
@@ -2416,9 +2496,11 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-havehuset-h-c-oersteds-vej-29a-og-b",
 "navn": "Andelsboligforeningen HaveHuset H.C. Ørsteds Vej 29A og B",
 "hjemmeside": null,
@@ -2442,9 +2524,11 @@
 },
 "enheder": 17,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-j-m-thielesvej-11-til-17",
 "navn": "Andelsboligforeningen J. M. Thielesvej 11 til 17",
 "hjemmeside": null,
@@ -2468,9 +2552,11 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-landmark",
 "navn": "Andelsboligforeningen Landmark",
 "hjemmeside": null,
@@ -2494,9 +2580,11 @@
 },
 "enheder": 25,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-noras-lyst",
 "navn": "Andelsboligforeningen Noras Lyst",
 "hjemmeside": null,
@@ -2520,9 +2608,11 @@
 },
 "enheder": 26,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-prinsesse-maries-alle-12",
 "navn": "Andelsboligforeningen Prinsesse Maries Allé 12",
 "hjemmeside": null,
@@ -2546,9 +2636,11 @@
 },
 "enheder": 11,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-sagasvej-12-16-frederiksberg",
 "navn": "Andelsboligforeningen Sagasvej 12-16 Frederiksberg",
 "hjemmeside": null,
@@ -2572,9 +2664,11 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-steenstrups-alle-13",
 "navn": "Andelsboligforeningen Steenstrups Allé 13",
 "hjemmeside": null,
@@ -2598,9 +2692,11 @@
 },
 "enheder": 41,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/andelsboligforeningen-svanhaab",
 "navn": "Andelsboligforeningen Svanhåb",
 "hjemmeside": null,
@@ -2624,9 +2720,11 @@
 },
 "enheder": 30,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1800-frederiksberg-c/halls-alle-1-og-1a",
 "navn": "Halls Allé 1 og 1A",
 "hjemmeside": null,
@@ -2650,9 +2748,11 @@
 },
 "enheder": 16,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1819-frederiksberg-c/ab-vaernedamsvej-5-5b",
 "navn": "A/B Værnedamsvej 5-5B",
 "hjemmeside": null,
@@ -2688,9 +2788,11 @@
 "antal": 33
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/1904-frederiksberg/a-b-forhaabningsholms-alle-35-39",
 "navn": "A/B Forhåbningsholms Allé 35-39",
 "hjemmeside": null,
@@ -2716,13 +2818,15 @@
 {
 "navn": "Relations venteliste",
 "aaben": false,
-"aktive": 71,
-"antal": 75
+"aktive": 72,
+"antal": 76
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/1940-ab-soho",
 "navn": "A/B Soho",
 "hjemmeside": "https://soho.probo.dk/",
@@ -2758,9 +2862,18 @@
 "antal": 28
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Telefonnummer",
+"Relationens fulde navn",
+"Relationens e-mailadresse",
+"Relationens adresse"
+],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/2016-ab-den-kongelige-familie",
 "navn": "A/B Den Kongelige Familie",
 "hjemmeside": null,
@@ -2797,18 +2910,11 @@
 "antal": 58
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Telefonnummer",
-"Relationens fulde navn",
-"Relationens e-mailadresse",
-"Relationens adresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-bentzonsvej",
 "navn": "A/B Bentzonsvej 17-19",
 "hjemmeside": "https://bentzonsvej17-19.dk/",
@@ -2847,11 +2953,11 @@
 "antal": 200
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-dronningensvej-6-8",
 "navn": "A/B Dronningensvej 6-8",
 "hjemmeside": "https://abdronningensvej.probo.dk/",
@@ -2894,11 +3000,18 @@
 "antal": 42
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Telefonnummer",
+"Relationens fulde navn",
+"Relationens e-mailadresse",
+"Relationens adresse"
+],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-holger-danskes-vej-86-88",
 "navn": "A/B Holger Danskes vej 86-88",
 "hjemmeside": null,
@@ -2935,18 +3048,11 @@
 "antal": 36
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Telefonnummer",
-"Relationens fulde navn",
-"Relationens e-mailadresse",
-"Relationens adresse"
-]
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-langelandsvej-24-26-bjarkesvej-8",
 "navn": "A/B Langelandsvej 24-26/Bjarkesvej 8",
 "hjemmeside": null,
@@ -2970,9 +3076,11 @@
 },
 "enheder": 22,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-lyoevej-sprogoevej",
 "navn": "A/B Lyøvej/Sprogøvej",
 "hjemmeside": "https://ls.probo.dk/",
@@ -3004,15 +3112,15 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 88,
-"antal": 105
+"aktive": 87,
+"antal": 104
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-marienborg",
 "navn": "A/B Marienborg",
 "hjemmeside": "http://abmarienborg.dk/",
@@ -3056,11 +3164,11 @@
 "antal": 352
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-mariendalshus",
 "navn": "A/B Mariendalshus",
 "hjemmeside": "https://mariendalshus.probo.dk/",
@@ -3103,11 +3211,11 @@
 "antal": 150
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-nyelandsvej-38",
 "navn": "A/B Nyelandsvej 38",
 "hjemmeside": null,
@@ -3131,9 +3239,11 @@
 },
 "enheder": 11,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/a-b-ved-fuglebakken",
 "navn": "A/B Ved Fuglebakken",
 "hjemmeside": "https://vedfuglebakken.probo.dk/",
@@ -3162,8 +3272,8 @@
 {
 "navn": "Intern venteliste",
 "aaben": false,
-"aktive": 124,
-"antal": 126
+"aktive": 125,
+"antal": 127
 },
 {
 "navn": "Familieliste",
@@ -3172,9 +3282,11 @@
 "antal": 237
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-allegade-15-17",
 "navn": "Andelsboligforeningen Allegadè 15 -17",
 "hjemmeside": null,
@@ -3198,9 +3310,11 @@
 },
 "enheder": 55,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-16",
 "navn": "Andelsboligforeningen Bentzonsvej 16",
 "hjemmeside": null,
@@ -3224,9 +3338,11 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-bentzonsvej-38-til-44",
 "navn": "Andelsboligforeningen Bentzonsvej 38 til 44",
 "hjemmeside": null,
@@ -3250,9 +3366,11 @@
 },
 "enheder": 40,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-dronning-olgas-vej-55-og-55a",
 "navn": "Andelsboligforeningen Dronning Olgas Vej 55 og 55A",
 "hjemmeside": null,
@@ -3276,9 +3394,11 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-falken",
 "navn": "Andelsboligforeningen Falken",
 "hjemmeside": null,
@@ -3302,9 +3422,11 @@
 },
 "enheder": 25,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-falkonerhjoernet",
 "navn": "Andelsboligforeningen Falkonerhjørnet",
 "hjemmeside": null,
@@ -3328,9 +3450,11 @@
 },
 "enheder": 21,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-fasanen",
 "navn": "A/B Fasanen",
 "hjemmeside": "https://www.ab-fasanen.dk/",
@@ -3381,13 +3505,15 @@
 {
 "navn": "A/B Fasanen - Relation venteliste",
 "aaben": false,
-"aktive": 178,
-"antal": 184
+"aktive": 180,
+"antal": 186
 }
 ],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-finsensvej-frederiksberg",
 "navn": "Andelsboligforeningen Finsensvej, Frederiksberg",
 "hjemmeside": null,
@@ -3411,7 +3537,7 @@
 },
 "enheder": 139,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-24"
 },
 {
 "url": "https://waitly.eu/da/foreninger/2000-frederiksberg/andelsboligforeningen-folkvarsvej-11-13-frederiksberg",
@@ -7276,6 +7402,70 @@
 "E-mailadresse",
 "Telefonnummer"
 ]
+},
+{
+"tilmeld_aaben": false,
+"felter": [],
+"url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/2173-andelsboligforeningen-svanen",
+"navn": "ANDELSBOLIGFORENINGEN SVANEN",
+"hjemmeside": null,
+"adresse": "Sundbyvestervej 67, st. tv, 2300 København S",
+"postnr": "2300",
+"lat": 55.645761627628,
+"lng": 12.603723749373,
+"andel": true,
+"kunde": true,
+"tilmeld": "https://app.waitly.dk/signup/cc53dde7-9236-486c-9548-00edc68a8e3e",
+"pris": {
+"onetime": {
+"min": null,
+"max": null
+},
+"recurring": {
+"min": null,
+"max": null
+},
+"currency": "DKK"
+},
+"lister": [
+{
+"navn": "Intern venteliste",
+"aaben": false,
+"aktive": 0,
+"antal": 0
+},
+{
+"navn": "Ekstern Venteliste",
+"aaben": true,
+"aktive": 0,
+"antal": 0
+},
+{
+"navn": "Kælderrum",
+"aaben": false,
+"aktive": 0,
+"antal": 0
+},
+{
+"navn": "Parkeringspladser",
+"aaben": false,
+"aktive": 0,
+"antal": 0
+},
+{
+"navn": "Garageliste",
+"aaben": false,
+"aktive": 0,
+"antal": 0
+},
+{
+"navn": "Cykelrum",
+"aaben": false,
+"aktive": 0,
+"antal": 0
+}
+],
+"tjekket": "2026-12-24"
 },
 {
 "url": "https://waitly.eu/da/foreninger/2300-kobenhavn-s/ab-hveensborg",

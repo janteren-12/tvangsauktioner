@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-23T13:36",
+"opdateret": "2026-12-24T13:50",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -89,11 +89,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 762,
+"antal": 761,
 "m2_min": 120,
 "m2_max": 120,
 "enheder": 64,
-"ventetid_aar": 175.2,
+"ventetid_aar": 175.0,
 "ventetid_kilde": "skøn",
 "interne": 46
 },
@@ -127,10 +127,10 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 807,
+"antal": 810,
 "enheder": 50,
 "salg_aar": 5.0,
-"ventetid_aar": 165.7,
+"ventetid_aar": 166.3,
 "ventetid_kilde": "skøn",
 "interne": 43
 },
@@ -177,11 +177,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 37,
+"antal": 39,
 "pris_min": 3500000,
 "pris_max": 4700000,
 "enheder": 5,
-"ventetid_aar": 74.0,
+"ventetid_aar": 78.0,
 "ventetid_kilde": "skøn"
 },
 {
@@ -201,13 +201,13 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 121,
+"antal": 120,
 "pris_min": 2193531,
 "pris_max": 9012552,
 "afgift_min": 1471,
 "afgift_max": 4830,
 "enheder": 17,
-"ventetid_aar": 103.4,
+"ventetid_aar": 102.5,
 "ventetid_kilde": "skøn",
 "interne": 4
 },
@@ -327,7 +327,7 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 419,
+"antal": 420,
 "pris_min": 623000,
 "pris_max": 1585000,
 "afgift_min": 1966,
@@ -335,7 +335,7 @@
 "m2_min": 40,
 "m2_max": 89,
 "enheder": 30,
-"ventetid_aar": 199.5,
+"ventetid_aar": 200.0,
 "ventetid_kilde": "skøn"
 },
 {
@@ -355,9 +355,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 192,
+"antal": 191,
 "enheder": 29,
-"ventetid_aar": 99.8,
+"ventetid_aar": 99.3,
 "ventetid_kilde": "skøn",
 "interne": 21
 },
@@ -378,11 +378,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 108,
+"antal": 110,
 "m2_min": 99,
 "m2_max": 99,
 "enheder": 30,
-"ventetid_aar": 57.6,
+"ventetid_aar": 58.6,
 "ventetid_kilde": "skøn",
 "interne": 26
 },
@@ -7530,6 +7530,19 @@
 "gebyr": 250,
 "aarlig": true,
 "antal": null
+},
+{
+"navn": "ANDELSBOLIGFORENINGEN TREKRONERHUS",
+"cvr": "71743012",
+"site": "https://andelsboligforeningen-trekronerhus.boligforeningsweb.dk/",
+"adresse": "",
+"postnr": "",
+"by": "",
+"landsdel": null,
+"lat": null,
+"lng": null,
+"status": "uklar",
+"side": "https://andelsboligforeningen-trekronerhus.boligforeningsweb.dk/"
 },
 {
 "navn": "Andelsboligforeningen Virum Engpark",

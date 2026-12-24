@@ -1,153 +1,5 @@
 [
  {
-  "id": 15391,
-  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15391/",
-  "adresse": "Strandvejen 27",
-  "postnr": "8400",
-  "by": "Ebeltoft",
-  "kategori": "Villa",
-  "status": "active",
-  "auktion_nr": 1,
-  "auktionsdato": "2026-12-09T09:30",
-  "ejendomsvaerdi": 2650000,
-  "areal_bolig": 206,
-  "areal_erhverv": 20,
-  "areal_grund": 927,
-  "lat": 56.195113355372,
-  "lng": 10.67366302843,
-  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/11/6aeda8f96a771-768x576.jpeg",
-  "foerst_set": "2026-11-11",
-  "kommune": "Syddjurs",
-  "matrikel": "157a, Ebeltoft Bygrunde",
-  "grundvaerdi": 705000,
-  "offentliggjort": "2026-11-11T12:17",
-  "as_nr": "AS 54-181/2026",
-  "retskreds": "Retten i Randers",
-  "sagsnr": "25578",
-  "stoerstebeloeb": 84214,
-  "sikkerhedsstillelse": 658742,
-  "vejareal": 199,
-  "statstidende_dato": null,
-  "rekvirent_navn": "Kalø Advokaterne",
-  "rekvirent_tlf": "86994444",
-  "fogedret_adresse": "Nørregade 1, 8900, Randers C",
-  "fogedret_navn": "Retten i Randers",
-  "landsdel": "Midtjylland",
-  "paa_sitet": false,
-  "sidst_set": "2026-12-09"
- },
- {
-  "id": 15354,
-  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15354/",
-  "adresse": "Bredgade 137",
-  "postnr": "9830",
-  "by": "Tårs",
-  "kategori": "Villa",
-  "status": "active",
-  "auktion_nr": 2,
-  "auktionsdato": "2026-12-09T09:40",
-  "ejendomsvaerdi": 349000,
-  "areal_bolig": 57,
-  "areal_erhverv": 0,
-  "areal_grund": 267,
-  "lat": 57.383376689885,
-  "lng": 10.121952152904,
-  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/11/6ad9ca9dae3af.png",
-  "foerst_set": "2026-10-22",
-  "kommune": "Hjørring",
-  "matrikel": "22c, Tårs By, Tårs",
-  "grundvaerdi": 114000,
-  "offentliggjort": "2026-10-22T10:35",
-  "as_nr": "AS AUKT-176/2026",
-  "retskreds": "Retten i Hjørring",
-  "sagsnr": "5272-271374-1/PMA",
-  "stoerstebeloeb": 62000,
-  "sikkerhedsstillelse": 70805,
-  "vejareal": 0,
-  "statstidende_dato": null,
-  "rekvirent_navn": "HjulmandKaptain",
-  "rekvirent_tlf": "7015 1000",
-  "fogedret_adresse": "Sct. Knuds Park 8, 9800, Hjørring",
-  "fogedret_navn": "Retten i Hjørring",
-  "landsdel": "Nordjylland",
-  "paa_sitet": false,
-  "sidst_set": "2026-12-09"
- },
- {
-  "id": 15304,
-  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15304/",
-  "adresse": "Vangeporten 3 st",
-  "postnr": "2920",
-  "by": "Charlottenlund",
-  "kategori": "Ejerlejlighed",
-  "status": "active",
-  "auktion_nr": 2,
-  "auktionsdato": "2026-12-09T11:00",
-  "ejendomsvaerdi": 9096000,
-  "areal_bolig": 121,
-  "areal_erhverv": 0,
-  "areal_grund": 788,
-  "lat": 55.759063134758,
-  "lng": 12.560788023398,
-  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/11/satellite_image_24103-1.png",
-  "foerst_set": "2026-10-07",
-  "kommune": "Gentofte",
-  "matrikel": "10ag, Bernstorff, Lejl. nr.1",
-  "grundvaerdi": 7113000,
-  "offentliggjort": "2026-10-06T15:00",
-  "as_nr": "AS /63-2026",
-  "retskreds": "Retten i Lyngby",
-  "sagsnr": "28.898 HBD/pks",
-  "stoerstebeloeb": 98033,
-  "sikkerhedsstillelse": 2051060,
-  "vejareal": 0,
-  "statstidende_dato": "2026-10-07T00:00",
-  "rekvirent_navn": "advokaterne la Cour, Henriksson, Dreyer ApS",
-  "rekvirent_tlf": "36493888",
-  "fogedret_adresse": "Lyngby Hovedgade 96, 2800, Kgs. Lyngby",
-  "fogedret_navn": "Retten i Lyngby",
-  "landsdel": "Hovedstaden",
-  "paa_sitet": false,
-  "sidst_set": "2026-12-09"
- },
- {
-  "id": 15109,
-  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15109/",
-  "adresse": "Søndre Landevej 24",
-  "postnr": "5900",
-  "by": "Rudkøbing",
-  "kategori": "Beboelsesejendom",
-  "status": "active",
-  "auktion_nr": 2,
-  "auktionsdato": "2026-12-09T11:30",
-  "ejendomsvaerdi": 343000,
-  "areal_bolig": 107,
-  "areal_erhverv": 0,
-  "areal_grund": 749,
-  "lat": 54.905896534735,
-  "lng": 10.734130352236,
-  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/11/6acf4966e12ed-768x576.jpeg",
-  "foerst_set": "2026-10-23",
-  "kommune": "Langeland",
-  "matrikel": "11b, Fuglsbølle By, Fuglsbølle",
-  "grundvaerdi": 99000,
-  "offentliggjort": "2026-10-23T11:32",
-  "as_nr": "AS 7-75/2026",
-  "retskreds": "Retten i Svendborg",
-  "sagsnr": "125908",
-  "stoerstebeloeb": 58849,
-  "sikkerhedsstillelse": 136330,
-  "vejareal": 0,
-  "statstidende_dato": "2026-10-26T00:00",
-  "rekvirent_navn": "ADVODAN Lolland-Falster",
-  "rekvirent_tlf": "46 14 59 03",
-  "fogedret_adresse": "Christiansvej 41, 5700, Svendborg",
-  "fogedret_navn": "Retten i Svendborg",
-  "landsdel": "Syddanmark",
-  "paa_sitet": false,
-  "sidst_set": "2026-12-09"
- },
- {
   "id": 15377,
   "url": "https://www.tvangsauktioner.dk/tvangsauktion/15377/",
   "adresse": "Ringvej 29",
@@ -891,43 +743,6 @@
   "sidst_set": "2026-12-18"
  },
  {
-  "id": 15257,
-  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15257/",
-  "adresse": "Volbrovej 1",
-  "postnr": "9330",
-  "by": "Dronninglund",
-  "kategori": "Landbrug",
-  "status": "rescheduled",
-  "auktion_nr": null,
-  "auktionsdato": "2026-12-23T00:00",
-  "ejendomsvaerdi": 1850000,
-  "areal_bolig": 156,
-  "areal_erhverv": 0,
-  "areal_grund": 73269,
-  "lat": 57.251909557074,
-  "lng": 10.276582070491,
-  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/09/6ab10b5114aef-768x576.jpeg",
-  "foerst_set": "2026-09-21",
-  "kommune": "Brønderslev",
-  "matrikel": "22b, Vestengårdens Fjerding, Voer",
-  "grundvaerdi": 309900,
-  "offentliggjort": "2026-09-21T13:05",
-  "as_nr": "AS AUKT-129/2026",
-  "retskreds": "Retten i Hjørring",
-  "sagsnr": "34-61946-44",
-  "stoerstebeloeb": 61420,
-  "sikkerhedsstillelse": 400000,
-  "vejareal": 0,
-  "statstidende_dato": "2026-09-23T00:00",
-  "rekvirent_navn": "Advokaterne Amtmandstoften",
-  "rekvirent_tlf": "98922911",
-  "fogedret_adresse": "Sct. Knuds Park 8, 9800, Hjørring",
-  "landsdel": "Nordjylland",
-  "paa_sitet": false,
-  "sidst_set": "2026-12-09",
-  "fogedret_navn": "Retten i Hjørring"
- },
- {
   "id": 15429,
   "url": "https://www.tvangsauktioner.dk/tvangsauktion/15429/",
   "adresse": "Mariendalsvej 72",
@@ -962,7 +777,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15378,
@@ -999,7 +814,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15402,
@@ -1036,7 +851,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15368,
@@ -1073,7 +888,7 @@
   "fogedret_navn": "Retten i Esbjerg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15389,
@@ -1110,7 +925,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15440,
@@ -1147,7 +962,7 @@
   "fogedret_navn": "Retten i Aalborg",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15462,
@@ -1184,7 +999,7 @@
   "fogedret_navn": "Retten i Holstebro, Afdelingskontoret i Thisted",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15475,
@@ -1221,7 +1036,7 @@
   "fogedret_navn": "Retten i Næstved",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15480,
@@ -1258,7 +1073,7 @@
   "fogedret_navn": "Retten i Næstved",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15370,
@@ -1295,7 +1110,7 @@
   "fogedret_navn": "Retten i Odense",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15468,
@@ -1332,7 +1147,7 @@
   "fogedret_navn": "Retten i Næstved",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15452,
@@ -1369,7 +1184,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15466,
@@ -1406,7 +1221,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15399,
@@ -1443,7 +1258,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15490,
@@ -1480,7 +1295,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15465,
@@ -1517,7 +1332,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15476,
@@ -1554,7 +1369,7 @@
   "fogedret_navn": "Retten i Randers",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15491,
@@ -1591,7 +1406,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15471,
@@ -1628,7 +1443,7 @@
   "fogedret_navn": "Retten i Nykøbing F.",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15395,
@@ -1665,7 +1480,7 @@
   "fogedret_navn": "Retten i Randers",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15396,
@@ -1702,7 +1517,7 @@
   "fogedret_navn": "Retten i Randers",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15425,
@@ -1739,7 +1554,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15510,
@@ -1776,7 +1591,7 @@
   "fogedret_navn": "Retten på Frederiksberg",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15467,
@@ -1813,7 +1628,7 @@
   "fogedret_navn": "Retten i Helsingør",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15386,
@@ -1850,7 +1665,7 @@
   "fogedret_navn": "Retten i Herning",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15403,
@@ -1887,7 +1702,7 @@
   "fogedret_navn": "Retten i Herning",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15310,
@@ -1924,7 +1739,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15426,
@@ -1961,7 +1776,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15500,
@@ -1998,7 +1813,7 @@
   "fogedret_navn": "Retten i Horsens",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15461,
@@ -2073,7 +1888,7 @@
   "fogedret_navn": "Retten i Horsens",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15438,
@@ -2110,7 +1925,7 @@
   "fogedret_navn": "Retten i Kolding",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15481,
@@ -2147,7 +1962,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15508,
@@ -2184,7 +1999,7 @@
   "fogedret_navn": "Retten i Holbæk",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15469,
@@ -2221,7 +2036,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15457,
@@ -2258,7 +2073,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15325,
@@ -2295,7 +2110,7 @@
   "fogedret_navn": "Retten i Holbæk",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15453,
@@ -2332,7 +2147,7 @@
   "fogedret_navn": "Retten i Esbjerg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15494,
@@ -2369,7 +2184,7 @@
   "fogedret_navn": "Retten i Roskilde",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15479,
@@ -2406,7 +2221,7 @@
   "fogedret_navn": "Retten i Hillerød",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15458,
@@ -2443,7 +2258,7 @@
   "fogedret_navn": "Retten i Odense",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15433,
@@ -2480,7 +2295,7 @@
   "fogedret_navn": "Retten i Odense",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15430,
@@ -2517,7 +2332,7 @@
   "fogedret_navn": "Retten i Odense",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15345,
@@ -2554,7 +2369,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15487,
@@ -2591,7 +2406,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15412,
@@ -2628,7 +2443,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15359,
@@ -2665,7 +2480,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15352,
@@ -2702,7 +2517,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15492,
@@ -2739,7 +2554,7 @@
   "fogedret_navn": "Retten i Lyngby",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15349,
@@ -2776,7 +2591,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15478,
@@ -2813,7 +2628,7 @@
   "fogedret_navn": "Retten i Sønderborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15404,
@@ -2850,7 +2665,7 @@
   "fogedret_navn": "Retten i Helsingør",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15416,
@@ -2887,7 +2702,7 @@
   "fogedret_navn": "Retten i Herning",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23",
+  "sidst_set": "2026-12-24",
   "aflyst_set": "2026-12-23"
  },
  {
@@ -2925,7 +2740,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23",
+  "sidst_set": "2026-12-24",
   "aflyst_set": "2026-12-23"
  },
  {
@@ -2963,7 +2778,7 @@
   "fogedret_navn": "Retten i Herning",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15496,
@@ -3000,7 +2815,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15484,
@@ -3037,7 +2852,7 @@
   "fogedret_navn": "Retten i Herning",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15495,
@@ -3074,7 +2889,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15514,
@@ -3111,7 +2926,7 @@
   "fogedret_navn": "Retten i Herning",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15512,
@@ -3148,7 +2963,7 @@
   "fogedret_navn": "Retten i Horsens",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15464,
@@ -3185,7 +3000,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15502,
@@ -3222,7 +3037,7 @@
   "fogedret_navn": "Retten i Horsens",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15501,
@@ -3259,7 +3074,7 @@
   "fogedret_navn": "Retten i Horsens",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15497,
@@ -3296,7 +3111,7 @@
   "fogedret_navn": "Retten i Viborg",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15493,
@@ -3333,7 +3148,7 @@
   "fogedret_navn": "Københavns Byret, Tvangsauktioner",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15499,
@@ -3370,7 +3185,7 @@
   "fogedret_navn": "Retten i Esbjerg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15409,
@@ -3407,7 +3222,7 @@
   "fogedret_navn": "Retten i Odense",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15485,
@@ -3444,7 +3259,7 @@
   "fogedret_navn": "Retten i Aalborg",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15422,
@@ -3481,7 +3296,7 @@
   "fogedret_navn": "Retten i Aalborg",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15243,
@@ -3518,7 +3333,7 @@
   "fogedret_navn": "Retten i Aalborg",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15489,
@@ -3555,7 +3370,7 @@
   "fogedret_navn": "Retten i Aalborg",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15450,
@@ -3592,7 +3407,7 @@
   "fogedret_navn": "Retten i Aalborg",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15503,
@@ -3629,7 +3444,44 @@
   "fogedret_navn": "Retten i Holstebro",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
+ },
+ {
+  "id": 15517,
+  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15517/",
+  "adresse": "Axelgade 11",
+  "postnr": "4760",
+  "by": "Vordingborg",
+  "kategori": "Villa",
+  "status": "active",
+  "auktion_nr": 1,
+  "auktionsdato": "2027-01-20T09:15",
+  "ejendomsvaerdi": 1571000,
+  "areal_bolig": 200,
+  "areal_erhverv": 0,
+  "areal_grund": 726,
+  "lat": 54.998639963689,
+  "lng": 11.895961447107,
+  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/12/483d5268ac624-768x576.jpg",
+  "foerst_set": "2026-12-24",
+  "kommune": "Vordingborg",
+  "matrikel": "43i, Ore, Vordingborg Jorder",
+  "grundvaerdi": 587000,
+  "offentliggjort": "2026-12-23T15:15",
+  "as_nr": "AS 4-260/2026",
+  "retskreds": "Retten i Nykøbing Falster",
+  "sagsnr": "KB-05602685",
+  "stoerstebeloeb": 82300,
+  "sikkerhedsstillelse": 1130400,
+  "vejareal": 0,
+  "statstidende_dato": null,
+  "rekvirent_navn": "Advokatfirmaet Bang / Brorsen & Fogtdal",
+  "rekvirent_tlf": "88778877",
+  "fogedret_adresse": "Vestensborg Alle 8, 4800, Nykøbing F",
+  "fogedret_navn": "Retten i Nykøbing F.",
+  "landsdel": "Sjælland",
+  "paa_sitet": true,
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15446,
@@ -3666,7 +3518,7 @@
   "fogedret_navn": "Retten i Svendborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15455,
@@ -3703,7 +3555,44 @@
   "fogedret_navn": "Retten i Nykøbing F.",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
+ },
+ {
+  "id": 15518,
+  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15518/",
+  "adresse": "Kirkevejen 260",
+  "postnr": "4930",
+  "by": "Maribo",
+  "kategori": "Villa",
+  "status": "active",
+  "auktion_nr": 1,
+  "auktionsdato": "2027-01-20T10:30",
+  "ejendomsvaerdi": 423000,
+  "areal_bolig": 81,
+  "areal_erhverv": 0,
+  "areal_grund": 690,
+  "lat": 54.790310762504,
+  "lng": 11.433514363724,
+  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/12/1acabf5761654-768x576.jpg",
+  "foerst_set": "2026-12-24",
+  "kommune": "Lolland",
+  "matrikel": "11e, Erikstrup By, Østofte",
+  "grundvaerdi": 153000,
+  "offentliggjort": "2026-12-23T15:55",
+  "as_nr": "AS 4-236/2026",
+  "retskreds": "Retten i Nykøbing Falster",
+  "sagsnr": "KB-10650596",
+  "stoerstebeloeb": 46000,
+  "sikkerhedsstillelse": 128200,
+  "vejareal": 0,
+  "statstidende_dato": null,
+  "rekvirent_navn": "Advokatfirmaet Bang / Brorsen & Fogtdal",
+  "rekvirent_tlf": "88778877",
+  "fogedret_adresse": "Vestensborg Alle 8, 4800, Nykøbing F",
+  "fogedret_navn": "Retten i Nykøbing F.",
+  "landsdel": "Sjælland",
+  "paa_sitet": true,
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15362,
@@ -3740,7 +3629,7 @@
   "fogedret_navn": "Retten i Nykøbing F.",
   "landsdel": "Sjælland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15437,
@@ -3777,7 +3666,7 @@
   "fogedret_navn": "Retten i Randers",
   "landsdel": "Midtjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23",
+  "sidst_set": "2026-12-24",
   "aflyst_set": "2026-12-22"
  },
  {
@@ -3815,7 +3704,7 @@
   "fogedret_navn": "Retten i Helsingør",
   "landsdel": "Hovedstaden",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15506,
@@ -3852,7 +3741,7 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15511,
@@ -3889,7 +3778,7 @@
   "fogedret_navn": "Retten i Sønderborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15473,
@@ -3926,7 +3815,7 @@
   "fogedret_navn": "Retten i Sønderborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15477,
@@ -3963,7 +3852,7 @@
   "fogedret_navn": "Retten i Sønderborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15470,
@@ -4000,7 +3889,44 @@
   "fogedret_navn": "Retten i Sønderborg",
   "landsdel": "Syddanmark",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
+ },
+ {
+  "id": 15516,
+  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15516/",
+  "adresse": "Storgaden 37",
+  "postnr": "6052",
+  "by": "Viuf",
+  "kategori": "Villa",
+  "status": "active",
+  "auktion_nr": 1,
+  "auktionsdato": "2027-01-29T10:40",
+  "ejendomsvaerdi": 1075000,
+  "areal_bolig": 79,
+  "areal_erhverv": 0,
+  "areal_grund": 1000,
+  "lat": 55.575877545523,
+  "lng": 9.4910904586727,
+  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/12/satellite_image_25319.png",
+  "foerst_set": "2026-12-24",
+  "kommune": "Kolding",
+  "matrikel": "4ba, Viuf By, Viuf",
+  "grundvaerdi": 404000,
+  "offentliggjort": "2026-12-23T14:30",
+  "as_nr": "AS 7-239/2026",
+  "retskreds": "Retten i Kolding",
+  "sagsnr": "tm 43271",
+  "stoerstebeloeb": 66700,
+  "sikkerhedsstillelse": 183900,
+  "vejareal": 103,
+  "statstidende_dato": null,
+  "rekvirent_navn": "Homann Advokater",
+  "rekvirent_tlf": "33 15 01 02",
+  "fogedret_adresse": "Kolding Åpark 11, 6000, Kolding",
+  "fogedret_navn": "Retten i Kolding",
+  "landsdel": "Syddanmark",
+  "paa_sitet": true,
+  "sidst_set": "2026-12-24"
  },
  {
   "id": 15451,
@@ -4037,6 +3963,43 @@
   "fogedret_navn": "Retten i Hjørring",
   "landsdel": "Nordjylland",
   "paa_sitet": true,
-  "sidst_set": "2026-12-23"
+  "sidst_set": "2026-12-24"
+ },
+ {
+  "id": 15515,
+  "url": "https://www.tvangsauktioner.dk/tvangsauktion/15515/",
+  "adresse": "Løkkensvej 750",
+  "postnr": "9480",
+  "by": "Løkken",
+  "kategori": "Villa",
+  "status": "active",
+  "auktion_nr": 1,
+  "auktionsdato": "2027-02-01T11:00",
+  "ejendomsvaerdi": 452000,
+  "areal_bolig": 132,
+  "areal_erhverv": 0,
+  "areal_grund": 479,
+  "lat": 57.407587366938,
+  "lng": 9.8083456952737,
+  "billede": "https://www.tvangsauktioner.dk/wp-content/uploads/2026/12/ee964f43ffe84-768x576.jpg",
+  "foerst_set": "2026-12-24",
+  "kommune": "Hjørring",
+  "matrikel": "2m, Rubjerg By, Rubjerg",
+  "grundvaerdi": 91000,
+  "offentliggjort": "2026-12-23T14:15",
+  "as_nr": "AS AUKT-251/2026",
+  "retskreds": "Retten i Hjørring",
+  "sagsnr": "27-63528-44",
+  "stoerstebeloeb": 64650,
+  "sikkerhedsstillelse": 178000,
+  "vejareal": 0,
+  "statstidende_dato": null,
+  "rekvirent_navn": "Advokaterne Amtmandstoften",
+  "rekvirent_tlf": "98922911",
+  "fogedret_adresse": "Sct. Knuds Park 8, 9800, Hjørring",
+  "fogedret_navn": "Retten i Hjørring",
+  "landsdel": "Nordjylland",
+  "paa_sitet": true,
+  "sidst_set": "2026-12-24"
  }
 ]
