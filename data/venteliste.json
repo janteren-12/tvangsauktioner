@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-24T13:50",
+"opdateret": "2026-12-25T13:08",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -669,11 +669,11 @@
 "mail": null,
 "gebyr": 0,
 "aarlig": false,
-"antal": 523,
+"antal": 524,
 "enheder": 84,
-"ventetid_aar": 93.7,
+"ventetid_aar": 94.0,
 "ventetid_kilde": "skøn",
-"interne": 56
+"interne": 57
 },
 {
 "navn": "A/B Vennebo",
@@ -741,11 +741,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 330,
+"antal": 331,
 "m2_min": 128,
 "m2_max": 128,
 "enheder": 201,
-"ventetid_aar": 28.5,
+"ventetid_aar": 28.6,
 "ventetid_kilde": "skøn",
 "interne": 142
 },
@@ -819,12 +819,12 @@
 "mail": null,
 "gebyr": 250,
 "aarlig": true,
-"antal": 1174,
+"antal": 1181,
 "enheder": 114,
 "salg_aar": 12.0,
-"ventetid_aar": 100.7,
+"ventetid_aar": 101.3,
 "ventetid_kilde": "skøn",
-"interne": 68
+"interne": 69
 },
 {
 "navn": "ANDELSBOLIGFORENINGEN PARKALLEEN",
@@ -862,13 +862,13 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 332,
+"antal": 335,
 "pris_min": 880000,
 "pris_max": 1072000,
 "m2_min": 55,
 "m2_max": 112,
 "enheder": 402,
-"ventetid_aar": 12.1,
+"ventetid_aar": 12.2,
 "ventetid_kilde": "skøn",
 "interne": 18
 },
@@ -912,30 +912,6 @@
 "side": "https://www.willemoesgade20-24.dk/"
 },
 {
-"navn": "Vibenshus Boligforening",
-"cvr": null,
-"site": "https://vibenshus-boligforening.dk/",
-"adresse": "Kertemindegade 3, 2100 København Ø",
-"postnr": "2100",
-"by": "København Ø",
-"landsdel": "København og omegn",
-"lat": 55.70836193,
-"lng": 12.57841335,
-"status": "aaben",
-"side": "https://waitly.eu/da/foreninger/2100-koebenhavn-oe/vibenshus-boligforening",
-"metode": "online",
-"link": "https://app.waitly.dk/signup/c1bb5ac7-0cb4-4afa-bb3f-bed06c05114e",
-"mail": null,
-"gebyr": null,
-"aarlig": null,
-"antal": 330,
-"enheder": 50,
-"salg_aar": 6.0,
-"ventetid_aar": 58.8,
-"ventetid_kilde": "skøn",
-"interne": 45
-},
-{
 "navn": "A/B AHORNSGADE 6 A-C",
 "cvr": "15691832",
 "site": "https://www.ahornsgade6.dk/",
@@ -965,7 +941,7 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 352,
+"antal": 353,
 "pris_min": 1213352,
 "pris_max": 2968200,
 "afgift_min": 3425,
@@ -973,7 +949,7 @@
 "m2_min": 60,
 "m2_max": 143,
 "enheder": 38,
-"ventetid_aar": 139.3,
+"ventetid_aar": 139.7,
 "ventetid_kilde": "skøn",
 "interne": 37
 },
@@ -1052,11 +1028,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 1709,
+"antal": 1713,
 "m2_min": 168,
 "m2_max": 168,
 "enheder": 190,
-"ventetid_aar": 128.5,
+"ventetid_aar": 128.8,
 "ventetid_kilde": "skøn"
 },
 {
@@ -1128,9 +1104,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 409,
+"antal": 411,
 "enheder": 27,
-"ventetid_aar": 218.8,
+"ventetid_aar": 219.8,
 "ventetid_kilde": "skøn",
 "interne": 9
 },
@@ -1177,9 +1153,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 220,
+"antal": 221,
 "enheder": 41,
-"ventetid_aar": 81.2,
+"ventetid_aar": 81.5,
 "ventetid_kilde": "skøn",
 "interne": 26
 },
@@ -1247,11 +1223,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 393,
+"antal": 398,
 "m2_min": 93,
 "m2_max": 213,
 "enheder": 28,
-"ventetid_aar": 200.5,
+"ventetid_aar": 203.1,
 "ventetid_kilde": "skøn"
 },
 {
@@ -1284,9 +1260,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": false,
-"antal": 905,
+"antal": 906,
 "enheder": 215,
-"ventetid_aar": 63.0,
+"ventetid_aar": 63.1,
 "ventetid_kilde": "skøn",
 "interne": 87
 },
@@ -1341,7 +1317,7 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 160,
+"antal": 158,
 "interne": 24
 },
 {
@@ -6478,7 +6454,7 @@
 "lat": null,
 "lng": null,
 "status": "lukket",
-"side": "http://abpegasus.dk//venteliste/"
+"side": "http://abpegasus.dk/venteliste/"
 },
 {
 "navn": "A/B POSTGÅRDEN",
