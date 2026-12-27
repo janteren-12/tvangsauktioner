@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almene lejeboliger – hvor skriver man sig op?</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="style.css?v=20261227c">
+</head>
+<body>
+<header>
+  <nav class="topnav"><a href="index.html">Tvangsauktioner</a><a href="kommunale.html">Kommunale salg</a><a href="andelsboliger.html">Andelsboliger</a><a href="lejeboliger.html" class="on">Lejeboliger</a><a href="om.html">Om siden</a></nav>
+  <h1>Lejeboliger i København og Storkøbenhavn</h1>
+  <p class="sub">Næsten alle almene boliger lejes ud via ventelister. Find de afdelinger, der passer til dig – husleje, størrelse og antal boliger –
+    og se, hos hvilken udlejer du skal skrive dig op. <span id="lb-opd"></span></p>
+</header>
+<main>
+  <div class="lb-filtre boks">
+    <input id="lb-q" type="search" placeholder="Søg by, postnr., vej, afdeling eller udlejer" aria-label="Søg" autocomplete="off">
+    <label>Boligtype <select id="lb-type">
+      <option value="familie">Familiebolig</option><option value="ungdom">Ungdomsbolig</option>
+      <option value="aeldre">Ældrebolig</option><option value="senior">Seniorbolig</option><option value="">Alle typer</option></select></label>
+    <label>Højeste husleje/md. <input id="lb-leje" type="number" min="0" step="500" placeholder="fx 8000"></label>
+    <label>Mindst værelser <select id="lb-vaer"><option value="">Alle</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+    <label>Mindst m² <input id="lb-m2" type="number" min="0" step="5" placeholder="fx 60"></label>
+    <label>Område <select id="lb-omr">
+      <option value="">Hele Storkøbenhavn</option><option value="kbh">København og Frederiksberg</option><option value="omegn">Københavns omegn</option></select></label>
+    <label class="chk"><input id="lb-ledig" type="checkbox"> Kun ledige nu</label>
+  </div>
+
+  <div class="kort-top">
+    <div class="valg" role="group" aria-label="Visning">
+      <button type="button" data-lb="afd" aria-pressed="true">Afdelinger <span></span></button>
+      <button type="button" data-lb="udl" aria-pressed="false">Hvor skriver jeg mig op? <span></span></button>
+      <button type="button" data-lb="mine" aria-pressed="false">Mine <span></span></button>
+      <button type="button" data-lb="priv" aria-pressed="false" class="sekundaer">Også: private udlejere <span></span></button>
+    </div>
+    <label>Sortér <select id="lb-sort">
+      <option value="leje">Laveste husleje</option><option value="antal">Flest boliger (oftere ledig)</option>
+      <option value="m2pris">Laveste husleje pr. m²</option><option value="nr">Postnummer</option></select></label>
+  </div>
+  <p id="lb-status" aria-live="polite"></p>
+
+  <div id="lb-afd" class="kort-krop">
+    <div id="lb-map"></div>
+    <div class="kort-liste"><div id="lb-antal"></div><div id="lb-liste"></div></div>
+  </div>
+  <div id="lb-udl" hidden><ul id="lb-udl-liste" class="lb-udl"></ul></div>
+  <div id="lb-priv" hidden><p class="muted">Ledige lejeboliger direkte fra private udlejeres egne hjemmesider – ingen venteliste, du søger hos udlejeren.
+    Indtil videre: Heimstaden. Flere udlejere kommer til.</p><ul id="lb-priv-liste" class="lb-udl"></ul></div>
+  <div id="lb-mine" hidden><ul id="lb-mine-liste" class="lb-udl"></ul></div>
+
+  <p class="muted">Kilder: <a href="https://danmarkbolig.dk" target="_blank" rel="noopener">DanmarkBolig.dk</a> (Landsbyggefonden), som bygger på det offentlige Huslejeregister, og under "private udlejere" udlejernes egne hjemmesider.
+    Husleje er uden forbrug. Opskrivning foregår altid hos udlejeren selv, og de fleste tager et lille gebyr –
+    <a href="https://danmarkbolig.dk/da/naar-du-skal-leje-bolig/information-om-gebyr" target="_blank" rel="noopener">læs om gebyrer</a>.
+    "Flest boliger" er en tommelfingerregel: jo flere boliger, jo oftere bliver en ledig. Kortdata © OpenStreetMap-bidragydere.</p>
+</main>
+<footer>Uofficielt overblik. Tjek altid husleje og regler hos udlejeren, før du skriver dig op.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="lejeboliger.js?v=20261227c"></script>
+</body>
+</html>

@@ -153,3 +153,32 @@ button.link { background:none; border:0; color:var(--accent); text-decoration:un
 .om h2 { font-size:1.1rem; margin:22px 0 6px; }
 .om ul { padding-left:20px; }
 .om li { margin:4px 0; }
+
+/* lejeboliger */
+.lb-filtre { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:flex-end; }
+.lb-filtre #lb-q { flex:1 1 260px; }
+.lb-filtre label.chk { align-self:center; }
+#lb-map { height:100%; z-index:0; }
+.kort-liste { display:flex; flex-direction:column; min-height:0; border-left:1px solid var(--line); }
+#lb-antal { padding:10px 14px; font-weight:600; border-bottom:1px solid var(--line); }
+#lb-liste { overflow-y:auto; flex:1; }
+.lb-r { padding:10px 14px; border-bottom:1px solid var(--line); cursor:pointer; }
+.lb-r:hover { background:var(--bg); }
+.lb-r .k-navn { font-weight:600; overflow-wrap:anywhere; }
+.lb-r .op-knapper { margin-top:6px; }
+.lb-r .knap { padding:6px 10px; font-size:.85rem; }
+#lb-flere { margin:10px 14px; }
+#lb-afd { grid-template-columns:1fr 400px; }
+.lb-udl { list-style:none; margin:0 0 12px; padding:0; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+.lb-udl li { display:flex; gap:10px 16px; align-items:center; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--line); }
+.lb-udl li:last-child { border-bottom:0; }
+.lb-udl button { min-height:40px; cursor:pointer; }
+#lb-status:empty { display:none; }
+@media (max-width:800px) {
+  #lb-afd { grid-template-columns:1fr; grid-template-rows:50vh auto; height:auto; }
+  .kort-liste { border-left:0; border-top:1px solid var(--line); }
+  #lb-liste { max-height:60vh; }
+  .lb-udl li { flex-direction:column; align-items:stretch; }
+}
+#lb-afd[hidden], #lb-udl[hidden], #lb-priv[hidden], #lb-mine[hidden] { display:none; }
+.valg button.sekundaer:not([aria-pressed="true"]) { opacity:.75; font-weight:normal; border-style:dashed; }

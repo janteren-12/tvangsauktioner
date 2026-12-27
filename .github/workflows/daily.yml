@@ -42,6 +42,14 @@ jobs:
         run: python venteliste.py --max 120
         continue-on-error: true
         timeout-minutes: 20
+      - name: Almene lejeboliger (DanmarkBolig.dk)
+        run: python lejeboliger.py --detaljer 250
+        continue-on-error: true
+        timeout-minutes: 30
+      - name: Ledige private lejeboliger (udlejernes egne sider)
+        run: python private_udlejere.py
+        continue-on-error: true
+        timeout-minutes: 5
       - name: Gem ændringer
         run: |
           git config user.name "daglig-opdatering"
