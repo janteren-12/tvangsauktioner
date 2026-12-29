@@ -1,18 +1,18 @@
 {
-"opdateret": "2026-12-28T15:24",
+"opdateret": "2026-12-29T14:31",
 "boliger": [
 {
 "udlejer": "Heimstaden",
-"adresse": "C.F. Richs Vej 105C, 3. 307",
+"adresse": "C.F. Richs Vej 105C, st. 7",
 "postnr": "2000",
 "by": "Frederiksberg",
-"leje": 8300,
+"leje": 8200,
 "vaerelser": 1,
 "m2": 23,
-"ledig_fra": "07-01-2027",
+"ledig_fra": null,
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105c-3-307-2000-frederiksberg/"
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105c-st-7-2000-frederiksberg/"
 },
 {
 "udlejer": "Heimstaden",
@@ -24,47 +24,34 @@
 "m2": 23,
 "ledig_fra": "07-01-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105c-1-109-2000-frederiksberg/"
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "C.F. Richs Vej 105D, 2. 220",
+"adresse": "C.F. Richs Vej 105C, 3. 307",
+"postnr": "2000",
+"by": "Frederiksberg",
+"leje": 8300,
+"vaerelser": 1,
+"m2": 23,
+"ledig_fra": "07-01-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105c-3-307-2000-frederiksberg/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "C.F. Richs Vej 105D, 1. 116",
 "postnr": "2000",
 "by": "Frederiksberg",
 "leje": 8500,
 "vaerelser": 1,
 "m2": 26,
-"ledig_fra": null,
+"ledig_fra": "02-02-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105d-2-220-2000-frederiksberg/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "C.F. Richs Vej 105D, 3. 320",
-"postnr": "2000",
-"by": "Frederiksberg",
-"leje": 8500,
-"vaerelser": 1,
-"m2": 26,
-"ledig_fra": "29-01-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105d-3-320-2000-frederiksberg/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Preben Kaas' Vænge 3, st. 17.",
-"postnr": "2000",
-"by": "Frederiksberg",
-"leje": 8500,
-"vaerelser": 1,
-"m2": 38,
-"ledig_fra": null,
-"type": "Studiebolig",
-"maerke": "Studiebolig",
-"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-st-17-2000-frederiksberg/"
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105d-1-116-2000-frederiksberg/"
 },
 {
 "udlejer": "Heimstaden",
@@ -81,19 +68,6 @@
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "C.F. Richs Vej 105C, st. 7",
-"postnr": "2000",
-"by": "Frederiksberg",
-"leje": 8500,
-"vaerelser": 1,
-"m2": 23,
-"ledig_fra": null,
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105c-st-7-2000-frederiksberg/"
-},
-{
-"udlejer": "Heimstaden",
 "adresse": "Preben Kaas' Vænge 3, st. 14.",
 "postnr": "2000",
 "by": "Frederiksberg",
@@ -107,29 +81,29 @@
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "C.F. Richs Vej 105D, 1. 116",
+"adresse": "Preben Kaas' Vænge 3, st. 17.",
+"postnr": "2000",
+"by": "Frederiksberg",
+"leje": 8500,
+"vaerelser": 1,
+"m2": 38,
+"ledig_fra": null,
+"type": "Studiebolig",
+"maerke": "Studiebolig",
+"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-st-17-2000-frederiksberg/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "C.F. Richs Vej 105D, 2. 220",
 "postnr": "2000",
 "by": "Frederiksberg",
 "leje": 8500,
 "vaerelser": 1,
 "m2": 26,
-"ledig_fra": "02-02-2027",
+"ledig_fra": null,
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105d-1-116-2000-frederiksberg/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Lyngby Hovedgade 63, 3. 10",
-"postnr": "2800",
-"by": "Kongens Lyngby",
-"leje": 8550,
-"vaerelser": 1,
-"m2": 34,
-"ledig_fra": "02-04-2027",
-"type": "Lejlighed",
-"maerke": null,
-"url": "https://heimstaden.dk/lejebolig/lyngby-hovedgade-63-3-10-2800-kongens-lyngby/"
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105d-2-220-2000-frederiksberg/"
 },
 {
 "udlejer": "Heimstaden",
@@ -146,6 +120,19 @@
 },
 {
 "udlejer": "Heimstaden",
+"adresse": "Lyngby Hovedgade 63, 3. 10",
+"postnr": "2800",
+"by": "Kongens Lyngby",
+"leje": 8550,
+"vaerelser": 1,
+"m2": 34,
+"ledig_fra": "02-04-2027",
+"type": "Lejlighed",
+"maerke": null,
+"url": "https://heimstaden.dk/lejebolig/lyngby-hovedgade-63-3-10-2800-kongens-lyngby/"
+},
+{
+"udlejer": "Heimstaden",
 "adresse": "Preben Kaas' Vænge 3, 1. 111.",
 "postnr": "2000",
 "by": "Frederiksberg",
@@ -159,19 +146,6 @@
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "Preben Kaas' Vænge 3, 2. 205.",
-"postnr": "2000",
-"by": "Frederiksberg",
-"leje": 8900,
-"vaerelser": 1,
-"m2": 35,
-"ledig_fra": null,
-"type": "Studiebolig",
-"maerke": "Studiebolig",
-"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-2-205-2000-frederiksberg/"
-},
-{
-"udlejer": "Heimstaden",
 "adresse": "Preben Kaas' Vænge 3, 4. 408.",
 "postnr": "2000",
 "by": "Frederiksberg",
@@ -182,6 +156,19 @@
 "type": "Studiebolig",
 "maerke": "Studiebolig",
 "url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-4-408-2000-frederiksberg/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "Preben Kaas' Vænge 3, 2. 205.",
+"postnr": "2000",
+"by": "Frederiksberg",
+"leje": 8900,
+"vaerelser": 1,
+"m2": 35,
+"ledig_fra": null,
+"type": "Studiebolig",
+"maerke": "Studiebolig",
+"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-2-205-2000-frederiksberg/"
 },
 {
 "udlejer": "Heimstaden",
@@ -206,21 +193,21 @@
 "m2": 28,
 "ledig_fra": null,
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105d-st-16-2000-frederiksberg/"
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "Preben Kaas' Vænge 3, 3. 311.",
-"postnr": "2000",
-"by": "Frederiksberg",
-"leje": 9000,
+"adresse": "Dortheavej 2, 1. 17.",
+"postnr": "2400",
+"by": "København NV",
+"leje": 9300,
 "vaerelser": 1,
-"m2": 35,
-"ledig_fra": "01-03-2027",
-"type": "Studiebolig",
-"maerke": "Studiebolig",
-"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-3-311-2000-frederiksberg/"
+"m2": 41,
+"ledig_fra": null,
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/dortheavej-2-1-17-2400-koebenhavn-nv/"
 },
 {
 "udlejer": "Heimstaden",
@@ -232,7 +219,7 @@
 "m2": 41,
 "ledig_fra": "01-03-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 28. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/dortheavej-2-3-5-2400-koebenhavn-nv/"
 },
 {
@@ -245,21 +232,8 @@
 "m2": 41,
 "ledig_fra": "01-03-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 28. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/dortheavej-2-3-10-2400-koebenhavn-nv/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Dortheavej 2, 1. 17.",
-"postnr": "2400",
-"by": "København NV",
-"leje": 9300,
-"vaerelser": 1,
-"m2": 41,
-"ledig_fra": null,
-"type": "Lejlighed",
-"maerke": "Åbent hus 28. dec.",
-"url": "https://heimstaden.dk/lejebolig/dortheavej-2-1-17-2400-koebenhavn-nv/"
 },
 {
 "udlejer": "Heimstaden",
@@ -271,7 +245,7 @@
 "m2": 41,
 "ledig_fra": null,
 "type": "Lejlighed",
-"maerke": "Åbent hus 28. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/dortheavej-2-4-15-2400-koebenhavn-nv/"
 },
 {
@@ -297,7 +271,7 @@
 "m2": 42,
 "ledig_fra": "27-02-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-47-2200-koebenhavn-n/"
 },
 {
@@ -310,7 +284,7 @@
 "m2": 31,
 "ledig_fra": "23-02-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/cf-richs-vej-105c-5-506-2000-frederiksberg/"
 },
 {
@@ -328,71 +302,6 @@
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "Tagensvej 129, 1. 58",
-"postnr": "2200",
-"by": "København N",
-"leje": 12900,
-"vaerelser": 2,
-"m2": 48,
-"ledig_fra": "16-03-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-58-2200-koebenhavn-n/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Tagensvej 129, 1. 3",
-"postnr": "2200",
-"by": "København N",
-"leje": 12900,
-"vaerelser": 2,
-"m2": 48,
-"ledig_fra": "27-02-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-3-2200-koebenhavn-n/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Tagensvej 129, 1. 1.",
-"postnr": "2200",
-"by": "København N",
-"leje": 12900,
-"vaerelser": 2,
-"m2": 48,
-"ledig_fra": "01-02-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-1-2200-koebenhavn-n/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Tagensvej 129, 3. 59",
-"postnr": "2200",
-"by": "København N",
-"leje": 12900,
-"vaerelser": 2,
-"m2": 48,
-"ledig_fra": "16-02-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/tagensvej-129-3-59-2200-koebenhavn-n/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Tagensvej 129, 1. 5",
-"postnr": "2200",
-"by": "København N",
-"leje": 12900,
-"vaerelser": 2,
-"m2": 48,
-"ledig_fra": "25-02-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
-"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-5-2200-koebenhavn-n/"
-},
-{
-"udlejer": "Heimstaden",
 "adresse": "Tagensvej 135, 3. 8",
 "postnr": "2200",
 "by": "København N",
@@ -401,8 +310,21 @@
 "m2": 48,
 "ledig_fra": "15-02-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/tagensvej-135-3-8-2200-koebenhavn-n/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "Tagensvej 129, 1. 58",
+"postnr": "2200",
+"by": "København N",
+"leje": 12900,
+"vaerelser": 2,
+"m2": 48,
+"ledig_fra": "16-03-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-58-2200-koebenhavn-n/"
 },
 {
 "udlejer": "Heimstaden",
@@ -414,8 +336,60 @@
 "m2": 48,
 "ledig_fra": null,
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/tagensvej-129-3-3-2200-koebenhavn-n/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "Tagensvej 129, 1. 5",
+"postnr": "2200",
+"by": "København N",
+"leje": 12900,
+"vaerelser": 2,
+"m2": 48,
+"ledig_fra": "25-02-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-5-2200-koebenhavn-n/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "Tagensvej 129, 1. 3",
+"postnr": "2200",
+"by": "København N",
+"leje": 12900,
+"vaerelser": 2,
+"m2": 48,
+"ledig_fra": "27-02-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-3-2200-koebenhavn-n/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "Tagensvej 129, 3. 59",
+"postnr": "2200",
+"by": "København N",
+"leje": 12900,
+"vaerelser": 2,
+"m2": 48,
+"ledig_fra": "16-02-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/tagensvej-129-3-59-2200-koebenhavn-n/"
+},
+{
+"udlejer": "Heimstaden",
+"adresse": "Tagensvej 129, 1. 1.",
+"postnr": "2200",
+"by": "København N",
+"leje": 12900,
+"vaerelser": 2,
+"m2": 48,
+"ledig_fra": "01-02-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/tagensvej-129-1-1-2200-koebenhavn-n/"
 },
 {
 "udlejer": "Heimstaden",
@@ -440,21 +414,8 @@
 "m2": 58,
 "ledig_fra": "22-01-2027",
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/tagensvej-135-4-6-2200-koebenhavn-n/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Østbrovej 2D, 4. 4.",
-"postnr": "2600",
-"by": "Glostrup",
-"leje": 13600,
-"vaerelser": 3,
-"m2": 93,
-"ledig_fra": "07-01-2027",
-"type": "Lejlighed",
-"maerke": null,
-"url": "https://heimstaden.dk/lejebolig/oestbrovej-2d-4-4-2600-glostrup/"
 },
 {
 "udlejer": "Heimstaden",
@@ -471,16 +432,16 @@
 },
 {
 "udlejer": "Heimstaden",
-"adresse": "Preben Kaas' Vænge 3, 1. 109.",
-"postnr": "2000",
-"by": "Frederiksberg",
-"leje": 13700,
-"vaerelser": 2,
-"m2": 50,
+"adresse": "Østbrovej 2D, 4. 4.",
+"postnr": "2600",
+"by": "Glostrup",
+"leje": 13600,
+"vaerelser": 3,
+"m2": 93,
 "ledig_fra": "07-01-2027",
-"type": "Studiebolig",
-"maerke": "Studiebolig",
-"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-1-109-2000-frederiksberg/"
+"type": "Lejlighed",
+"maerke": null,
+"url": "https://heimstaden.dk/lejebolig/oestbrovej-2d-4-4-2600-glostrup/"
 },
 {
 "udlejer": "Heimstaden",
@@ -497,6 +458,19 @@
 },
 {
 "udlejer": "Heimstaden",
+"adresse": "Preben Kaas' Vænge 3, 1. 109.",
+"postnr": "2000",
+"by": "Frederiksberg",
+"leje": 13700,
+"vaerelser": 2,
+"m2": 50,
+"ledig_fra": "07-01-2027",
+"type": "Studiebolig",
+"maerke": "Studiebolig",
+"url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-1-109-2000-frederiksberg/"
+},
+{
+"udlejer": "Heimstaden",
 "adresse": "Preben Kaas' Vænge 3, 2. 214.",
 "postnr": "2000",
 "by": "Frederiksberg",
@@ -507,19 +481,6 @@
 "type": "Studiebolig",
 "maerke": "Studiebolig",
 "url": "https://heimstaden.dk/lejebolig/preben-kaas-vaenge-3-2-214-2000-frederiksberg/"
-},
-{
-"udlejer": "Heimstaden",
-"adresse": "Dortheavej 2, 2. 2.",
-"postnr": "2400",
-"by": "København NV",
-"leje": 13750,
-"vaerelser": 2,
-"m2": 70,
-"ledig_fra": "07-01-2027",
-"type": "Lejlighed",
-"maerke": "Åbent hus 5. jan.",
-"url": "https://heimstaden.dk/lejebolig/dortheavej-2-2-2-2400-koebenhavn-nv/"
 },
 {
 "udlejer": "Heimstaden",
@@ -536,6 +497,19 @@
 },
 {
 "udlejer": "Heimstaden",
+"adresse": "Dortheavej 2, 2. 2.",
+"postnr": "2400",
+"by": "København NV",
+"leje": 13750,
+"vaerelser": 2,
+"m2": 70,
+"ledig_fra": "07-01-2027",
+"type": "Lejlighed",
+"maerke": "Åbent hus 5. jan.",
+"url": "https://heimstaden.dk/lejebolig/dortheavej-2-2-2-2400-koebenhavn-nv/"
+},
+{
+"udlejer": "Heimstaden",
 "adresse": "Tagensvej 135, 2. 10",
 "postnr": "2200",
 "by": "København N",
@@ -544,7 +518,7 @@
 "m2": 62,
 "ledig_fra": null,
 "type": "Lejlighed",
-"maerke": "Åbent hus 29. dec.",
+"maerke": "Åbent hus 5. jan.",
 "url": "https://heimstaden.dk/lejebolig/tagensvej-135-2-10-2200-koebenhavn-n/"
 },
 {

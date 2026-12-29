@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-28T15:21",
+"opdateret": "2026-12-29T14:29",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -4933,11 +4933,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 176,
+"antal": 177,
 "m2_min": 72,
 "m2_max": 95,
 "enheder": 27,
-"ventetid_aar": 96.6,
+"ventetid_aar": 97.1,
 "ventetid_kilde": "skøn",
 "interne": 13
 },
@@ -4958,11 +4958,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 170,
+"antal": 169,
 "m2_min": 62,
 "m2_max": 106,
 "enheder": 52,
-"ventetid_aar": 50.4,
+"ventetid_aar": 50.1,
 "ventetid_kilde": "skøn",
 "interne": 27
 },
@@ -5043,9 +5043,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": false,
-"antal": 239,
+"antal": 238,
 "enheder": 178,
-"ventetid_aar": 21.9,
+"ventetid_aar": 21.8,
 "ventetid_kilde": "skøn",
 "interne": 67
 },
@@ -5331,11 +5331,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": false,
-"antal": 60,
+"antal": 59,
 "m2_min": 102,
 "m2_max": 105,
 "enheder": 33,
-"ventetid_aar": 26.0,
+"ventetid_aar": 25.5,
 "ventetid_kilde": "skøn"
 },
 {
@@ -5368,11 +5368,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": false,
-"antal": 39,
+"antal": 40,
 "m2_min": 105,
 "m2_max": 105,
 "enheder": 27,
-"ventetid_aar": 20.6,
+"ventetid_aar": 21.2,
 "ventetid_kilde": "skøn"
 },
 {
