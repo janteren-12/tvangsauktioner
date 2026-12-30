@@ -21454,6 +21454,8 @@
 "tjekket": "2026-12-29"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4690-haslev/andelsboligforeningen-toepkilde-2",
 "navn": "Andelsboligforeningen Tøpkilde 2",
 "hjemmeside": null,
@@ -21477,9 +21479,16 @@
 },
 "enheder": 14,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Nuværende adresse",
+"Telefonnummer"
+],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/2059-ab-kobberhjornet",
 "navn": "A/B Kobberhjørnet",
 "hjemmeside": "https://kobberhjoernet.probo.dk/",
@@ -21512,20 +21521,15 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 23,
-"antal": 23
+"aktive": 22,
+"antal": 22
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": true,
-"felter": [
-"Fulde navn",
-"E-mailadresse",
-"Nuværende adresse",
-"Telefonnummer"
-]
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": false,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/2152-ab-gronnegade",
 "navn": "A/B Grønnegade",
 "hjemmeside": "https://abgroennegade.probo.dk",
@@ -21556,11 +21560,11 @@
 "antal": 0
 }
 ],
-"tjekket": "2026-12-17",
-"tilmeld_aaben": false,
-"felter": []
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-abrikoshaven",
 "navn": "Andelsboligforeningen Abrikoshaven",
 "hjemmeside": null,
@@ -21584,9 +21588,11 @@
 },
 "enheder": 8,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-appenaes-1",
 "navn": "Andelsboligforeningen Appenæs 1",
 "hjemmeside": null,
@@ -21610,9 +21616,11 @@
 },
 "enheder": 26,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-birgittegaarden",
 "navn": "Andelsboligforeningen Birgittegården",
 "hjemmeside": null,
@@ -21636,9 +21644,11 @@
 },
 "enheder": 29,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-erantisvej",
 "navn": "Andelsboligforeningen Erantisvej",
 "hjemmeside": null,
@@ -21662,9 +21672,11 @@
 },
 "enheder": 24,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-fyrreparken-naestved",
 "navn": "Andelsboligforeningen Fyrreparken Næstved",
 "hjemmeside": null,
@@ -21688,9 +21700,11 @@
 },
 "enheder": 12,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-kornbakken",
 "navn": "Andelsboligforeningen Kornbakken",
 "hjemmeside": null,
@@ -21713,9 +21727,11 @@
 "currency": "DKK"
 },
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-moellehaven",
 "navn": "Andelsboligforeningen Møllehaven",
 "hjemmeside": null,
@@ -21739,9 +21755,11 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-orion-husene",
 "navn": "Andelsboligforeningen Orion Husene",
 "hjemmeside": null,
@@ -21765,9 +21783,11 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-poppellunden-i",
 "navn": "Andelsboligforeningen Poppellunden I",
 "hjemmeside": null,
@@ -21791,9 +21811,11 @@
 },
 "enheder": 19,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-rosenvaenget-2",
 "navn": "Andelsboligforeningen Rosenvænget 2",
 "hjemmeside": null,
@@ -21817,9 +21839,11 @@
 },
 "enheder": 18,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/andelsboligforeningen-sjoelund",
 "navn": "Andelsboligforeningen Sjølund",
 "hjemmeside": null,
@@ -21843,9 +21867,11 @@
 },
 "enheder": 9,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4700-naestved/bryggerhaven-andelsboligforening",
 "navn": "Bryggerhaven andelsboligforening",
 "hjemmeside": null,
@@ -21869,9 +21895,11 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4736-karrebaeksminde/andelsboligforeningen-kildelunden-etape-1",
 "navn": "Andelsboligforeningen Kildelunden Etape 1",
 "hjemmeside": null,
@@ -21895,9 +21923,11 @@
 },
 "enheder": 15,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4760-vordingborg/andelsboligforeningen-kastrupparken-i-kastrup",
 "navn": "Andelsboligforeningen Kastrupparken I, Kastrup",
 "hjemmeside": null,
@@ -21921,9 +21951,11 @@
 },
 "enheder": 9,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4773-stensved/andelsboligforeningen-soevangen-ii",
 "navn": "Andelsboligforeningen Søvangen II",
 "hjemmeside": null,
@@ -21947,9 +21979,11 @@
 },
 "enheder": 12,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4780-stege/andelsboligforeningen-byparken-stege",
 "navn": "Andelsboligforeningen Byparken, Stege",
 "hjemmeside": null,
@@ -21973,9 +22007,11 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4793-bogoe-by/andelsboligforeningen-skovvangen-bogoe",
 "navn": "Andelsboligforeningen Skovvangen, Bogø",
 "hjemmeside": null,
@@ -21999,9 +22035,11 @@
 },
 "enheder": 12,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4800-nykoebing-f/andelsboligforeningen-groennegaarden",
 "navn": "Andelsboligforeningen Grønnegården",
 "hjemmeside": null,
@@ -22025,9 +22063,11 @@
 },
 "enheder": 24,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4800-nykoebing-f/andelsboligforeningen-skovparken-1-nykoebing-falster",
 "navn": "Andelsboligforeningen Skovparken 1, Nykøbing Falster",
 "hjemmeside": null,
@@ -22051,9 +22091,11 @@
 },
 "enheder": 13,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 },
 {
+"tilmeld_aaben": null,
+"felter": [],
 "url": "https://waitly.eu/da/foreninger/4900-nakskov/ab-skovhegnet-iv",
 "navn": "AB Skovhegnet IV",
 "hjemmeside": null,
@@ -22077,6 +22119,6 @@
 },
 "enheder": 16,
 "lister": [],
-"tjekket": "2026-12-17"
+"tjekket": "2026-12-30"
 }
 ]

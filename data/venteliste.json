@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-29T14:29",
+"opdateret": "2026-12-30T13:32",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -5810,11 +5810,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 23,
+"antal": 22,
 "pris_min": 533637,
 "pris_max": 853836,
 "enheder": 26,
-"ventetid_aar": 12.9,
+"ventetid_aar": 12.4,
 "ventetid_kilde": "skøn",
 "interne": 1
 },
