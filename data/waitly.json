@@ -25,7 +25,7 @@
 },
 "enheder": 27,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -53,7 +53,7 @@
 },
 "enheder": 156,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -81,7 +81,7 @@
 },
 "enheder": 29,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -109,7 +109,7 @@
 },
 "enheder": 21,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -137,7 +137,7 @@
 },
 "enheder": 100,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -189,7 +189,7 @@
 "antal": 155
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -237,11 +237,11 @@
 {
 "navn": "Relations venteliste",
 "aaben": true,
-"aktive": 29,
-"antal": 29
+"aktive": 28,
+"antal": 28
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -283,10 +283,10 @@
 "navn": "Ekstern venteliste",
 "aaben": true,
 "aktive": 761,
-"antal": 814
+"antal": 815
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -314,7 +314,7 @@
 },
 "enheder": 15,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -342,7 +342,7 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -370,7 +370,7 @@
 },
 "enheder": 39,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -398,7 +398,7 @@
 },
 "enheder": 21,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -426,7 +426,7 @@
 },
 "enheder": 19,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -454,7 +454,7 @@
 },
 "enheder": 19,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -482,7 +482,7 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -510,7 +510,7 @@
 },
 "enheder": 31,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -538,7 +538,7 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -566,7 +566,7 @@
 },
 "enheder": 35,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -594,7 +594,7 @@
 },
 "enheder": 27,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -622,7 +622,7 @@
 },
 "enheder": 156,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -650,7 +650,7 @@
 },
 "enheder": 14,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -682,17 +682,17 @@
 {
 "navn": "AB Enghaven - Intern Venteliste",
 "aaben": false,
-"aktive": 313,
-"antal": 327
+"aktive": 312,
+"antal": 326
 },
 {
 "navn": "AB Enghaven - Ekstern Venteliste",
 "aaben": true,
-"aktive": 855,
-"antal": 949
+"aktive": 853,
+"antal": 947
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -720,7 +720,7 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -748,7 +748,7 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -776,7 +776,7 @@
 },
 "enheder": 101,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -804,7 +804,7 @@
 },
 "enheder": 72,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -832,7 +832,7 @@
 },
 "enheder": 15,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -860,7 +860,7 @@
 },
 "enheder": 58,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -888,7 +888,7 @@
 },
 "enheder": 62,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -916,7 +916,7 @@
 },
 "enheder": 22,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -944,7 +944,7 @@
 },
 "enheder": 40,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -972,7 +972,7 @@
 },
 "enheder": 42,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -999,7 +999,7 @@
 "currency": "DKK"
 },
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -1027,7 +1027,7 @@
 },
 "enheder": 70,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1068,11 +1068,11 @@
 {
 "navn": "A/B Gl Kongevej 35 A - 37 A - Ekstern venteliste",
 "aaben": true,
-"aktive": 810,
-"antal": 873
+"aktive": 822,
+"antal": 885
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -1131,7 +1131,7 @@
 "antal": 151
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1186,7 +1186,7 @@
 "antal": 80
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1229,11 +1229,11 @@
 {
 "navn": "Ekstern venteslite",
 "aaben": true,
-"aktive": 39,
-"antal": 39
+"aktive": 41,
+"antal": 41
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1264,11 +1264,11 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 194,
-"antal": 206
+"aktive": 193,
+"antal": 205
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1310,11 +1310,11 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 332,
-"antal": 355
+"aktive": 333,
+"antal": 356
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1362,11 +1362,11 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 145,
-"antal": 154
+"aktive": 148,
+"antal": 156
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1413,11 +1413,11 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 120,
-"antal": 126
+"aktive": 121,
+"antal": 127
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1466,7 +1466,7 @@
 "antal": 113
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1503,7 +1503,7 @@
 "antal": 50
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1550,7 +1550,7 @@
 "antal": 52
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1591,7 +1591,7 @@
 "antal": 150
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -1628,7 +1628,7 @@
 "antal": 0
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1677,7 +1677,7 @@
 "antal": 40
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -1718,7 +1718,7 @@
 "antal": 33
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1758,11 +1758,11 @@
 {
 "navn": "A/B Tusindfryd - Ekstern venteliste",
 "aaben": true,
-"aktive": 420,
-"antal": 449
+"aktive": 422,
+"antal": 451
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1803,7 +1803,7 @@
 "antal": 125
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1846,11 +1846,11 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 191,
-"antal": 206
+"aktive": 192,
+"antal": 207
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1891,7 +1891,7 @@
 "antal": 80
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -1925,7 +1925,7 @@
 "antal": 0
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -1972,7 +1972,7 @@
 "antal": 109
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -2021,11 +2021,11 @@
 {
 "navn": "Relations venteliste",
 "aaben": true,
-"aktive": 621,
-"antal": 649
+"aktive": 623,
+"antal": 651
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -2074,7 +2074,7 @@
 "antal": 65
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -2110,7 +2110,7 @@
 "antal": 60
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -2153,11 +2153,17 @@
 "antal": 500
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
-"tilmeld_aaben": false,
-"felter": [],
+"tilmeld_aaben": true,
+"felter": [
+"Fulde navn",
+"E-mailadresse",
+"Nuværende adresse",
+"Telefonnummer",
+"Fødselsdag"
+],
 "url": "https://waitly.eu/da/foreninger/1754-koebenhavn-v/a-b-baghuset",
 "navn": "A/B Baghuset",
 "hjemmeside": null,
@@ -2190,11 +2196,11 @@
 {
 "navn": "Ekstern venteliste",
 "aaben": true,
-"aktive": 274,
-"antal": 301
+"aktive": 273,
+"antal": 299
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2234,7 +2240,7 @@
 "antal": 49
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -2275,7 +2281,7 @@
 "antal": 500
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2316,7 +2322,7 @@
 "antal": 148
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -2356,7 +2362,7 @@
 "antal": 250
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2384,7 +2390,7 @@
 },
 "enheder": 14,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2412,7 +2418,7 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2440,7 +2446,7 @@
 },
 "enheder": 52,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2468,7 +2474,7 @@
 },
 "enheder": 50,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2496,7 +2502,7 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2524,7 +2530,7 @@
 },
 "enheder": 17,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2552,7 +2558,7 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2580,7 +2586,7 @@
 },
 "enheder": 25,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2608,7 +2614,7 @@
 },
 "enheder": 26,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2636,7 +2642,7 @@
 },
 "enheder": 11,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2664,7 +2670,7 @@
 },
 "enheder": 28,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2692,7 +2698,7 @@
 },
 "enheder": 41,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2720,7 +2726,7 @@
 },
 "enheder": 30,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2748,7 +2754,7 @@
 },
 "enheder": 16,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2788,7 +2794,7 @@
 "antal": 33
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2818,11 +2824,11 @@
 {
 "navn": "Relations venteliste",
 "aaben": false,
-"aktive": 72,
-"antal": 76
+"aktive": 71,
+"antal": 75
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -2862,7 +2868,7 @@
 "antal": 28
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -2910,7 +2916,7 @@
 "antal": 58
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -2953,7 +2959,7 @@
 "antal": 200
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -3000,7 +3006,7 @@
 "antal": 42
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": true,
@@ -3048,7 +3054,7 @@
 "antal": 36
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3076,7 +3082,7 @@
 },
 "enheder": 22,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -3116,7 +3122,7 @@
 "antal": 104
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -3164,7 +3170,7 @@
 "antal": 352
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
@@ -3211,7 +3217,7 @@
 "antal": 150
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3239,7 +3245,7 @@
 },
 "enheder": 11,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3278,11 +3284,11 @@
 {
 "navn": "Familieliste",
 "aaben": false,
-"aktive": 142,
-"antal": 237
+"aktive": 141,
+"antal": 236
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3310,7 +3316,7 @@
 },
 "enheder": 55,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3338,7 +3344,7 @@
 },
 "enheder": 10,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3366,7 +3372,7 @@
 },
 "enheder": 40,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3394,7 +3400,7 @@
 },
 "enheder": 20,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3422,7 +3428,7 @@
 },
 "enheder": 25,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3450,7 +3456,7 @@
 },
 "enheder": 21,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3509,7 +3515,7 @@
 "antal": 186
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -3537,7 +3543,7 @@
 },
 "enheder": 139,
 "lister": [],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": null,
@@ -7601,7 +7607,7 @@
 "antal": 0
 }
 ],
-"tjekket": "2026-12-24"
+"tjekket": "2026-12-31"
 },
 {
 "tilmeld_aaben": false,
