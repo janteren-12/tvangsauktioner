@@ -182,3 +182,38 @@ button.link { background:none; border:0; color:var(--accent); text-decoration:un
 }
 #lb-afd[hidden], #lb-udl[hidden], #lb-priv[hidden], #lb-mine[hidden] { display:none; }
 .valg button.sekundaer:not([aria-pressed="true"]) { opacity:.75; font-weight:normal; border-style:dashed; }
+
+/* Kommunale salg */
+.ks-typer { max-width:calc(1300px - 32px); margin:0 auto 14px; }
+@media (max-width:1332px) { .ks-typer { margin-left:16px; margin-right:16px; } }
+.ks-typer h2 { margin:0 0 4px; font-size:1.15rem; }
+.ks-typer > p { margin:0 0 12px; }
+.ks-kort { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; }
+.ks-type { display:grid; grid-template-columns:auto 1fr; gap:2px 10px; text-align:left; background:#fff; border:2px solid var(--line); border-left:6px solid var(--f); border-radius:10px; padding:10px 12px; cursor:pointer; font:inherit; color:var(--ink); }
+.ks-type:hover { border-color:var(--f); }
+.ks-type[aria-pressed=true] { background:var(--fl); border-color:var(--f); box-shadow:0 0 0 1px var(--f); }
+.ks-ikon { grid-row:span 3; font-size:1.6rem; line-height:1; }
+.ks-navn { font-weight:600; }
+.ks-navn b { color:var(--f); margin-left:4px; }
+.ks-jord { font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--f); }
+.ks-tekst { font-size:.82rem; color:var(--mute); }
+.ks-ekstra { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:8px; }
+.ks-lille { background:#fff; border:1px solid var(--line); border-radius:999px; padding:4px 12px; font:inherit; font-size:.85rem; cursor:pointer; }
+.ks-lille[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:#fff; }
+.t-hus { --f:#2f9e44; --fl:#ebfbee; } .t-stor { --f:#0c8599; --fl:#e3fafc; } .t-erhverv { --f:#1f5fbf; --fl:#e7f0fd; }
+.t-jord { --f:#8a6d1f; --fl:#fbf5e3; } .t-bygning { --f:#e8590c; --fl:#fff4e6; } .t-andet, .t-oversigt { --f:#868e96; --fl:#f1f3f5; }
+.ks-liste { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.ks-r { display:flex; gap:14px; align-items:center; justify-content:space-between; background:var(--card); border:1px solid var(--line); border-left:6px solid var(--f); border-radius:10px; padding:12px 14px; }
+.ks-r .op-midt { flex:1; min-width:0; }
+.ks-typelinje { font-size:.78rem; font-weight:600; color:var(--f); margin-bottom:2px; }
+.ks-typelinje i { font-style:normal; font-weight:400; color:var(--mute); }
+.ks-titel { font-size:1.02rem; }
+.ks-r .op-knapper { flex:none; flex-direction:column; align-items:flex-end; }
+.ks-fundet { font-size:.78rem; }
+.ks-haster { background:#fff0f0; color:#c92a2a; font-weight:600; }
+.ks-tom { padding:20px; background:var(--card); border-radius:10px; }
+@media (max-width:640px) {
+  .ks-r { flex-direction:column; align-items:stretch; }
+  .ks-r .op-knapper { align-items:stretch; }
+  .ks-kort { grid-template-columns:1fr; }
+}

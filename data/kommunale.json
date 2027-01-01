@@ -15,7 +15,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Ejendomme til salg"
  },
  {
   "titel": "Storparceller til salg",
@@ -33,7 +36,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Storparceller til salg"
  },
  {
   "titel": "Byggegrunde",
@@ -53,7 +59,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Byggegrunde"
  },
  {
   "titel": "Ejendomme og grunde til salg",
@@ -74,7 +83,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-18"
+  "aendret": "2026-12-18",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Ejendomme og grunde til salg"
  },
  {
   "titel": "Grunde og bygninger",
@@ -94,7 +106,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-23",
   "paa_sitet": false,
-  "sidst_set": "2026-12-08"
+  "sidst_set": "2026-12-08",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Grunde og bygninger"
  },
  {
   "titel": "Hulemosegård til salg ved offentligt udbud",
@@ -112,7 +127,10 @@
   "tjekket": "2026-11-22",
   "foerst_set": "2026-11-08",
   "paa_sitet": false,
-  "sidst_set": "2026-11-22"
+  "sidst_set": "2026-11-22",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Hulemosegård til salg ved offentligt udbud"
  },
  {
   "titel": "Konkurrence om udviklingen af Lunden og Højen i Tune",
@@ -130,7 +148,10 @@
   "tjekket": "2026-12-30",
   "foerst_set": "2026-12-09",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Konkurrence om udviklingen af Lunden og Højen i Tune"
  },
  {
   "titel": "Erhvervsarealer i Græsted",
@@ -148,7 +169,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsarealer i Græsted"
  },
  {
   "titel": "Erhvervsarealer i Helsinge",
@@ -166,7 +190,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsarealer i Helsinge"
  },
  {
   "titel": "Konkurrenceudsættelse af 2-årig rammeaftale om ejendomsmæglerbistand",
@@ -184,7 +211,10 @@
   "tjekket": "2026-12-09",
   "foerst_set": "2026-12-09",
   "paa_sitet": false,
-  "sidst_set": "2026-12-09"
+  "sidst_set": "2026-12-09",
+  "type": "andet",
+  "jord": null,
+  "titel_vis": "Konkurrenceudsættelse af 2-årig rammeaftale om ejendomsmæglerbistand"
  },
  {
   "titel": "Anemonevænget 32, 4800 Nykøbing F",
@@ -202,7 +232,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Anemonevænget 32, 4800 Nykøbing F"
  },
  {
   "titel": "Byggegrunde",
@@ -220,7 +253,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Byggegrunde"
  },
  {
   "titel": "Ellehammersvej 36, 4840 Nørre Alslev",
@@ -238,7 +274,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Ellehammersvej 36, 4840 Nørre Alslev"
  },
  {
   "titel": "Fibigergårdsvej 40, 4850 Stubbekøbing",
@@ -256,7 +295,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Fibigergårdsvej 40, 4850 Stubbekøbing"
  },
  {
   "titel": "Grunde efter nedrivning",
@@ -274,7 +316,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Grunde efter nedrivning"
  },
  {
   "titel": "Guldborghave",
@@ -292,7 +337,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Guldborghave"
  },
  {
   "titel": "Hermelinvej 4, Mårvej 4 og 6, Horreby, 4800 Nykøbing F",
@@ -310,7 +358,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Hermelinvej 4, Mårvej 4 og 6, Horreby, 4800 Nykøbing F"
  },
  {
   "titel": "Horbelev - Kirsebærvænget",
@@ -328,7 +379,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Horbelev - Kirsebærvænget"
  },
  {
   "titel": "Hvedevænget 4, 4880 Nysted",
@@ -346,7 +400,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Hvedevænget 4, 4880 Nysted"
  },
  {
   "titel": "Idestrup",
@@ -364,7 +421,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Idestrup"
  },
  {
   "titel": "Kettinge - Høgevej",
@@ -382,7 +442,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Kettinge - Høgevej"
  },
  {
   "titel": "Kirsebærvænget 1 og 2, 4871 Horbelev",
@@ -400,7 +463,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Kirsebærvænget 1 og 2, 4871 Horbelev"
  },
  {
   "titel": "Møllemarken og Slotsmarken, 4850 Stubbekøbing",
@@ -418,7 +484,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Møllemarken og Slotsmarken, 4850 Stubbekøbing"
  },
  {
   "titel": "Nysted",
@@ -436,7 +505,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Nysted"
  },
  {
   "titel": "Nørre Alslev",
@@ -454,7 +526,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Nørre Alslev"
  },
  {
   "titel": "Reinholdt Hansensvej 2, 4863 Eskilstrup",
@@ -472,7 +547,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Reinholdt Hansensvej 2, 4863 Eskilstrup"
  },
  {
   "titel": "Rosenvænget 11, 4880 Nysted",
@@ -490,7 +568,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Rosenvænget 11, 4880 Nysted"
  },
  {
   "titel": "Sakskøbing - Møllehaven",
@@ -508,7 +589,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Sakskøbing - Møllehaven"
  },
  {
   "titel": "Sakskøbing - Vibevej",
@@ -526,7 +610,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Sakskøbing - Vibevej"
  },
  {
   "titel": "Sydfalster - Gedser",
@@ -544,7 +631,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Sydfalster - Gedser"
  },
  {
   "titel": "Sydfalster - Væggerløse",
@@ -562,7 +652,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Sydfalster - Væggerløse"
  },
  {
   "titel": "Ådalen 11, 4850 Stubbekøbing",
@@ -580,7 +673,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Ådalen 11, 4850 Stubbekøbing"
  },
  {
   "titel": "Øster Ulslev",
@@ -598,7 +694,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Øster Ulslev"
  },
  {
   "titel": "Salg af grunde og bygninger",
@@ -619,7 +718,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-19"
+  "aendret": "2026-12-19",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Salg af grunde og bygninger"
  },
  {
   "titel": "Salg af ejendomme",
@@ -637,7 +739,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Salg af ejendomme"
  },
  {
   "titel": "Salg af erhvervsgrunde",
@@ -655,7 +760,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Salg af erhvervsgrunde"
  },
  {
   "titel": "Ejendomme til salg",
@@ -675,7 +783,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Ejendomme til salg"
  },
  {
   "titel": "Ejendomme til salg og forpagtninger i udbud",
@@ -695,7 +806,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Ejendomme til salg og forpagtninger i udbud"
  },
  {
   "titel": "Ledige erhvervsgrunde, bygninger og lokaler",
@@ -715,7 +829,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Ledige erhvervsgrunde, bygninger og lokaler"
  },
  {
   "titel": "Grunde og ejendomme til salg",
@@ -735,7 +852,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Grunde og ejendomme til salg"
  },
  {
   "titel": "Ejendomme til salg",
@@ -753,7 +873,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Ejendomme til salg"
  },
  {
   "titel": "Parcelhusgrunde og mindre arealer",
@@ -771,13 +894,16 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Parcelhusgrunde og mindre arealer"
  },
  {
   "titel": "Projektarealer, landbrugsarealer og erhvervsejendomme",
   "beskrivelse": "Du kan finde velbeliggende erhvervsarealer rundt omkring i kommunen, hvor du kan etablere virksomhed. Prisen i Kalundborg er fra 125 kr. pr. m2,...",
   "pris": null,
-  "pris_m2": null,
+  "pris_m2": 125,
   "areal": 3000,
   "frist": "2027-02-01",
   "status": "til salg",
@@ -789,7 +915,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "jord",
+  "jord": "ubebygget",
+  "titel_vis": "Projektarealer, landbrugsarealer og erhvervsejendomme"
  },
  {
   "titel": "Byggegrunde i Møllebankerne",
@@ -807,7 +936,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Byggegrunde i Møllebankerne – Parcelhusgrunde på Gåsebakken"
  },
  {
   "titel": "Byggegrunde i Møllebankerne",
@@ -825,7 +957,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Byggegrunde i Møllebankerne – Uglebakken"
  },
  {
   "titel": "Campus Køge",
@@ -843,7 +978,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Campus Køge"
  },
  {
   "titel": "Ejendomme til salg til erhverv i Bjæverskov Vest",
@@ -861,7 +999,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Ejendomme til salg til erhverv i Bjæverskov Vest"
  },
  {
   "titel": "Erhverv nord for Egedesvej/ Odinhesten",
@@ -879,7 +1020,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhverv nord for Egedesvej/ Odinhesten"
  },
  {
   "titel": "Erhvervsgrunde T",
@@ -897,7 +1041,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsgrunde T"
  },
  {
   "titel": "Foldagervej/Halvmånen",
@@ -915,7 +1062,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Foldagervej/Halvmånen"
  },
  {
   "titel": "Køge Nord - Ymersvej",
@@ -933,7 +1083,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Køge Nord - Ymersvej"
  },
  {
   "titel": "Køge Nord - stationsnært kontorbyggeri",
@@ -951,7 +1104,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Køge Nord - stationsnært kontorbyggeri"
  },
  {
   "titel": "Lykkebækvej (Bellingeparken)",
@@ -969,7 +1125,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Lykkebækvej (Bellingeparken)"
  },
  {
   "titel": "Parcelhusgrunde i Herfølge Kohave",
@@ -987,7 +1146,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Parcelhusgrunde i Herfølge Kohave"
  },
  {
   "titel": "Pogebanken 12, Herfølge",
@@ -1005,7 +1167,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Pogebanken 12, Herfølge"
  },
  {
   "titel": "Ringstedvej 523",
@@ -1023,7 +1188,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Ringstedvej 523"
  },
  {
   "titel": "Storparceller",
@@ -1041,7 +1209,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Storparceller"
  },
  {
   "titel": "Storparceller ved Køge Idrætspark - Trekanten og gammel Nettogrund",
@@ -1059,7 +1230,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Storparceller ved Køge Idrætspark - Trekanten og gammel Nettogrund"
  },
  {
   "titel": "Udbud af arealer",
@@ -1077,7 +1251,10 @@
   "tjekket": "2026-12-03",
   "foerst_set": "2026-11-26",
   "paa_sitet": false,
-  "sidst_set": "2026-12-09"
+  "sidst_set": "2026-12-09",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Udbud af arealer"
  },
  {
   "titel": "Udbud af arealer til regnvandshåndtering",
@@ -1095,7 +1272,10 @@
   "tjekket": "2026-12-03",
   "foerst_set": "2026-11-26",
   "paa_sitet": false,
-  "sidst_set": "2026-12-09"
+  "sidst_set": "2026-12-09",
+  "type": "jord",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af arealer til regnvandshåndtering"
  },
  {
   "titel": "Udbud af del af plantebælte ved Sandvadsvej, 4600 Køge",
@@ -1113,7 +1293,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "jord",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af del af plantebælte ved Sandvadsvej, 4600 Køge"
  },
  {
   "titel": "Udbud af fællesarealer",
@@ -1131,7 +1314,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "jord",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af fællesarealer"
  },
  {
   "titel": "Udbud af parceller til dobbelt- eller fritliggende huse",
@@ -1149,7 +1335,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af parceller til dobbelt- eller fritliggende huse"
  },
  {
   "titel": "Udleje til etablering af kombiterminal",
@@ -1167,7 +1356,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "andet",
+  "jord": null,
+  "titel_vis": "Udleje til etablering af kombiterminal"
  },
  {
   "titel": "Ejendomme til salg",
@@ -1188,7 +1380,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-11-17"
+  "aendret": "2026-11-17",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Ejendomme til salg"
  },
  {
   "titel": "Aktuelle udbud af ejendomme og byggegrunde",
@@ -1206,13 +1401,16 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Aktuelle udbud af ejendomme og byggegrunde"
  },
  {
   "titel": "Grunde uden byggeret",
   "beskrivelse": "Grundene på denne side er grunde, du kan købe, men ikke bygge et hus på. Typisk har der tidligere været et hus på grunden, der nu er revet ned.",
-  "pris": null,
-  "pris_m2": 41500,
+  "pris": 41500,
+  "pris_m2": null,
   "areal": 4142,
   "frist": null,
   "status": "til salg",
@@ -1224,13 +1422,16 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "jord",
+  "jord": "ubebygget",
+  "titel_vis": "Grunde uden byggeret"
  },
  {
   "titel": "Parcelhusgrunde til salg",
   "beskrivelse": "Find din nye byggegrund",
-  "pris": null,
-  "pris_m2": 5300,
+  "pris": 5300,
+  "pris_m2": null,
   "areal": 900,
   "frist": null,
   "status": "til salg",
@@ -1242,7 +1443,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Parcelhusgrunde til salg"
  },
  {
   "titel": "Udbud af erhvervsareal, Maribo Erhvervspark",
@@ -1260,7 +1464,10 @@
   "tjekket": "2026-12-30",
   "foerst_set": "2026-11-24",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af erhvervsareal, Maribo Erhvervspark"
  },
  {
   "titel": "Ejendomme til salg",
@@ -1281,7 +1488,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-05"
+  "aendret": "2026-12-05",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Ejendomme til salg"
  },
  {
   "titel": "Boligudstykning - Kvædevænget ved Appenæs, 4700 Næstved",
@@ -1299,7 +1509,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Boligudstykning - Kvædevænget ved Appenæs, 4700 Næstved"
  },
  {
   "titel": "Byggegrund på Parkvej 33 i Sandved, 4700 Næstved",
@@ -1317,7 +1530,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Byggegrund på Parkvej 33 i Sandved, 4700 Næstved"
  },
  {
   "titel": "Erhvervsgrunde",
@@ -1337,7 +1553,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Erhvervsgrunde"
  },
  {
   "titel": "Genudbud af 7 parcelgrunde på Stenlængeområdet - etape 1 i Næstved",
@@ -1355,7 +1574,10 @@
   "tjekket": "2026-12-29",
   "foerst_set": "2026-12-22",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Genudbud af 7 parcelgrunde på Stenlængeområdet - etape 1 i Næstved"
  },
  {
   "titel": "Salg af lejegrunde på Fodbygårdsvej, 4700 Næstved",
@@ -1373,7 +1595,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Salg af lejegrunde på Fodbygårdsvej, 4700 Næstved"
  },
  {
   "titel": "Udbud af jordbrugsparcel på Ølsevej 8, Sandby, Glumsø - SOLGT",
@@ -1391,7 +1616,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "jord",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af jordbrugsparcel på Ølsevej 8, Sandby, Glumsø"
  },
  {
   "titel": "Udbud af parcelhusgrund - Tåstrupvej 10 i Hyllinge, 4700 Næstved",
@@ -1409,7 +1637,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af parcelhusgrund - Tåstrupvej 10 i Hyllinge, 4700 Næstved"
  },
  {
   "titel": "Udbud af parcelhusgrund på Kærsagrene 35 i Næstved Nord",
@@ -1427,7 +1658,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af parcelhusgrund på Kærsagrene 35 i Næstved Nord"
  },
  {
   "titel": "Udbud af parcelhusgrunde på Møllesvinget i Glumsø",
@@ -1445,7 +1679,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Udbud af parcelhusgrunde på Møllesvinget i Glumsø"
  },
  {
   "titel": "Salg af kommunale ejendomme og arealer - Odsherred Kommune",
@@ -1466,7 +1703,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-17"
+  "aendret": "2026-12-17",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Salg af kommunale ejendomme og arealer"
  },
  {
   "titel": "Erhvervsgrunde i Ringsted",
@@ -1486,7 +1726,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Erhvervsgrunde i Ringsted"
  },
  {
   "titel": "Grunde til salg",
@@ -1506,7 +1749,10 @@
   "samlet_side": true,
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Grunde til salg"
  },
  {
   "titel": "Byvejen 16, 4130 Viby Sjælland - genudbud - Roskilde Kommune",
@@ -1524,7 +1770,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Byvejen 16, 4130 Viby Sjælland - genudbud"
  },
  {
   "titel": "Grunde til salg - Roskilde Kommune",
@@ -1545,7 +1794,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-19"
+  "aendret": "2026-12-19",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Grunde til salg"
  },
  {
   "titel": "Sct. Hans Parkhus - Roskilde Kommune",
@@ -1563,7 +1815,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "bygning",
+  "jord": "bygning",
+  "titel_vis": "Sct. Hans Parkhus"
  },
  {
   "titel": "Universitetsparken 6, Trekroner - Roskilde Kommune",
@@ -1581,7 +1836,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Universitetsparken 6, Trekroner"
  },
  {
   "titel": "Universitetsparken 6, Trekroner, 4000 Roskilde - Roskilde Kommune",
@@ -1599,7 +1857,11 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Universitetsparken 6, Trekroner, 4000 Roskilde",
+  "dublet": true
  },
  {
   "titel": "Agersø byggegrunde - Slagelse Kommune",
@@ -1617,7 +1879,10 @@
   "tjekket": "2027-01-01",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "hus",
+  "jord": "ubebygget",
+  "titel_vis": "Agersø byggegrunde"
  },
  {
   "titel": "Boligarealer til salg - Slagelse Kommune",
@@ -1638,7 +1903,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-04"
+  "aendret": "2026-12-04",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Boligarealer til salg"
  },
  {
   "titel": "Erhvervsgrunde til salg - Slagelse Kommune",
@@ -1659,7 +1927,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-04"
+  "aendret": "2026-12-04",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Erhvervsgrunde til salg"
  },
  {
   "titel": "Udbud af kommunale bygninger - Slagelse Kommune",
@@ -1680,7 +1951,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-10"
+  "aendret": "2026-12-10",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Udbud af kommunale bygninger"
  },
  {
   "titel": "Byggegrunde og ejendomme til salg",
@@ -1701,7 +1975,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-14"
+  "aendret": "2026-12-14",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Byggegrunde og ejendomme til salg"
  },
  {
   "titel": "Erhvervsgrunde til salg",
@@ -1722,7 +1999,10 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-12-19"
+  "aendret": "2026-12-19",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "Erhvervsgrunde til salg"
  },
  {
   "titel": "Attraktive erhvervsgrunde i Hårlev sælges",
@@ -1740,7 +2020,10 @@
   "tjekket": "2026-11-22",
   "foerst_set": "2026-11-08",
   "paa_sitet": false,
-  "sidst_set": "2026-11-24"
+  "sidst_set": "2026-11-24",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Attraktive erhvervsgrunde i Hårlev sælges"
  },
  {
   "titel": "Unik udviklingsmulighed nær kysten i Strøby",
@@ -1758,7 +2041,10 @@
   "tjekket": "2026-12-28",
   "foerst_set": "2026-11-23",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Unik udviklingsmulighed nær kysten i Strøby"
  },
  {
   "titel": "Unik udviklingsmulighed nær kysten – projektareal i Strøby",
@@ -1776,7 +2062,10 @@
   "tjekket": "2026-11-22",
   "foerst_set": "2026-11-08",
   "paa_sitet": false,
-  "sidst_set": "2026-11-22"
+  "sidst_set": "2026-11-22",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Unik udviklingsmulighed nær kysten – projektareal i Strøby"
  },
  {
   "titel": "Erhvervsareal til salg, 4771 Kalvehave",
@@ -1794,7 +2083,10 @@
   "tjekket": "2026-11-29",
   "foerst_set": "2026-11-08",
   "paa_sitet": false,
-  "sidst_set": "2026-12-02"
+  "sidst_set": "2026-12-02",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsareal til salg, 4771 Kalvehave"
  },
  {
   "titel": "Erhvervsejendomme til salg",
@@ -1812,7 +2104,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsejendomme til salg"
  },
  {
   "titel": "Erhvervsgrund i udkanten af Stege by sælges",
@@ -1830,7 +2125,10 @@
   "tjekket": "2026-11-29",
   "foerst_set": "2026-11-08",
   "paa_sitet": false,
-  "sidst_set": "2026-12-02"
+  "sidst_set": "2026-12-02",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsgrund i udkanten af Stege by sælges"
  },
  {
   "titel": "Erhvervsgrunde til salg i Business Park Vordingborg ved Afkørsel 41 - etape 2",
@@ -1848,7 +2146,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Erhvervsgrunde til salg i Business Park Vordingborg ved Afkørsel 41 - etape 2"
  },
  {
   "titel": "KONTAKT",
@@ -1866,7 +2167,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Ledigt industriområde beliggende i udkanten af Vordingborg by til salg"
  },
  {
   "titel": "KONTAKT",
@@ -1884,7 +2188,10 @@
   "tjekket": "2026-11-29",
   "foerst_set": "2026-11-08",
   "paa_sitet": false,
-  "sidst_set": "2026-12-02"
+  "sidst_set": "2026-12-02",
+  "type": "stor",
+  "jord": "ubebygget",
+  "titel_vis": "Naturskønt areal med vandudsigt sælges til boligbebyggelse"
  },
  {
   "titel": "KONTAKT",
@@ -1902,7 +2209,10 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Område med anvendelsesmuligheder til bl.a"
  },
  {
   "titel": "KONTAKT",
@@ -1923,13 +2233,16 @@
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
   "sidst_set": "2027-01-01",
-  "aendret": "2026-11-17"
+  "aendret": "2026-11-17",
+  "type": "oversigt",
+  "jord": null,
+  "titel_vis": "KONTAKT"
  },
  {
   "titel": "Èn af de sidste erhvervsgrunde i Ørslev sælges",
   "beskrivelse": "Erhvervsgrunden er på 12.830 m2 og sælges til en vejledende pris på 69 kr./m2 ekskl. moms eller i alt 1.106.587,50 kr. inkl. moms. Erhvervsgrunden...",
   "pris": null,
-  "pris_m2": null,
+  "pris_m2": 69,
   "areal": 12830,
   "frist": null,
   "status": "til salg",
@@ -1941,13 +2254,16 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Èn af de sidste erhvervsgrunde i Ørslev sælges"
  },
  {
   "titel": "Èn af de sidste erhvervsgrunde i Ørslev sælges",
   "beskrivelse": "Erhvervsgrunden er på 14.242 m2 og sælges til en vejledende pris på 69 kr./m2 ekskl. moms eller i alt 1.228.372,50 kr. inkl. moms. Erhvervsgrunden...",
   "pris": null,
-  "pris_m2": null,
+  "pris_m2": 69,
   "areal": 14242,
   "frist": null,
   "status": "til salg",
@@ -1959,6 +2275,9 @@
   "tjekket": "2026-12-27",
   "foerst_set": "2026-11-08",
   "paa_sitet": true,
-  "sidst_set": "2027-01-01"
+  "sidst_set": "2027-01-01",
+  "type": "erhverv",
+  "jord": "ubebygget",
+  "titel_vis": "Èn af de sidste erhvervsgrunde i Ørslev sælges"
  }
 ]

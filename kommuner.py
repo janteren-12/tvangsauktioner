@@ -22,6 +22,8 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+from kommunal_type import berig
+
 UA = "TvangsauktionerOverblik/0.1 (privat hobbyprojekt; kontakt: https://github.com/janteren-12/tvangsauktioner)"
 DELAY = 2.0  # sekunder mellem kald til samme kommune
 DATA = Path(__file__).parent / "data"
@@ -306,7 +308,7 @@ def main():
             if k in current:
                 a["sidst_set"] = today
     cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
-    result = sorted(merged.values(), key=lambda a: (a["kommune"], a["titel"]))
+    result = berig(sorted(merged.values(), key=lambda a: (a["kommune"], a["titel"])))
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "kommunale_meta.json").write_text(json.dumps(
         {"opdateret": datetime.now().isoformat(timespec="minutes"), "antal": sum(a.get("paa_sitet", False) for a in result),
