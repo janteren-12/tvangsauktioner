@@ -14087,18 +14087,6 @@
 "opskriv_via": "web",
 "tjekket": "2026-12-27"
 },
-"vestgavl|2700": {
-"udlejer": "fsb",
-"indskud": 20854,
-"forbrug": 1096,
-"adresse": "Vestgavl 9, 2700 Brønshøj",
-"aar": "1967",
-"afdeling": null,
-"website": "http://www.fsb.dk",
-"opskriv": "https://www.fsb.dk/find-bolig/#ar=&tt=&at=&pr=&wa=&ro=1%253B6&re=null%253B14000&si=0%253B170&av=false&pe=false&p=0&cNo=1&dNo=1_50",
-"opskriv_via": "web",
-"tjekket": "2026-12-27"
-},
 "irishaven|2765": {
 "udlejer": "Egedal Boligselskab",
 "indskud": 5900,
@@ -15380,18 +15368,6 @@
 "afdeling": null,
 "website": "http://www.vibo.dk",
 "opskriv": "http://unikweb.vibo.dk/Ansoger/Bolig-praesentation/76",
-"opskriv_via": "web",
-"tjekket": "2026-12-27"
-},
-"humleslippen|2620": {
-"udlejer": "Vridsløselille Andelsboligforening",
-"indskud": 20692,
-"forbrug": null,
-"adresse": "Humleslippen 29, 2620 Albertslund",
-"aar": "1976",
-"afdeling": null,
-"website": "http://www.va-bolig.dk",
-"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=160",
 "opskriv_via": "web",
 "tjekket": "2026-12-27"
 },
@@ -16823,18 +16799,6 @@
 "opskriv_via": "web",
 "tjekket": "2026-12-27"
 },
-"løvens kvt|2620": {
-"udlejer": "Albertslund Boligselskab",
-"indskud": 11260,
-"forbrug": null,
-"adresse": "Løvens Kvt 5A, 2620 Albertslund",
-"aar": "1963",
-"afdeling": null,
-"website": null,
-"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=136",
-"opskriv_via": "web",
-"tjekket": "2026-12-27"
-},
 "linde allé|2720": {
 "udlejer": "Boligforeningen VIBO",
 "indskud": 22880,
@@ -16880,18 +16844,6 @@
 "afdeling": null,
 "website": "http://www.kab-bolig.dk",
 "opskriv": "https://www.kab-selvbetjening.dk/Ansoger/Bolig-praesentation/1215",
-"opskriv_via": "web",
-"tjekket": "2026-12-27"
-},
-"krageslippen|2620": {
-"udlejer": "Vridsløselille Andelsboligforening",
-"indskud": 25116,
-"forbrug": null,
-"adresse": "Krageslippen 1, 2620 Albertslund",
-"aar": "1976",
-"afdeling": null,
-"website": "http://www.va-bolig.dk",
-"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=160",
 "opskriv_via": "web",
 "tjekket": "2026-12-27"
 },
@@ -16976,18 +16928,6 @@
 "afdeling": "Ejendommen er opført i 2000 o",
 "website": "http://www.lejerbo.dk/",
 "opskriv": "http://www.lejerbo.dk/",
-"opskriv_via": "web",
-"tjekket": "2026-12-27"
-},
-"slotsgade|2200": {
-"udlejer": "fsb",
-"indskud": 23738,
-"forbrug": 1863,
-"adresse": "Slotsgade 11, 2200 København N",
-"aar": "1982",
-"afdeling": null,
-"website": "http://www.fsb.dk",
-"opskriv": "https://www.fsb.dk/find-bolig/#ar=&tt=&at=&pr=&wa=&ro=1%253B6&re=null%253B14000&si=0%253B170&av=false&pe=false&p=0&cNo=1&dNo=1_85",
 "opskriv_via": "web",
 "tjekket": "2026-12-27"
 },
@@ -19966,5 +19906,65 @@
 "opskriv": "https://fsb.dk/skyttehusene",
 "opskriv_via": "web",
 "tjekket": "2026-12-28"
+},
+"breumvej|2860": {
+"udlejer": "fsb i Gladsaxe",
+"indskud": 20178,
+"forbrug": 1507,
+"adresse": "Breumvej, 2860 Søborg",
+"aar": "1954",
+"afdeling": "FSB Gladsaxe afd. 2 - Torvegård Opført",
+"website": "http://www.fsb.dk",
+"opskriv": "https://unikweb.fa09.dk/Ansoger/Find-bolig",
+"opskriv_via": "web",
+"tjekket": "2027-01-01"
+},
+"krebsens kvt|2620": {
+"udlejer": "Albertslund Boligselskab",
+"indskud": 11260,
+"forbrug": null,
+"adresse": "Krebsens Kvt 5D, 2620 Albertslund",
+"aar": "1963",
+"afdeling": null,
+"website": null,
+"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=136",
+"opskriv_via": "web",
+"tjekket": "2027-01-01"
+},
+"tømmerstræde|2620": {
+"udlejer": "Vridsløselille Andelsboligforening",
+"indskud": 25477,
+"forbrug": null,
+"adresse": "Tømmerstræde 9, 2620 Albertslund",
+"aar": "1976",
+"afdeling": null,
+"website": "http://www.va-bolig.dk",
+"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=160",
+"opskriv_via": "web",
+"tjekket": "2027-01-01"
+},
+"elefantens kvt|2620": {
+"udlejer": "Albertslund Boligselskab",
+"indskud": 11255,
+"forbrug": null,
+"adresse": "Elefantens Kvt 8F, 2620 Albertslund",
+"aar": "1963",
+"afdeling": null,
+"website": null,
+"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=136",
+"opskriv_via": "web",
+"tjekket": "2027-01-01"
+},
+"storetorv|2620": {
+"udlejer": "Vridsløselille Andelsboligforening",
+"indskud": 30186,
+"forbrug": null,
+"adresse": "Storetorv 6, 2620 Albertslund",
+"aar": "1976",
+"afdeling": null,
+"website": "http://www.va-bolig.dk",
+"opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=160",
+"opskriv_via": "web",
+"tjekket": "2027-01-01"
 }
 }

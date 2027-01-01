@@ -1,5 +1,5 @@
 {
-"opdateret": "2026-12-31T13:58",
+"opdateret": "2027-01-01T14:31",
 "foreninger": [
 {
 "navn": "Andelsboligforeningen Vingården",
@@ -764,13 +764,13 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 331,
+"antal": 335,
 "m2_min": 128,
 "m2_max": 128,
 "enheder": 201,
-"ventetid_aar": 28.6,
+"ventetid_aar": 28.9,
 "ventetid_kilde": "skøn",
-"interne": 142
+"interne": 143
 },
 {
 "navn": "ANDELSBOLIGFORENINGEN HARALDSGÅRDEN",
@@ -789,7 +789,7 @@
 "mail": null,
 "gebyr": 250,
 "aarlig": true,
-"antal": 229,
+"antal": 230,
 "pris_min": 1600000,
 "pris_max": 3600000,
 "afgift_min": 2850,
@@ -798,7 +798,7 @@
 "m2_max": 133,
 "enheder": 71,
 "salg_aar": 6.0,
-"ventetid_aar": 41.8,
+"ventetid_aar": 41.9,
 "ventetid_kilde": "skøn",
 "interne": 43
 },
@@ -885,13 +885,13 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 335,
+"antal": 336,
 "pris_min": 880000,
 "pris_max": 1072000,
 "m2_min": 55,
 "m2_max": 112,
 "enheder": 402,
-"ventetid_aar": 12.2,
+"ventetid_aar": 12.3,
 "ventetid_kilde": "skøn",
 "interne": 18
 },
@@ -964,7 +964,7 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 353,
+"antal": 354,
 "pris_min": 1213352,
 "pris_max": 2968200,
 "afgift_min": 3425,
@@ -972,7 +972,7 @@
 "m2_min": 60,
 "m2_max": 143,
 "enheder": 38,
-"ventetid_aar": 139.7,
+"ventetid_aar": 140.0,
 "ventetid_kilde": "skøn",
 "interne": 37
 },
@@ -1127,9 +1127,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 411,
+"antal": 416,
 "enheder": 27,
-"ventetid_aar": 219.8,
+"ventetid_aar": 222.5,
 "ventetid_kilde": "skøn",
 "interne": 9
 },
@@ -1246,11 +1246,11 @@
 "mail": null,
 "gebyr": null,
 "aarlig": null,
-"antal": 398,
+"antal": 401,
 "m2_min": 93,
 "m2_max": 213,
 "enheder": 28,
-"ventetid_aar": 203.1,
+"ventetid_aar": 204.6,
 "ventetid_kilde": "skøn"
 },
 {
@@ -1283,9 +1283,9 @@
 "mail": null,
 "gebyr": null,
 "aarlig": false,
-"antal": 906,
+"antal": 905,
 "enheder": 215,
-"ventetid_aar": 63.1,
+"ventetid_aar": 63.0,
 "ventetid_kilde": "skøn",
 "interne": 87
 },
