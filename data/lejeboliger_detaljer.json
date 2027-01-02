@@ -19966,5 +19966,17 @@
 "opskriv": "https://www.bo-vest.dk/ansoger/find-bolig#?ejendomId=160",
 "opskriv_via": "web",
 "tjekket": "2027-01-01"
+},
+"lobeliavej|2970": {
+"udlejer": "Andelsboligforeningen Hørsholm Kokkedal",
+"indskud": 17750,
+"forbrug": 1292,
+"adresse": "Lobeliavej, 2970 Hørsholm",
+"aar": "1966",
+"afdeling": null,
+"website": "http://www.boligkontoret.dk",
+"opskriv": "http://www.boligkontoret.dk",
+"opskriv_via": "web",
+"tjekket": "2027-01-02"
 }
 }
